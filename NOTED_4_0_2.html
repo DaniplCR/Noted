@@ -5590,7 +5590,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
-  ["4.0.30 · Copia automática y app para el celular", "Tu archivo, a salvo y en el bolsillo", "Copia automática opcional: elegís un archivo y NOTED lo actualiza solo cada vez que cambiás algo, o te recuerda hacer una copia cada 7, 14 o 30 días. En el celular, botones más grandes para el dedo, letra que se lee sin forzar, campos que no agrandan la pantalla y se puede instalar como app con su ícono y accesos a Calificar, Biblioteca y Buscar."], ["4.0.29 · Editorial de diario y menú pulido", "Un diario de verdad", "Editorial ahora parece un diario de verdad: papel con grano, fecha bien escrita con número de edición, títulos en serif, botones en versalitas, todo en ángulo recto y separado por filetes. El menú a un lado o abajo ya no se pisa con el disco de Vinilo, la barra de Terminal ni los paneles de juego, y el selector muestra dibujitos de cada lugar."], ["4.0.28 · El menú donde quieras", "Arriba, a un lado o abajo", "En Identidad elegís dónde va el menú en pantallas anchas: el que trae cada estilo, arriba, como barra al costado o en una bandeja flotante abajo. Funciona con todas las identidades; en el celular sigue abajo."],
+  ["4.0.31 · Hecha para el celular", "Ahora sí se siente app", "En el celular, NOTED ahora se maneja como una app: barra de arriba limpia que muestra el nombre de la pantalla al bajar, barra de pestañas de borde a borde con Calificar como botón redondo, ventanas y confirmaciones que suben desde abajo y se cierran deslizando hacia abajo, títulos grandes a la izquierda, filas de botones que se deslizan de costado y el menú «…» como hoja de opciones. Tocar la pestaña en la que estás te lleva arriba de todo."], ["4.0.30 · Copia automática y app para el celular", "Tu archivo, a salvo y en el bolsillo", "Copia automática opcional: elegís un archivo y NOTED lo actualiza solo cada vez que cambiás algo, o te recuerda hacer una copia cada 7, 14 o 30 días. En el celular, botones más grandes para el dedo, letra que se lee sin forzar, campos que no agrandan la pantalla y se puede instalar como app con su ícono y accesos a Calificar, Biblioteca y Buscar."], ["4.0.29 · Editorial de diario y menú pulido", "Un diario de verdad", "Editorial ahora parece un diario de verdad: papel con grano, fecha bien escrita con número de edición, títulos en serif, botones en versalitas, todo en ángulo recto y separado por filetes. El menú a un lado o abajo ya no se pisa con el disco de Vinilo, la barra de Terminal ni los paneles de juego, y el selector muestra dibujitos de cada lugar."], ["4.0.28 · El menú donde quieras", "Arriba, a un lado o abajo", "En Identidad elegís dónde va el menú en pantallas anchas: el que trae cada estilo, arriba, como barra al costado o en una bandeja flotante abajo. Funciona con todas las identidades; en el celular sigue abajo."],
   ["4.0.27 · Cambio de modo al toque", "Claro y oscuro sin trabas", "Pasar de oscuro a claro ya no traba la página: el modo nuevo se abre en un círculo desde donde tocaste. Las plantillas de Mi estilo tienen escenas propias y, al pasar el mouse, te muestran su otro modo."],
   ["4.0.26 · Repaso general", "Más claro y más seguro", "Eliminar un álbum ahora pide confirmación, como ya pasaba con las canciones. En modo claro se leen mejor las notas de colores, las etiquetas de Artistas, los avisos de Noticias y la nota grande de cada disco."],
   ["4.0.25 · Terminal, siempre en negro", "Sin modo claro", "Terminal ya no tiene modo claro: mientras la usás, NOTED se ve en negro aunque tengas elegido el claro, y al cambiar de identidad vuelve tu modo. En Color y fondo lo avisa y «Claro» queda tachado."],
@@ -23593,5 +23593,159 @@ if(v&&OK.includes(v)){let n=0;const go=()=>{if(typeof switchView==='function'&&d
 </script>
 
 <!--431-end-->
+<!--432-start-->
+<style id="noted-432-css">
+/* =====================================================================
+   4.0.31 · En el celular, NOTED se comporta como una app
+   barra de arriba nativa · barra de pestañas de borde a borde · hojas que suben
+   títulos grandes a la izquierda · filas de botones que se deslizan
+   Solo en pantallas de celular; cada identidad conserva sus colores y letras.
+   ===================================================================== */
+@media (max-width:999px){
+
+/* ---------- barra de arriba ---------- */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar{position:sticky!important;top:0!important;z-index:70!important;margin:0!important;padding:env(safe-area-inset-top,0px) 0 0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;transform:none!important;filter:none!important;transition:box-shadow .2s ease}
+html[data-theme] body.sc432[data-theme402][data-theme402][data-theme402] header.topbar{box-shadow:0 1px 0 var(--line)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar .topbar-inner{position:relative!important;display:flex!important;align-items:center!important;gap:2px!important;height:54px!important;min-height:54px!important;max-width:none!important;margin:0!important;padding:0 6px 0 14px!important;border:0!important;background:transparent!important;box-shadow:none!important;grid-template-columns:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar .topbar-inner::before,
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar .topbar-inner::after{display:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar .brand-button{transform:none!important;margin:0 auto 0 0!important;transition:opacity .18s ease,transform .18s ease!important}
+html[data-theme] body.sc432[data-theme402][data-theme402][data-theme402] header.topbar .brand-button{opacity:0!important;pointer-events:none!important;transform:translateY(-6px)!important}
+.t432{position:absolute;left:16px;right:178px;top:50%;transform:translateY(-35%);opacity:0;pointer-events:none;font-weight:800;font-size:17px;letter-spacing:-.01em;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .18s ease,transform .18s ease}
+body.sc432 .t432{opacity:1;transform:translateY(-50%)}
+/* botones de la barra: íconos limpios, como en las apps */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar .top-actions{gap:0!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar :is(.top-actions>.header-icon,.top-actions>details>summary){width:42px!important;height:42px!important;min-width:42px!important;padding:0!important;border:0!important;border-radius:50%!important;background:transparent!important;box-shadow:none!important;display:grid!important;place-items:center!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar :is(.top-actions>.header-icon,.top-actions>details>summary):active{background:color-mix(in srgb,var(--text) 10%,transparent)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar :is(.top-actions>.header-icon,.top-actions>details>summary) svg{width:22px!important;height:22px!important}
+
+/* menú «…»: hoja de acciones desde abajo */
+body:has(#moreMenu[open]) header.topbar{z-index:1200!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #moreMenu[open]::before{content:""!important;display:block!important;position:fixed!important;inset:0!important;z-index:1!important;background:rgba(0,0,0,.5)!important;animation:fade432 .2s ease}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .az402::before{white-space:nowrap!important;flex:none!important;align-self:center!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #moreMenu[open] .more-popover{position:fixed!important;z-index:2!important;left:8px!important;right:8px!important;top:auto!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;width:auto!important;max-width:none!important;min-width:0!important;margin:0!important;padding:8px!important;display:grid!important;gap:2px!important;border-radius:22px!important;border:1px solid var(--line)!important;background:var(--surface,var(--bg))!important;box-shadow:0 -10px 40px rgba(0,0,0,.35)!important;transform:none!important;animation:sheet432 .3s cubic-bezier(.2,.8,.2,1)}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #moreMenu[open] .more-popover::before{content:"";justify-self:center;width:38px;height:5px;border-radius:3px;margin:2px 0 6px;background:color-mix(in srgb,var(--text) 25%,transparent)}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #moreMenu[open] .more-popover>button{min-height:52px!important;width:100%!important;justify-content:flex-start!important;gap:14px!important;padding:0 16px!important;font-size:16px!important;border-radius:14px!important;border:0!important;background:transparent!important;box-shadow:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #moreMenu[open] .more-popover>button:active{background:color-mix(in srgb,var(--text) 8%,transparent)!important}
+
+/* ---------- barra de pestañas de abajo: de borde a borde ---------- */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2{left:0!important;right:0!important;bottom:0!important;top:auto!important;width:auto!important;max-width:none!important;height:auto!important;margin:0!important;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))!important;display:grid!important;grid-template-columns:repeat(5,1fr)!important;align-items:end!important;gap:0!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;background:color-mix(in srgb,var(--bg) 90%,transparent)!important;-webkit-backdrop-filter:saturate(1.5) blur(16px)!important;backdrop-filter:saturate(1.5) blur(16px)!important;transform:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button{position:relative!important;height:52px!important;min-height:52px!important;min-width:0!important;margin:0!important;padding:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:4px!important;border:0!important;border-radius:14px!important;background:transparent!important;box-shadow:none!important;color:var(--muted)!important;font-size:10.5px!important;font-weight:650!important;letter-spacing:0!important;text-transform:none!important;outline:0}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button svg{width:22px!important;height:22px!important;padding:4px 16px!important;box-sizing:content-box!important;border-radius:999px!important;transition:background .2s ease,color .2s ease}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button span{display:block!important;line-height:1!important;white-space:nowrap!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409){color:var(--text)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409) svg{background:color-mix(in srgb,var(--accent) 22%,transparent)!important;color:var(--accent)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button::before,
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button::after{display:none!important}
+/* Calificar: el botón principal, redondo y elevado */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409{color:var(--text)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409 svg{width:24px!important;height:24px!important;padding:12px!important;margin-top:-22px!important;border-radius:50%!important;background:var(--accent)!important;color:#fff!important;box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 45%,transparent),0 0 0 4px var(--bg)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409.active svg{box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 60%,transparent),0 0 0 4px var(--bg),0 0 0 6px color-mix(in srgb,var(--accent) 45%,transparent)!important}
+/* lo que flota abajo queda arriba de la barra */
+#miniPlayer{bottom:calc(74px + env(safe-area-inset-bottom,0px))!important}
+.pill430{bottom:calc(80px + env(safe-area-inset-bottom,0px))!important}
+
+/* ---------- títulos grandes, a la izquierda ---------- */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .page-head{flex-direction:row!important;align-items:flex-end!important;justify-content:space-between!important;gap:12px!important;text-align:left!important;margin:6px 0 16px!important;padding:0!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .page-head>div:first-child{min-width:0;text-align:left!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .page-head .page-actions{margin:0!important;flex:none!important;flex-wrap:nowrap!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main :is(.page-head h1,.lib406 h1,.n39h-greet h1,.ns27-top h1,#view-search .n38 h1){font-size:32px!important;line-height:1.08!important;letter-spacing:-.025em!important;text-align:left!important;margin:0!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main #view-search .n38 h1{font-size:28px!important}
+/* Inicio: sin la miga de pan de compu */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .nh-top{margin:4px 0 6px!important;justify-content:flex-end!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .nh-top :is(.nh-ident,.nh-date){display:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .nh-top .customize402{min-height:34px!important;font-size:12px!important}
+/* Biblioteca: título y datos, sin la tarjeta con collage */
+html[data-theme] body[data-theme402][data-theme402][data-theme402]:not([data-theme402="editorial"]) .main .lib406{background:transparent!important;border:0!important;box-shadow:none!important;padding:6px 0 4px!important;margin:0 0 12px!important;min-height:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .lib406 .lib-mos406,
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .lib406::before,
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .lib406::after{display:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .lib406 .lib-row406{margin-top:12px!important}
+
+/* ---------- filas de botones: una sola línea que se desliza ---------- */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main :is(.chips402,.n40-ls-stats,.library-kind-tabs,.n40-sort,.ns27-tabs,.np37-tabs.stats405,.n38-tabs,.az402,.mode-toggle){display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;grid-template-columns:none!important;gap:8px!important;margin-left:-16px!important;margin-right:-16px!important;padding:2px 16px!important;max-width:none!important;width:auto!important;scroll-snap-type:x proximity;scroll-padding:0 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 22px),transparent)}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main :is(.chips402,.n40-ls-stats,.library-kind-tabs,.n40-sort,.ns27-tabs,.np37-tabs.stats405,.n38-tabs,.az402,.mode-toggle)::-webkit-scrollbar{display:none}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main :is(.chips402,.n40-ls-stats,.library-kind-tabs,.n40-sort,.ns27-tabs,.np37-tabs.stats405,.n38-tabs,.az402,.mode-toggle)>*{flex:none!important;scroll-snap-align:start;white-space:nowrap!important}
+/* el selector Portadas/Lista no necesita deslizar: queda chico al lado del buscador */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .mode-toggle{margin:0!important;padding:0!important;-webkit-mask-image:none!important;mask-image:none!important;overflow:visible!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .n40-libstrip{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+/* subsecciones de Estadísticas: pestañas que se deslizan, pegadas arriba */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .np37-tabs.stats405{position:sticky!important;top:calc(54px + env(safe-area-inset-top,0px))!important;z-index:20!important;background:color-mix(in srgb,var(--bg) 92%,transparent)!important;padding-top:8px!important;padding-bottom:8px!important;margin-bottom:8px!important;border:0!important;border-radius:0!important;box-shadow:0 1px 0 var(--line)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .main .np37-tabs.stats405>button{min-height:36px!important;padding:0 14px!important;border-radius:999px!important}
+
+/* ---------- hojas que suben desde abajo ---------- */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #modalRoot .modal-backdrop{align-items:start!important;align-content:stretch!important;padding:calc(env(safe-area-inset-top,0px) + 26px) 0 0!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #modalRoot .modal-backdrop>.modal{width:100%!important;max-width:none!important;margin:auto 0 0!important;align-self:stretch!important;height:auto!important;border-radius:24px 24px 0 0!important;min-height:40vh;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))!important;animation:sheet432 .34s cubic-bezier(.2,.8,.2,1);transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] #modalRoot .modal-backdrop>.modal::before{content:"";display:block;width:40px;height:5px;border-radius:3px;margin:8px auto 2px;background:color-mix(in srgb,var(--text) 28%,transparent)}
+#modalRoot .modal.drag432{transition:none!important}
+/* confirmaciones: hoja chica con botones grandes */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .dlg404{display:flex!important;align-items:flex-end!important;justify-content:center!important;padding:0 8px calc(8px + env(safe-area-inset-bottom,0px))!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .dlg404 .dlg-card404{width:100%!important;max-width:none!important;margin:0!important;border-radius:24px!important;padding:22px 18px 16px!important;animation:sheet432 .3s cubic-bezier(.2,.8,.2,1)!important;text-align:center!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .dlg404 .dlg-act404{display:grid!important;grid-template-columns:1fr!important;gap:8px!important;margin-top:18px!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .dlg404 .dlg-act404 button{min-height:50px!important;width:100%!important;font-size:16px!important;border-radius:14px!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .dlg404 .dlg-act404 .ok404{order:-1}
+/* Configuración: pantalla completa con aire para el notch */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .settings-drawer{padding-top:env(safe-area-inset-top,0px)!important}
+
+/* ---------- cambio de pestaña suave ---------- */
+.main>.view:not(.hidden){animation:fade432 .22s ease-out}
+
+/* Editorial conserva sus ángulos rectos */
+html[data-theme] body[data-theme402="editorial"][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button svg,
+html[data-theme] body[data-theme402="editorial"][data-theme402][data-theme402] #moreMenu[open] .more-popover,
+html[data-theme] body[data-theme402="editorial"][data-theme402][data-theme402] #modalRoot .modal-backdrop>.modal,
+html[data-theme] body[data-theme402="editorial"][data-theme402][data-theme402] .dlg404 .dlg-card404{border-radius:0!important}
+html[data-theme] body[data-theme402="editorial"][data-theme402][data-theme402] #mobileNav.mobile-nav-v2{border-top:3px double var(--ink429,var(--text))!important}
+}
+@media (min-width:1000px){.t432{display:none!important}}
+@keyframes sheet432{from{transform:translateY(min(100%,100vh))}}
+@keyframes fade432{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  #modalRoot .modal,.dlg404 .dlg-card404,#moreMenu .more-popover,.main>.view{animation:none!important}
+  .t432,header.topbar .brand-button{transition:none!important}
+}
+</style>
+<script>
+(()=>{try{
+const mq=matchMedia('(max-width:999px)');
+const NAMES={home:'Inicio',library:'Biblioteca',artists:'Artistas',search:'Buscar',rate:'Calificar',stats:'Estadísticas',queue:'Pendientes',lists:'Listas',achievements:'Logros',profile:'Mi perfil'};
+
+/* título chico en la barra de arriba, que aparece al bajar */
+function titleEl(){const inner=document.querySelector('header.topbar .topbar-inner');if(!inner)return null;let t=inner.querySelector('.t432');if(!t){t=document.createElement('div');t.className='t432';t.setAttribute('aria-hidden','true');inner.appendChild(t)}return t}
+function currentView(){const v=document.querySelector('.main>.view:not(.hidden)');return v?v.id.replace(/^view-/,''):'home'}
+function setTitle(){const t=titleEl();if(!t)return;const id=currentView();const h=document.getElementById('view-'+id)?.querySelector('h1');const txt=(h&&h.textContent.trim().length<=18&&id!=='home')?h.textContent.trim():(NAMES[id]||'NOTED');if(t.textContent!==txt)t.textContent=txt}
+let ticking=false;
+function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{ticking=false;document.body.classList.toggle('sc432',mq.matches&&scrollY>56)})}
+addEventListener('scroll',onScroll,{passive:true});
+const main=document.querySelector('main.main');
+if(main)new MutationObserver(()=>{setTitle();onScroll()}).observe(main,{subtree:true,attributes:true,attributeFilter:['class'],childList:true});
+setTitle();onScroll();
+
+/* íconos de la barra de abajo: se copian del menú de arriba; si en un celular lento todavía no estaban, se completan apenas aparecen */
+const P432={home:'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',library:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/>',rate:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',artists:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M19 11a7 7 0 0 1-14 0M12 18v3"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',stats:'<path d="M4 20V11M10 20V4M16 20v-7M2 20h20"/>',queue:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',lists:'<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>'};
+function fillIcons(fallback){const nav=document.getElementById('mobileNav');if(!nav)return true;let ok=true;nav.querySelectorAll(':scope>button[data-view]').forEach(b=>{if(b.querySelector('svg'))return;const v=b.dataset.view;const s=document.querySelector('#desktopNav [data-view="'+v+'"] svg');if(s)b.prepend(s.cloneNode(true));else if(fallback&&P432[v])b.insertAdjacentHTML('afterbegin','<svg class="nd49-icon i432" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+P432[v]+'</svg>');else ok=false});return ok}
+let tries=0;const iconTimer=setInterval(()=>{tries++;if(fillIcons(tries>=3)||tries>40)clearInterval(iconTimer)},500);
+['mobileNav','desktopNav'].forEach(id=>{const el=document.getElementById(id);if(el)new MutationObserver(()=>fillIcons()).observe(el,{childList:true,subtree:true})});
+/* tocar la pestaña en la que ya estás te lleva arriba de todo */
+document.getElementById('mobileNav')?.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.view;if(v&&v===currentView()&&scrollY>0)scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},true);
+
+/* deslizar hacia abajo para cerrar una hoja */
+const root=document.getElementById('modalRoot');
+let drag=null;
+root?.addEventListener('touchstart',e=>{if(!mq.matches)return;const sheet=e.target.closest('.modal-backdrop>.modal');if(!sheet)return;const bd=sheet.parentElement;const r=sheet.getBoundingClientRect();const t=e.touches[0];
+  /* desde la manija/arriba de la hoja, o desde cualquier lado si la hoja ya está arriba de todo */
+  const nearTop=t.clientY-r.top<70;if(!(nearTop||bd.scrollTop<=0))return;
+  if(e.target.closest('input,textarea,select,[contenteditable],input[type=range]'))return;
+  drag={sheet,bd,y0:t.clientY,dy:0,t0:Date.now(),on:false}},{passive:true});
+root?.addEventListener('touchmove',e=>{if(!drag)return;const dy=e.touches[0].clientY-drag.y0;if(!drag.on){if(dy<8||drag.bd.scrollTop>0){if(dy<-4||drag.bd.scrollTop>0)drag=null;return}drag.on=true;drag.sheet.classList.add('drag432')}drag.dy=Math.max(0,dy);drag.sheet.style.transform='translateY('+drag.dy+'px)';if(e.cancelable)e.preventDefault()},{passive:false});
+root?.addEventListener('touchend',()=>{if(!drag)return;const d=drag;drag=null;if(!d.on)return;d.sheet.classList.remove('drag432');const fast=d.dy>60&&(Date.now()-d.t0)<260;if(d.dy>130||fast){d.sheet.style.transform='translateY(100%)';setTimeout(()=>{const x=d.sheet.querySelector('.modal-close');if(x)x.click();else if(typeof closeModal==='function')closeModal()},180)}else{d.sheet.style.transform=''}});
+root?.addEventListener('touchcancel',()=>{if(drag?.on){drag.sheet.classList.remove('drag432');drag.sheet.style.transform=''}drag=null});
+
+/* el menú «…» se cierra solo al elegir una opción */
+document.getElementById('moreMenu')?.addEventListener('click',e=>{if(mq.matches&&e.target===e.currentTarget){e.preventDefault();e.currentTarget.removeAttribute('open');return}if(mq.matches&&e.target.closest('.more-popover button'))setTimeout(()=>document.getElementById('moreMenu')?.removeAttribute('open'),0)});
+}catch(e){console.warn('noted-432',e)}})();
+</script>
+
+<!--432-end-->
 </body>
 </html>
