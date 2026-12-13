@@ -1,9 +1,10 @@
 /* NOTED · funciona sin internet.
    La página y sus íconos: primero la red (para tener siempre la última versión) y, si no hay conexión, la copia guardada.
    Tipografías: primero la copia guardada. Portadas y fotos de internet: se guardan las que ya viste, hasta 200.
+   Cuando hay versión nueva, la app lo avisa con un botón «Actualizar». 
    Tus datos no pasan por acá: viven en el navegador (IndexedDB). */
-const V = 'noted-v4032';
-const SHELL = ['./', './NOTED_4_0_2.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const V = 'noted-v4033';
+const SHELL = ['./', './NOTED_4_0_2.html', './manifest.webmanifest', './icons/icon-192-v2.png', './icons/icon-512-v2.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
@@ -25,7 +26,8 @@ self.addEventListener('fetch', e => {
   /* la app misma */
   if (url.origin === location.origin) {
     e.respondWith(
-      fetch(req).then(res => {
+      /* siempre pregunta al servidor si hay algo nuevo (sin esto, el celular podía seguir mostrando la versión vieja un rato) */
+      fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' }).then(res => {
         if (res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(req, cp)); }
         return res;
       }).catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || (req.mode === 'navigate' ? caches.match('./NOTED_4_0_2.html') : Response.error())))
