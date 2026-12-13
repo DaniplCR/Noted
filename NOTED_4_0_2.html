@@ -4476,7 +4476,10 @@ if(/^https?:$/.test(location.protocol))addEventListener('load',()=>{
 html:not(.boot433) body:not([data-theme402]) .brand-button{visibility:hidden}
 html:not(.boot433) body[data-theme402]:not([data-theme402="classic"]) .brand-button:not(:has(.logo402)){visibility:hidden}
 html:not(.boot433) body:not([data-theme402]) :is(header.topbar .top-actions,main.main,#mobileNav){opacity:0}</style>
-<script>setTimeout(function(){document.documentElement.classList.add('boot433')},3500)</script></head>
+<script>setTimeout(function(){document.documentElement.classList.add('boot433')},3500)</script>
+<style id="boot436">html::before{content:"";position:fixed;inset:0;z-index:2147483646;background:var(--sp436,#0b0b0e) var(--spl436,none) center 44%/88px 88px no-repeat;transition:opacity .3s ease,visibility 0s linear .3s}
+html.ready436::before{opacity:0;visibility:hidden;pointer-events:none}</style>
+<script>(function(){var r=document.documentElement;try{var s=JSON.parse(localStorage.getItem('noted_boot436')||'null')||{};if(s.m==='light'||s.m==='dark')r.setAttribute('data-theme',s.m);if(s.bg)r.style.setProperty('--sp436',s.bg);else if(s.m==='light')r.style.setProperty('--sp436','#f6f6f8');var a=s.a||'#ff6b57',k=s.i||'#ffffff';var svg="<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect x='3' y='3' width='58' height='58' rx='19' fill='"+a+"'/><path d='M21 45V30a11 11 0 0 1 22 0v15' fill='none' stroke='"+k+"' stroke-width='7.5' stroke-linecap='round'/></svg>";r.style.setProperty('--spl436','url("data:image/svg+xml,'+encodeURIComponent(svg)+'")')}catch(e){}setTimeout(function(){r.classList.add('ready436')},6000)})()</script></head>
 <body>
 <header class="topbar">
   <div class="topbar-inner">
@@ -5594,6 +5597,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.34 · Ajustes claros y formatos de streaming", "Más fácil de usar", "Configuración ahora se abre como una lista ordenada: arriba, Oscuro/Claro y el tamaño de la letra; abajo, cada sección con su ícono y una frase, y un buscador de ajustes. Cada sección se abre aparte con un botón para volver. Las plantillas Verde noche, Cereza y Rojo play de Mi estilo ahora traen su formato: panel lateral, barra de vidrio o barra arriba con buscador, chips y carruseles. Se corrigieron los logos y las descripciones de las demás plantillas. Al abrir, NOTED muestra su logo hasta que está lista, sin pasar por la interfaz vieja, y si el celular abrió una copia vieja se actualiza sola. El modo desarrollador se puede prender desde Configuración y destraba la personalización."],
   ["4.0.33 · Simple de verdad, todo centrado", "Lo justo y nada más", "Simple ahora es mínima: el inicio es un saludo, un buscador, el botón Calificar y tus últimos discos; Biblioteca, Artistas y Buscar quedan en título, barra de búsqueda y la lista. En el celular los títulos, el disco en portada y los encabezados van centrados en todas las identidades. La app instalada ahora pregunta por versiones nuevas cada vez que la abrís y te avisa con un botón «Actualizar», y el ícono cambió de nombre para que el celular lo tome."], ["4.0.32 · Simple, con aire y logros que cuestan", "Menos ruido, más NOTED", "Nueva identidad Simple, la inicial: solo lo necesario (tus discos, calificar y buscar), sin secciones de actividad, temporada ni novedades. La personalización (identidades, colores, letras, qué se ve en cada pantalla) se desbloquea al calificar tu 5.º disco y es opcional. Los niveles ahora cuestan: ya no se suben de golpe con el primer disco y los retos dan menos experiencia. Más márgenes en el celular, el logo ya no cambia en capas al cargar y el ícono de la app ahora es el logo de NOTED."], ["4.0.31 · Hecha para el celular", "Ahora sí se siente app", "En el celular, NOTED ahora se maneja como una app: barra de arriba limpia que muestra el nombre de la pantalla al bajar, barra de pestañas de borde a borde con Calificar como botón redondo, ventanas y confirmaciones que suben desde abajo y se cierran deslizando hacia abajo, títulos grandes a la izquierda, filas de botones que se deslizan de costado y el menú «…» como hoja de opciones. Tocar la pestaña en la que estás te lleva arriba de todo."], ["4.0.30 · Copia automática y app para el celular", "Tu archivo, a salvo y en el bolsillo", "Copia automática opcional: elegís un archivo y NOTED lo actualiza solo cada vez que cambiás algo, o te recuerda hacer una copia cada 7, 14 o 30 días. En el celular, botones más grandes para el dedo, letra que se lee sin forzar, campos que no agrandan la pantalla y se puede instalar como app con su ícono y accesos a Calificar, Biblioteca y Buscar."], ["4.0.29 · Editorial de diario y menú pulido", "Un diario de verdad", "Editorial ahora parece un diario de verdad: papel con grano, fecha bien escrita con número de edición, títulos en serif, botones en versalitas, todo en ángulo recto y separado por filetes. El menú a un lado o abajo ya no se pisa con el disco de Vinilo, la barra de Terminal ni los paneles de juego, y el selector muestra dibujitos de cada lugar."], ["4.0.28 · El menú donde quieras", "Arriba, a un lado o abajo", "En Identidad elegís dónde va el menú en pantallas anchas: el que trae cada estilo, arriba, como barra al costado o en una bandeja flotante abajo. Funciona con todas las identidades; en el celular sigue abajo."],
   ["4.0.27 · Cambio de modo al toque", "Claro y oscuro sin trabas", "Pasar de oscuro a claro ya no traba la página: el modo nuevo se abre en un círculo desde donde tocaste. Las plantillas de Mi estilo tienen escenas propias y, al pasar el mouse, te muestran su otro modo."],
   ["4.0.26 · Repaso general", "Más claro y más seguro", "Eliminar un álbum ahora pide confirmación, como ya pasaba con las canciones. En modo claro se leen mejor las notas de colores, las etiquetas de Artistas, los avisos de Noticias y la nota grande de cada disco."],
@@ -16534,22 +16538,22 @@ saveArtist=async function(a){
   /* ---------- estilos propios ---------- */
   const FONTS={outfit:["Outfit","'Outfit',ui-sans-serif,system-ui,sans-serif"],inter:["Inter","Inter,ui-sans-serif,system-ui,'Segoe UI',sans-serif"],grotesk:["Grotesk","'Space Grotesk',Inter,ui-sans-serif,sans-serif"],montserrat:["Montserrat","'Montserrat',Inter,ui-sans-serif,sans-serif"],system:["Sistema","system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"],serif:["Serif","'Playfair Display',Georgia,serif"],display:["Display","'Archivo Black',Impact,sans-serif"],bebas:["Bebas","'Bebas Neue',Impact,sans-serif"],mono:["Mono","'Space Mono',ui-monospace,Consolas,monospace"]};
   const BODY_FONTS=['outfit','inter','grotesk','montserrat','system','mono'];
-  const SENUM={logo:['tune','editorial','vinilo','zine','neon','cassette','minimal'],font:BODY_FONTS,head:Object.keys(FONTS),weight:['500','700','900'],upper:['off','on'],bar:['glass','solid'],shadow:['none','soft','hard'],radius:['sharp','soft','round'],buttons:['pill','round','square'],cards:['fill','outline','glass'],covers:['square','round','disc'],bg:['flat','grain','aura','dots']};
+  const SENUM={lay:['libre','lateral','vidrio','carrusel'],logo:['tune','editorial','vinilo','zine','neon','cassette','minimal'],font:BODY_FONTS,head:Object.keys(FONTS),weight:['500','700','900'],upper:['off','on'],bar:['glass','solid'],shadow:['none','soft','hard'],radius:['sharp','soft','round'],buttons:['pill','round','square'],cards:['fill','outline','glass'],covers:['square','round','disc'],bg:['flat','grain','aura','dots']};
   const P=(bg,surface,text)=>({bg,surface,text});
   const TEMPLATES={
     oro:{lvl:4,name:'Disco de oro',desc:'Recompensa del nivel 4: negro cálido, dorado y discos.',logo:'vinilo',accent:'#d4af37',font:'montserrat',head:'serif',weight:'700',upper:'off',bar:'glass',shadow:'soft',radius:'soft',buttons:'pill',cards:'outline',covers:'disc',bg:'aura',dark:P('#0d0b07','#17130b','#f7ecd2'),light:P('#fbf6ea','#ffffff','#2a2112')},
     platino:{lvl:8,name:'Platino',desc:'Recompensa del nivel 8: plata fría, vidrio y brillo.',logo:'minimal',accent:'#9fc3e6',font:'inter',head:'grotesk',weight:'700',upper:'off',bar:'glass',shadow:'soft',radius:'round',buttons:'round',cards:'glass',covers:'disc',bg:'aura',dark:P('#0b0e12','#141a21','#eef4fa'),light:P('#f3f6f9','#ffffff','#141a21')},
-    holo:{lvl:12,name:'Holograma',desc:'Recompensa del nivel 12: violeta, puntos y títulos enormes.',logo:'neon',accent:'#b48cff',font:'grotesk',head:'display',weight:'900',upper:'on',bar:'glass',shadow:'hard',radius:'round',buttons:'pill',cards:'glass',covers:'round',bg:'dots',dark:P('#0a0814','#141026','#f3efff'),light:P('#f6f3ff','#ffffff','#1b1530')},
-    medianoche:{lvl:15,name:'Medianoche dorada',desc:'Recompensa del nivel 15: azul noche, oro y casete.',logo:'cassette',accent:'#e9b949',font:'outfit',head:'bebas',weight:'700',upper:'on',bar:'solid',shadow:'soft',radius:'sharp',buttons:'square',cards:'fill',covers:'square',bg:'grain',dark:P('#05070d','#0e1220','#f4ead2'),light:P('#f7f3ea','#ffffff','#121624')},
-    verde:{name:'Verde noche',desc:'Negro, verde intenso y portadas grandes, como las apps de streaming.',logo:'tune',accent:'#1ed760',font:'montserrat',head:'montserrat',weight:'900',upper:'off',bar:'solid',shadow:'none',radius:'soft',buttons:'pill',cards:'fill',covers:'square',bg:'flat',dark:P('#121212','#181818','#ffffff'),light:P('#ffffff','#f4f4f4','#121212')},
-    cereza:{name:'Cereza',desc:'Blanco limpio, rojo cereza y vidrio, al estilo de las apps de la manzana.',logo:'minimal',accent:'#fa2d48',font:'inter',head:'inter',weight:'700',upper:'off',bar:'glass',shadow:'soft',radius:'round',buttons:'round',cards:'fill',covers:'round',bg:'flat',dark:P('#1c1c1e','#2c2c2e','#f5f5f7'),light:P('#ffffff','#f5f5f7','#1d1d1f')},
-    rojo:{name:'Rojo play',desc:'Negro de video, rojo brillante y botones píldora.',logo:'neon',accent:'#ff0033',font:'system',head:'inter',weight:'700',upper:'off',bar:'solid',shadow:'none',radius:'soft',buttons:'pill',cards:'fill',covers:'square',bg:'flat',dark:P('#030303','#181818','#f1f1f1'),light:P('#ffffff','#f2f2f2','#0f0f0f')},
-    pulso:{name:'Pulso',desc:'Negro profundo, coral y botones de vidrio.',logo:'tune',accent:'#ff6b57',font:'outfit',head:'outfit',weight:'700',upper:'off',bar:'glass',shadow:'none',radius:'round',buttons:'pill',cards:'glass',covers:'round',bg:'flat',dark:P('#07070a','#0f0f14','#f6f6f8'),light:P('#f6f6f8','#ffffff','#0c0c10')},
-    editorial:{name:'Editorial',desc:'Sin marcos: portada de revista y el menú en una franja que queda al bajar.',logo:'editorial',accent:'#ff6a3d',font:'inter',head:'serif',weight:'700',upper:'off',bar:'solid',shadow:'none',radius:'soft',buttons:'round',cards:'outline',covers:'square',bg:'grain',dark:P('#0f0d0b','#161310','#f2ece2'),light:P('#f3eee5','#faf6ef','#1c1814')},
-    vinilo:{name:'Vinilo',desc:'Sin barra arriba: todo se maneja desde una bandeja con su disco, abajo.',logo:'vinilo',accent:'#e8b04b',font:'grotesk',head:'grotesk',weight:'700',upper:'off',bar:'solid',shadow:'none',radius:'round',buttons:'pill',cards:'fill',covers:'disc',bg:'grain',dark:P('#0b1210','#101916','#efe9d8'),light:P('#efe9d8','#f8f4e8','#13201b')},
-    zine:{name:'Fanzine',desc:'Marcador, resaltador y recortes pegados con cinta.',logo:'zine',accent:'#ffe14a',font:'inter',head:'display',weight:'500',upper:'on',bar:'solid',shadow:'hard',radius:'sharp',buttons:'square',cards:'outline',covers:'square',bg:'flat',dark:P('#0a0a0a','#121212','#ffffff'),light:P('#fbfaf5','#ffffff','#0a0a0a')},
-    neon:{name:'Neón',desc:'Violeta de madrugada, brillo magenta y horizonte en grilla.',logo:'neon',accent:'#ff3df2',font:'grotesk',head:'montserrat',weight:'900',upper:'off',bar:'glass',shadow:'soft',radius:'round',buttons:'pill',cards:'glass',covers:'round',bg:'aura',dark:P('#0b0614','#120a20','#f6eeff'),light:P('#f7f2ff','#ffffff','#1a0f2e')},
-    cassette:{name:'Cassette',desc:'Madera setentosa, casetera que gira y letra a mano.',logo:'cassette',accent:'#ff8a3d',font:'montserrat',head:'bebas',weight:'500',upper:'on',bar:'solid',shadow:'none',radius:'soft',buttons:'round',cards:'fill',covers:'round',bg:'grain',dark:P('#16100b','#1f1710','#f7e8d0'),light:P('#f5ead6','#fbf3e4','#2a1d12')},
+    holo:{lvl:12,name:'Holograma',desc:'Recompensa del nivel 12: violeta, puntos y títulos enormes.',logo:'tune',accent:'#b48cff',font:'grotesk',head:'display',weight:'900',upper:'on',bar:'glass',shadow:'hard',radius:'round',buttons:'pill',cards:'glass',covers:'round',bg:'dots',dark:P('#0a0814','#141026','#f3efff'),light:P('#f6f3ff','#ffffff','#1b1530')},
+    medianoche:{lvl:15,name:'Medianoche dorada',desc:'Recompensa del nivel 15: azul noche, oro y títulos altos.',logo:'vinilo',accent:'#e9b949',font:'outfit',head:'bebas',weight:'700',upper:'on',bar:'solid',shadow:'soft',radius:'sharp',buttons:'square',cards:'fill',covers:'square',bg:'grain',dark:P('#05070d','#0e1220','#f4ead2'),light:P('#f7f3ea','#ffffff','#121624')},
+    verde:{lay:'lateral',name:'Verde noche',desc:'Formato de app de streaming: panel lateral, fondo negro, verde intenso y tus discos como accesos rápidos.',logo:'tune',accent:'#1ed760',font:'montserrat',head:'montserrat',weight:'900',upper:'off',bar:'solid',shadow:'none',radius:'soft',buttons:'pill',cards:'fill',covers:'square',bg:'flat',dark:P('#121212','#181818','#ffffff'),light:P('#ffffff','#f4f4f4','#121212')},
+    cereza:{lay:'vidrio',name:'Cereza',desc:'Formato de la app de la manzana: barra lateral de vidrio, títulos grandes, rojo cereza y carruseles de tapas.',logo:'tune',accent:'#fa2d48',font:'inter',head:'inter',weight:'700',upper:'off',bar:'glass',shadow:'soft',radius:'round',buttons:'round',cards:'fill',covers:'round',bg:'flat',dark:P('#1c1c1e','#2c2c2e','#f5f5f7'),light:P('#ffffff','#f5f5f7','#1d1d1f')},
+    rojo:{lay:'carrusel',name:'Rojo play',desc:'Formato de app de video musical: barra arriba con buscador, chips de géneros y carruseles sobre negro.',logo:'tune',accent:'#ff0033',font:'system',head:'inter',weight:'700',upper:'off',bar:'solid',shadow:'none',radius:'soft',buttons:'pill',cards:'fill',covers:'square',bg:'flat',dark:P('#030303','#181818','#f1f1f1'),light:P('#ffffff','#f2f2f2','#0f0f0f')},
+    pulso:{lay:'libre',name:'Pulso',desc:'Negro profundo, coral y botones de vidrio.',logo:'tune',accent:'#ff6b57',font:'outfit',head:'outfit',weight:'700',upper:'off',bar:'glass',shadow:'none',radius:'round',buttons:'pill',cards:'glass',covers:'round',bg:'flat',dark:P('#07070a','#0f0f14','#f6f6f8'),light:P('#f6f6f8','#ffffff','#0c0c10')},
+    editorial:{name:'Editorial',desc:'Papel cálido, títulos en serif y naranja de tinta.',logo:'editorial',accent:'#ff6a3d',font:'inter',head:'serif',weight:'700',upper:'off',bar:'solid',shadow:'none',radius:'soft',buttons:'round',cards:'outline',covers:'square',bg:'grain',dark:P('#0f0d0b','#161310','#f2ece2'),light:P('#f3eee5','#faf6ef','#1c1814')},
+    vinilo:{name:'Vinilo',desc:'Verde bosque, dorado y tapas redondas como discos.',logo:'vinilo',accent:'#e8b04b',font:'grotesk',head:'grotesk',weight:'700',upper:'off',bar:'solid',shadow:'none',radius:'round',buttons:'pill',cards:'fill',covers:'disc',bg:'grain',dark:P('#0b1210','#101916','#efe9d8'),light:P('#efe9d8','#f8f4e8','#13201b')},
+    zine:{name:'Fanzine',desc:'Amarillo resaltador, negro y bordes duros.',logo:'zine',accent:'#ffe14a',font:'inter',head:'display',weight:'500',upper:'on',bar:'solid',shadow:'hard',radius:'sharp',buttons:'square',cards:'outline',covers:'square',bg:'flat',dark:P('#0a0a0a','#121212','#ffffff'),light:P('#fbfaf5','#ffffff','#0a0a0a')},
+    neon:{name:'Neón',desc:'Violeta de madrugada y brillo magenta.',logo:'tune',accent:'#ff3df2',font:'grotesk',head:'montserrat',weight:'900',upper:'off',bar:'glass',shadow:'soft',radius:'round',buttons:'pill',cards:'glass',covers:'round',bg:'aura',dark:P('#0b0614','#120a20','#f6eeff'),light:P('#f7f2ff','#ffffff','#1a0f2e')},
+    cassette:{name:'Cassette',desc:'Madera setentosa, naranja y letras altas.',logo:'vinilo',accent:'#ff8a3d',font:'montserrat',head:'bebas',weight:'500',upper:'on',bar:'solid',shadow:'none',radius:'soft',buttons:'round',cards:'fill',covers:'round',bg:'grain',dark:P('#16100b','#1f1710','#f7e8d0'),light:P('#f5ead6','#fbf3e4','#2a1d12')},
     minimal:{name:'Mínimo',desc:'Blanco y negro, sin bordes ni ruido.',logo:'minimal',accent:'#3d7bff',font:'inter',head:'inter',weight:'700',upper:'off',bar:'solid',shadow:'none',radius:'soft',buttons:'round',cards:'fill',covers:'round',bg:'flat',dark:P('#0e0e0f','#141415','#ededee'),light:P('#ffffff','#fafafa','#111113')}
   };
   const pal=(p,f)=>({bg:HEX.test(p?.bg||'')?p.bg.toLowerCase():f.bg,surface:HEX.test(p?.surface||'')?p.surface.toLowerCase():f.surface,text:HEX.test(p?.text||'')?p.text.toLowerCase():f.text});
@@ -16672,7 +16676,7 @@ body[data-theme402="custom"]{--sans:${FONTS[s.font][1]};--head402:${FONTS[s.head
     b.classList.toggle('next402',o.theme!=='classic');
     customCSS(o.custom);
     const C=o.theme==='custom'?o.custom:null;
-    Object.assign(b.dataset,{hide402:o.hide.join(' '),cUpper:C?.upper||'',cBar:C?.bar||'',cShadow:C?.shadow||'',cCards:C?.cards||''});
+    Object.assign(b.dataset,{hide402:o.hide.join(' '),cLay:C?.lay&&C.lay!=='libre'?C.lay:'',cUpper:C?.upper||'',cBar:C?.bar||'',cShadow:C?.shadow||'',cCards:C?.cards||''});
     b.dataset.simple433=o.theme==='simple'?'1':'';Object.assign(b.dataset,{theme402:o.theme==='simple'?'tune':o.theme,uiHead:o.headFont,uiItalic:o.italic,uiRadius:o.radius==='theme'?T.radius:o.radius,uiButtons:o.buttons==='theme'?T.buttons:o.buttons,uiCards:o.cards==='theme'?(C?.cards||'theme'):o.cards,uiNav:o.nav,uiCovers:o.covers==='theme'?T.covers:o.covers,uiBg:o.bg==='theme'?T.bg:o.bg,uiMotion:o.motion,uiSig:o.signature,uiArtistView:o.artistView,uiCardPhoto:o.cardPhoto});
     if(o.accent){b.style.setProperty('--accent',o.accent);b.style.setProperty('--accent2',`color-mix(in srgb, ${o.accent} 55%, white)`);b.style.setProperty('--accent-ink402',inkOn(o.accent))}
     else{b.style.removeProperty('--accent');b.style.removeProperty('--accent2');b.style.setProperty('--accent-ink402','#ffffff')}
@@ -17043,19 +17047,19 @@ body[data-theme402="custom"]{--sans:${FONTS[s.font][1]};--head402:${FONTS[s.head
   const tgl=(key,label,on,attr='data-hide-key402')=>`<button type="button" class="tg402" role="switch" aria-checked="${on}" ${attr}="${key}"><span class="kn402" aria-hidden="true"></span><span>${label}</span></button>`;
   const toggles=(o,title)=>{const g=HIDE.find(x=>x[0]===title);return `<div class="tgs402">${g[1].map(([k,l])=>tgl(k,l,!o.hide.includes(k))).join('')}</div>`};
   const nativeSearch=k=>document.querySelector(`#settingsRoot [data-settings-pane="search"] input[data-n390="${k}"]`);
-  const LOGO_NAMES=[['tune','Píldora'],['editorial','Sello'],['vinilo','Disco'],['zine','Estampa'],['neon','Neón'],['cassette','Cinta'],['minimal','Mínimo']];
+  const LOGO_NAMES=[['tune','Píldora'],['editorial','Sello'],['vinilo','Disco'],['minimal','Bloques'],['zine','Brutal'],['neon','Ventanas'],['cassette','Terminal']];
   const artLogo=(k,accent)=>`<span class="logo402 logo-${k}402">${LOGOS[k]().replace(/var\(--accent\)/g,accent).replace(/var\(--accent-ink402\)/g,inkOn(accent))}</span>`;
   let mioView='edit',editMode='';
   function mioHTML(o){
     const s=o.theme==='custom'?o.custom:null;
     const yours=`<div class="mystyles402">${o.styles.map(st=>`<button type="button" class="mys402 ${s&&s.id===st.id?'on':''}" data-style-pick402="${st.id}" style="--t0:${st.dark.bg};--t1:${st.dark.surface};--t2:${st.accent};--t3:${st.dark.text}"><i aria-hidden="true"></i><b>${esc(st.name)}</b></button>`).join('')}<button type="button" class="mys402 add402" data-new402><i aria-hidden="true">+</i><b>Nuevo estilo</b></button></div>`;
-    const tpl=`<div class="tpls402">${Object.entries(TEMPLATES).sort((a,b)=>(a[1].lvl||0)-(b[1].lvl||0)).map(([k,t])=>`<button type="button" class="tpl402${lockLv(t)?' lock402':''}" data-tpl402="${k}"${lockLv(t)?` aria-label="${esc(t.name)}: se desbloquea en el nivel ${t.lvl}"`:''} style="--t0:${t.dark.bg};--t1:${t.dark.surface};--t2:${t.accent};--t3:${t.dark.text};--l0:${t.light.bg};--l1:${t.light.surface};--l3:${t.light.text};--tr:${t.radius==='sharp'?'2px':t.radius==='soft'?'7px':'12px'}"><span class="tpl-art402">${[0,1].map(i=>`<span class="half402 ${i?'lt402':''}"><span class="mini402"><span class="mlogo402">${artLogo(t.logo,t.accent)}</span><i></i><i></i><b></b></span></span>`).join('')}</span><span class="tpl-meta402"><b style="font-family:${FONTS[t.head][1].replace(/"/g,'')};font-weight:${t.weight};${t.upper==='on'?'text-transform:uppercase':''}">${esc(t.name)}</b><small>${esc(t.desc)}</small>${t.lvl?`<em class="lvl402">${lockLv(t)?'🔒 Nivel '+t.lvl:'✓ Recompensa'}</em>`:''}</span></button>`).join('')}</div>`;
+    const tpl=`<div class="tpls402">${Object.entries(TEMPLATES).sort((a,b)=>(a[1].lvl||0)-(b[1].lvl||0)).map(([k,t])=>`<button type="button" class="tpl402${lockLv(t)?' lock402':''}" data-tpl402="${k}"${lockLv(t)?` aria-label="${esc(t.name)}: se desbloquea en el nivel ${t.lvl}"`:''} style="--t0:${t.dark.bg};--t1:${t.dark.surface};--t2:${t.accent};--t3:${t.dark.text};--l0:${t.light.bg};--l1:${t.light.surface};--l3:${t.light.text};--tr:${t.radius==='sharp'?'2px':t.radius==='soft'?'7px':'12px'}"><span class="tpl-art402">${[0,1].map(i=>`<span class="half402 ${i?'lt402':''}"><span class="mini402"><span class="mlogo402">${artLogo(t.logo,t.accent)}</span><i></i><i></i><b></b></span></span>`).join('')}</span><span class="tpl-meta402"><b style="font-family:${FONTS[t.head][1].replace(/"/g,'')};font-weight:${t.weight};${t.upper==='on'?'text-transform:uppercase':''}">${esc(t.name)}</b><small>${esc(t.desc)}</small>${t.lay&&t.lay!=='libre'?'<em class="lay436">Formato</em>':''}${t.lvl?`<em class="lvl402">${lockLv(t)?'🔒 Nivel '+t.lvl:'✓ Recompensa'}</em>`:''}</span></button>`).join('')}</div>`;
     const head=`<h3>Mi estilo</h3>`;
-    if(!s||mioView==='new')return `${head}<p>Armá tu propio estilo: colores para modo oscuro y claro, letras, logo, formas y superficies. Se guarda solo y podés tener varios.</p>${o.styles.length?`<h4 class="sub402">Tus estilos</h4>${yours}`:''}<h4 class="sub402">Empezar desde una plantilla</h4>${tpl}<div class="reset402"><button type="button" class="link402" data-import402>Importar un estilo con código</button>${s?` · <button type="button" class="link402" data-back402>Volver a editar «${esc(s.name)}»</button>`:''}</div>`;
+    if(!s||mioView==='new')return `${head}<p>Armá tu propio estilo: colores para modo oscuro y claro, letras, logo, formas y formato. Se guarda solo y podés tener varios. Las plantillas que dicen «Formato» también cambian dónde va el menú.</p>${o.styles.length?`<h4 class="sub402">Tus estilos</h4>${yours}`:''}<h4 class="sub402">Empezar desde una plantilla</h4>${tpl}<div class="reset402"><button type="button" class="link402" data-import402>Importar un estilo con código</button>${s?` · <button type="button" class="link402" data-back402>Volver a editar «${esc(s.name)}»</button>`:''}</div>`;
     const m=editMode||(document.documentElement.dataset.theme==='light'?'light':'dark'),p=s[m],other=m==='dark'?'claro':'oscuro';
     const color=(f,v,label)=>row(label,`<label class="color402"><input type="color" data-scolor402="${f}" value="${v}"><code>${v}</code></label>`);
     return `${head}<p>Estás editando «${esc(s.name)}». Cada cambio se guarda solo y se ve al instante en toda la app.</p>${yours}
-      ${group(row('Nombre',`<input id="styleName402" maxlength="30" value="${esc(s.name)}" autocomplete="off">`),row('Logo',seg('s:logo',LOGO_NAMES,s.logo)))}
+      ${group(row('Nombre',`<input id="styleName402" maxlength="30" value="${esc(s.name)}" autocomplete="off">`),row('Logo',seg('s:logo',LOGO_NAMES,s.logo)),row('Formato',seg('s:lay',[['libre','Libre'],['lateral','Panel lateral'],['vidrio','Vidrio'],['carrusel','Carruseles']],s.lay||'libre'),'Dónde va el menú y cómo se ordenan tus discos.'))}
       <h4 class="sub402">Colores · modo ${m==='dark'?'oscuro':'claro'} <button type="button" class="link402" data-swap402="${m==='dark'?'light':'dark'}">Editar el modo ${other}</button></h4>
       ${group(color('bg',p.bg,'Fondo'),color('surface',p.surface,'Tarjetas y paneles'),color('text',p.text,'Texto'),color('accent',s.accent,'Acento'))}
       <h4 class="sub402">Letras</h4>
@@ -20950,7 +20954,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest?.('#dev414 
    theme:async()=>{const ks=globalThis.N416?.themeKeys?.()||[];if(!ks.length)return;const k=pick(ks);await saveSetting('ui402',{...(state.settings?.ui402||{}),theme:k});window.applyUI402?.();T('Identidad: '+k)},
    mode:async()=>{const want=document.documentElement.dataset.theme==='light'?'dark':'light';const p={...(state.settings.prefs||{}),theme:want};state.settings.prefs=p;try{applyPrefs()}catch{}try{await saveSetting('prefs',p)}catch{}try{window.applyUI402?.()}catch{}T(want==='light'?'Modo claro.':'Modo oscuro.')},
    photos:async()=>{const miss=(state.artists||[]).filter(a=>!a.avatarImageId&&!a.avatarRemoteUrl);if(!miss.length){T('Todos tus artistas ya tienen foto.');return}T(`Buscando ${miss.length} ${miss.length===1?'foto':'fotos'}…`);let ok=0;for(const a of miss){if(await wt(globalThis.N416?.ensurePhoto?.(a),12000))ok++}T(`Listo: ${ok} de ${miss.length} con foto nueva.`);try{renderCurrent()}catch{}},
-   diag:async()=>{const txt=[`NOTED ${globalThis.NOTED_VERSION||''}`.trim(),info(),`vista: ${state.currentView}`,`identidad: ${state.settings?.ui402?.theme||'tune'}`,`modo: ${document.documentElement.dataset.theme}`,`pantalla: ${innerWidth}×${innerHeight}`,`navegador: ${navigator.userAgent}`].join('\n');try{await navigator.clipboard.writeText(txt);T('Diagnóstico copiado.')}catch{prompt('Copiá esto:',txt)}},
+   diag:async()=>{const txt=[`NOTED ${globalThis.NOTED_VERSION||''}`.trim(),info(),`vista: ${state.currentView}`,`identidad: ${state.settings?.ui402?.theme||'tune'}`,`modo: ${document.documentElement.dataset.theme}`,`pantalla: ${innerWidth}×${innerHeight}`,`navegador: ${navigator.userAgent}`].join('\n');try{await navigator.clipboard.writeText(txt);T('Diagnóstico copiado.')}catch{try{await askPrompt403('Copiá esto:',txt,{title:'Diagnóstico',ok:'Listo',cancel:'',multiline:true,readonly:true})}catch{T('No se pudo copiar el diagnóstico.')}}},
    storage:async()=>{try{const e=await navigator.storage.estimate();T(`Usás ${(e.usage/1048576).toFixed(1)} MB de ${(e.quota/1073741824).toFixed(1)} GB disponibles.`)}catch{T('Este navegador no informa el espacio.')}},pura:()=>{$('#dev414')?.remove();globalThis.N410?.openPura()},trk:()=>{$('#dev414')?.remove();unlockTrackym()},intro:()=>{$('#dev414')?.remove();intro(true)},reload:()=>location.reload(),
    off:()=>{localStorage.removeItem(DEVK);$('#dev414')?.remove();fab();T('Modo desarrollador apagado.')}}[k];
   if(act){b.disabled=true;try{await act()}catch(err){console.warn(err);T('Algo falló: '+(err?.message||err))}b.disabled=false;const inf=$('#dev414 .inf414');if(inf)inf.textContent=info()}},true);
@@ -23802,12 +23806,12 @@ html[data-theme] body[data-theme402][data-theme402][data-theme402][data-lock433=
 const NEED=5,UK='noted_unlock433',SK='noted_lockseen433';
 const ui=()=>{try{return window.ui402?ui402():{}}catch{return{}}};
 const rated=()=>{try{return(state.albums||[]).filter(a=>!a.standaloneTrack&&a.score!=null&&!isNaN(a.score)).length}catch{return 0}};
-const isLocked=()=>{if(localStorage.getItem(UK)==='1')return false;if(typeof state==='undefined'||!state.settings)return false;return ui().theme==='simple'&&rated()<NEED};
+const isLocked=()=>{if(localStorage.getItem(UK)==='1'||localStorage.getItem('noted_devid416')==='1')return false;if(typeof state==='undefined'||!state.settings)return false;return ui().theme==='simple'&&rated()<NEED};
 let last=null;
 function pill(){if(document.querySelector('.pill433'))return;const d=document.createElement('div');d.className='pill433';d.setAttribute('role','status');
   d.innerHTML='<span><b>Desbloqueaste la personalización</b>Identidades, colores y cómo se ve cada pantalla. Es opcional: si te gusta así, no toques nada.</span><button type="button" class="go433">Ver</button><button type="button" class="x433" aria-label="Cerrar">×</button>';
   d.addEventListener('click',e=>{if(e.target.closest('.go433')){d.remove();openStudio()}else if(e.target.closest('.x433'))d.remove()});document.body.appendChild(d);setTimeout(()=>d.remove(),15000)}
-function openStudio(){const b=[...document.querySelectorAll('.top-actions .header-icon')].find(x=>!x.matches('.news406btn,.np37-profile-access'));b?.click();setTimeout(()=>document.querySelector('[data-track402="x402-identidad"]')?.click(),500)}
+function openStudio(){try{openSettingsDrawer('x402-identidad')}catch{}}
 function check(){
   if(typeof state==='undefined'||!state.settings)return;
   const n=rated();
@@ -23965,5 +23969,413 @@ window.NOTED_435={home};
 </script>
 
 <!--435-end-->
+<!--436-start-->
+<style id="noted-436-css">
+/* 4.0.34 · arranque sin capas, formatos de streaming en Mi estilo y Ajustes más simples */
+
+/* ======================================================================
+   FORMATOS DE MI ESTILO
+   body[data-c-lay] aparece solo con un estilo propio que tenga formato.
+   ====================================================================== */
+.tpl-meta402 em.lay436{display:inline-block;margin-top:6px;margin-right:6px;padding:2px 8px;border-radius:999px;font-style:normal;font-size:.7rem;font-weight:800;letter-spacing:.04em;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent)}
+
+/* --- lo común a los tres: títulos a la izquierda, como en esas apps --- */
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .main :is(.view .page-head h1,#view-library .lib406 h1,.n39h-greet h1,.ns27-top h1,#view-search .n38 h1){text-align:left!important;margin-left:0!important;margin-right:auto!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .view .page-head{align-items:flex-start!important;text-align:left!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .view .page-head > *{text-align:left!important;align-items:flex-start}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .view .page-head .page-actions{justify-content:flex-start!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-library .lib406:not(.hidden){text-align:left!important;align-items:flex-start!important;justify-items:start!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-library .lib406 :is(.lib-meta407,.lib-row406){justify-content:flex-start!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .n39h-greet{text-align:left!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .n39h-greet p{margin-left:0!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] :is(.ns27-top,#view-search .n38-eyebrow,#view-search .n38 > p){text-align:left!important;align-items:flex-start!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .main h1{font-weight:900!important;letter-spacing:-.03em!important}
+html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .nh-section-title h2{font-weight:800!important;letter-spacing:-.02em!important}
+/* el botón de calificar del celular deja de flotar: una pestaña más */
+@media (max-width:999px){
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button svg{padding:4px!important;background:none!important}
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409{color:var(--muted)!important}
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409 svg{width:22px!important;height:22px!important;padding:4px!important;margin-top:0!important;border-radius:0!important;background:none!important;color:currentColor!important;box-shadow:none!important}
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409.active{color:var(--text)!important}
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409) svg{background:none!important}
+}
+/* carruseles horizontales en el inicio (vidrio y carruseles) */
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid,
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid{display:grid!important;grid-auto-flow:column!important;grid-template-columns:none!important;grid-template-rows:none!important;grid-auto-columns:var(--cw436,170px)!important;gap:18px!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px!important;margin-right:calc(-1 * var(--bleed436,0px))!important;padding-right:var(--bleed436,0px)!important}
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid::-webkit-scrollbar,
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid::-webkit-scrollbar{display:none}
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > *,
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > *{scroll-snap-align:start;width:auto!important;min-width:0!important;max-width:none!important}
+@media (max-width:999px){
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402],
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402]{--cw436:142px;--bleed436:20px}
+}
+
+/* ---------------------------------------------------------------- LATERAL */
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315){border:0!important;box-shadow:none!important;border-radius:8px!important;transition:background .2s ease!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315) .art{border-radius:6px!important;box-shadow:0 8px 24px rgba(0,0,0,.45)!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .btn.accent{border-radius:999px!important;font-weight:800!important}
+@media (min-width:1000px){
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402]{background:color-mix(in srgb,var(--bg) 55%,#000)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] header.topbar{position:fixed!important;left:8px!important;top:8px!important;bottom:8px!important;right:auto!important;width:272px!important;height:auto!important;min-height:0!important;margin:0!important;transform:none!important;filter:none!important;border:0!important;border-radius:8px!important;background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important;z-index:60!important;overflow:visible!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .topbar-inner{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;height:100%!important;min-height:0!important;width:auto!important;max-width:none!important;margin:0!important;padding:22px 12px 14px!important;gap:4px!important;transform:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .topbar-inner .brand-button{align-self:flex-start!important;margin:0 0 22px 10px!important;transform:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav{position:static!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:2px!important;width:100%!important;height:auto!important;margin:0!important;padding:0!important;transform:none!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav button{width:100%!important;height:44px!important;padding:0 12px!important;margin:0!important;gap:16px!important;justify-content:flex-start!important;flex-direction:row!important;text-align:left!important;border:0!important;border-radius:6px!important;background:none!important;box-shadow:none!important;color:var(--muted)!important;font-weight:700!important;font-size:.95rem!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav button:hover{color:var(--text)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav button.active{color:var(--text)!important;background:color-mix(in srgb,var(--text) 9%,transparent)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav button::before,
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav button::after{display:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .top-actions{position:static!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;justify-content:flex-start!important;gap:6px!important;margin:auto 0 0!important;width:100%!important;height:auto!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .top-actions .clk421{flex:0 0 100%!important;order:9!important;position:static!important;text-align:center!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .more-popover{left:0!important;right:auto!important;top:auto!important;bottom:calc(100% + 8px)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .app-shell{margin:0 0 0 288px!important;padding:8px 8px 8px 0!important;width:auto!important;max-width:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .main{max-width:none!important;width:auto!important;margin:0!important;min-height:calc(100vh - 16px)!important;border-radius:8px!important;padding:28px 32px 90px!important;background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 24%,var(--bg)) 0,var(--bg) 360px)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315){background:transparent!important;padding:12px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315):hover{background:color-mix(in srgb,var(--text) 8%,transparent)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #miniPlayer{left:calc(50% + 144px)!important}
+}
+@media (max-width:999px){
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2{border-top:0!important;padding-top:22px!important;background:linear-gradient(to top,var(--bg) 58%,color-mix(in srgb,var(--bg) 0%,transparent))!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409) svg{color:var(--text)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] header.topbar{background:var(--bg)!important;border-bottom:0!important;box-shadow:none!important}
+}
+/* los últimos discos como accesos rápidos (celular: dos columnas; compu: más) */
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid{display:grid!important;grid-template-columns:1fr 1fr!important;grid-auto-flow:row!important;gap:8px!important;overflow:visible!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item{display:grid!important;grid-template-columns:56px minmax(0,1fr)!important;grid-template-rows:1fr 1fr!important;align-items:center!important;column-gap:10px!important;height:56px!important;min-height:0!important;width:auto!important;padding:0 8px 0 0!important;margin:0!important;border-radius:6px!important;overflow:hidden!important;background:color-mix(in srgb,var(--text) 9%,var(--bg))!important;text-align:left!important;box-shadow:none!important;transform:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art{grid-column:1!important;grid-row:1 / 3!important;width:56px!important;height:56px!important;min-height:0!important;aspect-ratio:1!important;margin:0!important;border-radius:0!important;box-shadow:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .nh-library-title352{grid-column:2!important;grid-row:1!important;align-self:end!important;margin:0!important;font-size:.8rem!important;font-weight:800!important;line-height:1.15!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .nh-library-artist352{grid-column:2!important;grid-row:2!important;align-self:start!important;margin:2px 0 0!important;font-size:.72rem!important;line-height:1.15!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > :not(.art,.nh-library-title352,.nh-library-artist352){display:none!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item:hover{background:color-mix(in srgb,var(--text) 16%,var(--bg))!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-root > .nh-top{order:-4!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-root > .n39h-greet{order:-3!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-root > .nh-recent{order:-2!important}
+@media (min-width:1000px){
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item{height:64px!important;grid-template-columns:64px minmax(0,1fr)!important;padding:0 12px 0 0!important;column-gap:14px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art{width:64px!important;height:64px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .nh-library-title352{font-size:.92rem!important}
+}
+
+/* ---------------------------------------------------------------- VIDRIO */
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315){border:0!important;box-shadow:none!important;background:transparent!important;padding:0!important}
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315) .art{border-radius:10px!important;box-shadow:0 6px 18px rgba(0,0,0,.16)!important}
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .main h1{font-size:clamp(2rem,4vw,2.4rem)!important;font-weight:800!important;letter-spacing:-.02em!important}
+@media (min-width:1000px){
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] header.topbar{position:fixed!important;left:0!important;top:0!important;bottom:0!important;right:auto!important;width:248px!important;height:auto!important;min-height:0!important;margin:0!important;transform:none!important;filter:none!important;border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;background:color-mix(in srgb,var(--surface) 78%,transparent)!important;-webkit-backdrop-filter:saturate(1.8) blur(28px)!important;backdrop-filter:saturate(1.8) blur(28px)!important;box-shadow:none!important;z-index:60!important;overflow:visible!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .topbar-inner{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;height:100%!important;width:auto!important;max-width:none!important;margin:0!important;padding:24px 14px 16px!important;gap:2px!important;transform:none!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .topbar-inner .brand-button{align-self:flex-start!important;margin:0 0 20px 8px!important;transform:none!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #desktopNav{position:static!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:2px!important;width:100%!important;height:auto!important;margin:0!important;padding:0!important;transform:none!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #desktopNav button{width:100%!important;height:36px!important;padding:0 10px!important;margin:0!important;gap:10px!important;justify-content:flex-start!important;flex-direction:row!important;border:0!important;border-radius:8px!important;background:none!important;box-shadow:none!important;color:var(--text)!important;font-weight:500!important;font-size:.95rem!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #desktopNav button svg{color:var(--accent)!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #desktopNav button.active{background:color-mix(in srgb,var(--text) 10%,transparent)!important;font-weight:600!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #desktopNav button::before,
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #desktopNav button::after{display:none!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .top-actions{position:static!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;justify-content:flex-start!important;gap:6px!important;margin:auto 0 0!important;width:100%!important;height:auto!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .top-actions .clk421{flex:0 0 100%!important;order:9!important;position:static!important;text-align:center!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .more-popover{left:0!important;right:auto!important;top:auto!important;bottom:calc(100% + 8px)!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .app-shell{margin:0 0 0 248px!important;padding:0!important;width:auto!important;max-width:none!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .main{max-width:1320px!important;margin:0 auto!important;padding:40px 48px 90px!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #miniPlayer{left:calc(50% + 124px)!important}
+}
+@media (max-width:999px){
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2{background:color-mix(in srgb,var(--surface) 74%,transparent)!important;-webkit-backdrop-filter:saturate(1.8) blur(24px)!important;backdrop-filter:saturate(1.8) blur(24px)!important;border-top:.5px solid var(--line)!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active,
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409) svg,
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409.active{color:var(--accent)!important}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] header.topbar{background:color-mix(in srgb,var(--bg) 72%,transparent)!important;-webkit-backdrop-filter:saturate(1.8) blur(24px)!important;backdrop-filter:saturate(1.8) blur(24px)!important;border-bottom:.5px solid var(--line)!important}
+}
+
+/* ---------------------------------------------------------------- CARRUSELES */
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315){border:0!important;box-shadow:none!important;background:transparent!important;padding:0!important}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] :is(.library-album-card315) .art{border-radius:4px!important;box-shadow:none!important}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .nh-section-title .nh-meta{display:block!important;font-size:.72rem!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:var(--muted)!important}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .nh-section-title h2{font-size:1.6rem!important}
+.ch436{display:none}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .ch436{display:flex;order:1;gap:10px;overflow-x:auto;scrollbar-width:none;margin:2px 0 8px;padding:2px 0}
+.ch436::-webkit-scrollbar{display:none}
+.ch436 button{flex:none;height:34px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 9%,transparent);color:var(--text);font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;white-space:nowrap}
+.ch436 button:hover{background:color-mix(in srgb,var(--text) 16%,transparent)}
+.ys436{display:none}
+@media (min-width:1000px){
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] header.topbar{position:fixed!important;left:0!important;right:0!important;top:0!important;bottom:auto!important;width:auto!important;height:64px!important;min-height:0!important;margin:0!important;transform:none!important;filter:none!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important;z-index:60!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .topbar-inner{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;height:64px!important;min-height:0!important;width:auto!important;max-width:none!important;margin:0!important;padding:0 16px 0 24px!important;gap:16px!important;transform:none!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .topbar-inner .brand-button{margin:0!important;flex:none!important;transform:none!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .ys436{display:flex;align-items:center;gap:12px;flex:0 1 520px;height:42px;margin:0 auto 0 104px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 9%,transparent);color:var(--muted);font:inherit;font-size:.95rem;text-align:left;cursor:pointer}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .ys436 svg{width:20px;height:20px;flex:none;color:var(--text)}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #desktopNav{position:fixed!important;left:0!important;top:64px!important;bottom:0!important;right:auto!important;width:92px!important;height:auto!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:4px!important;margin:0!important;padding:10px 6px!important;transform:none!important;background:var(--bg)!important;border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;z-index:59!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #desktopNav button{width:100%!important;height:74px!important;padding:0 2px!important;margin:0!important;gap:7px!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;border:0!important;border-radius:10px!important;background:none!important;box-shadow:none!important;color:color-mix(in srgb,var(--text) 72%,transparent)!important;font-size:.68rem!important;font-weight:600!important;text-align:center!important;line-height:1.1!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #desktopNav button svg{width:24px!important;height:24px!important;margin:0!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #desktopNav button:hover{background:color-mix(in srgb,var(--text) 8%,transparent)!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #desktopNav button.active{color:var(--text)!important;background:color-mix(in srgb,var(--text) 10%,transparent)!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #desktopNav button::before,
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #desktopNav button::after{display:none!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .top-actions{position:static!important;display:flex!important;flex-direction:row!important;margin:0 0 0 auto!important;width:auto!important;height:auto!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .app-shell{margin:64px 0 0 92px!important;padding:0!important;width:auto!important;max-width:none!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .main{max-width:1400px!important;margin:0 auto!important;padding:28px 48px 90px!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid{--cw436:180px}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #miniPlayer{left:calc(50% + 46px)!important}
+}
+@media (max-width:999px){
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2{background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-top:1px solid var(--line)!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409) svg{color:var(--text)!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] header.topbar{background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom:0!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .ch436{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}
+}
+
+/* ======================================================================
+   AJUSTES: una lista clara y cada sección se abre aparte
+   ====================================================================== */
+#settingsRoot .settings-drawer.s436 .side402,
+#settingsRoot .settings-drawer.s436 .lock433,
+#settingsRoot .settings-drawer.s436 .settings-footer{display:none!important}
+#settingsRoot .settings-drawer.s436{display:flex!important;flex-direction:column!important;grid-template-columns:none!important}
+#settingsRoot .settings-drawer.s436 > .settings-head{order:0;flex:none}
+#settingsRoot .settings-drawer.s436 > .settings-scroll{order:1;flex:1 1 auto;min-height:0;overflow-y:auto!important;grid-column:auto!important}
+#settingsRoot .settings-drawer.s436 .settings-head .back436{display:none}
+#settingsRoot .settings-drawer.s436.det436 .settings-head .back436{display:inline-flex;align-items:center;gap:2px;margin:0 0 4px -6px;padding:4px 8px 4px 2px;border:0;border-radius:10px;background:none;color:var(--accent);font:inherit;font-size:.95rem;font-weight:700;cursor:pointer}
+#settingsRoot .settings-drawer.s436.det436 .settings-head .back436 svg{width:20px;height:20px}
+#settingsRoot .settings-drawer.s436.det436 .settings-head .eyebrow{display:none!important}
+#settingsRoot .settings-drawer.s436:not(.det436) .settings-scroll > .settings-pane{display:none!important}
+#settingsRoot .settings-drawer.s436.det436 .home436{display:none!important}
+/* dentro de cada sección: su título ya está arriba */
+#settingsRoot .settings-drawer.s436.det436 .settings-pane.active > h3:first-child{display:none}
+.home436{display:grid;gap:22px;width:100%;max-width:640px;margin:0 auto;padding:4px 0 28px}
+.home436 .q436{position:relative}
+#settingsRoot .home436 .q436 input{padding-left:42px!important;width:100%;box-sizing:border-box;min-height:46px;padding:0 14px 0 42px;border-radius:12px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 6%,var(--surface,var(--bg)));color:var(--text);font:inherit;font-size:1rem;outline:0}
+.home436 .q436 input:focus{border-color:var(--accent)}
+.home436 .q436 svg{position:absolute;left:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.home436 .fast436{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.home436 .fc436{display:grid;gap:10px;padding:14px;border-radius:16px;background:color-mix(in srgb,var(--text) 5%,var(--surface,var(--bg)));border:1px solid var(--line)}
+.home436 .fc436 > b{font-size:.78rem;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.home436 .sg436{display:flex;gap:4px;padding:3px;border-radius:11px;background:color-mix(in srgb,var(--text) 8%,transparent)}
+.home436 .sg436 button{flex:1 1 0;min-width:0;min-height:36px;padding:0 6px;border:0;border-radius:9px;background:none;color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+.home436 .sg436 button.on{background:var(--surface,var(--bg));color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.home436 .sg436 button.on[data-md433]{background:var(--accent);color:var(--accent-ink402,#fff)}
+.home436 .lk436{display:grid;gap:10px;padding:16px;border-radius:16px;background:color-mix(in srgb,var(--accent) 12%,var(--surface,var(--bg)));border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.home436 .lk436 b{font-size:1rem}
+.home436 .lk436 p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45}
+.home436 .lk436 .bar436{height:8px;border-radius:99px;background:color-mix(in srgb,var(--text) 12%,transparent);overflow:hidden}
+.home436 .lk436 .bar436 i{display:block;height:100%;border-radius:inherit;background:var(--accent)}
+.home436 .gr436{display:grid;gap:8px}
+.home436 .gr436 > h4{margin:0 0 0 4px;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.home436 .ls436{display:grid;border-radius:16px;overflow:hidden;background:color-mix(in srgb,var(--text) 5%,var(--surface,var(--bg)));border:1px solid var(--line)}
+.home436 .rw436{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;padding:8px 14px;border:0;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}
+.home436 .rw436:first-child{border-top:0}
+.home436 .rw436:hover{background:color-mix(in srgb,var(--text) 6%,transparent)}
+.home436 .rw436:active{background:color-mix(in srgb,var(--text) 10%,transparent)}
+.home436 .rw436 .ic436{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--c436,#8e8e93);color:#fff}
+.home436 .rw436 .ic436 svg{width:19px;height:19px}
+.home436 .rw436 .tx436{flex:1;min-width:0;display:grid;gap:2px}
+.home436 .rw436 .tx436 b{font-size:.98rem;font-weight:700}
+.home436 .rw436 .tx436 small{color:var(--muted);font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home436 .rw436 .ch436r{flex:none;width:18px;height:18px;color:var(--muted)}
+.home436 .rw436.lock436{opacity:.55}
+.home436 .rw436 .sw436{flex:none;position:relative;width:46px;height:28px;border-radius:99px;background:color-mix(in srgb,var(--text) 18%,transparent);transition:background .2s}
+.home436 .rw436 .sw436::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
+.home436 .rw436[aria-checked="true"] .sw436{background:#34c759}
+.home436 .rw436[aria-checked="true"] .sw436::after{transform:translateX(18px)}
+.home436 .none436{padding:28px 10px;text-align:center;color:var(--muted)}
+.home436 .ft436{text-align:center;color:var(--muted);font-size:.8rem}
+@media (max-width:560px){.home436 .fast436{grid-template-columns:1fr}}
+
+/* el botón </> del modo desarrollador no tapa Ajustes */
+body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
+/* en los formatos, el disco en portada también va a la izquierda */
+@media (max-width:999px){
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nd48-copy{text-align:left!important}
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nd48-copy > :is(.nd48-kicker,.nd48-score,.nd48-actions,.nd48-stage-bottom){justify-content:flex-start!important}
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nd48-copy h2{margin-left:0}
+  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nh-top{justify-content:flex-start!important}
+}
+/* el aviso de versión nueva, mientras la app se recarga sola */
+.upd435.auto436 button{display:none}
+</style>
+<script>
+/* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
+(()=>{try{
+const $=s=>document.querySelector(s);
+const VERSION='4.0.34';
+const T=m=>{try{toast(m)}catch{}};
+
+/* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
+const t0=Date.now();
+function snapshot(){try{const b=document.body,cs=getComputedStyle(b);const bg=cs.backgroundColor;const acc=(cs.getPropertyValue('--accent')||'').trim();const ink=(cs.getPropertyValue('--accent-ink402')||'').trim();
+  localStorage.setItem('noted_boot436',JSON.stringify({m:document.documentElement.dataset.theme==='light'?'light':'dark',bg:/^(rgb|#)/.test(bg)&&bg!=='rgba(0, 0, 0, 0)'?bg:'',a:/^#[0-9a-f]{3,8}$/i.test(acc)?acc:'',i:/^#[0-9a-f]{3,8}$/i.test(ink)?ink:''}))}catch{}}
+function ready(){const r=document.documentElement;if(r.classList.contains('ready436'))return;r.classList.add('ready436');r.classList.add('boot433');setTimeout(snapshot,400)}
+(function wait(){
+  const b=document.body,ok=b&&b.dataset.theme402&&typeof state!=='undefined'&&state.settings&&state.albums;
+  const v=ok&&document.getElementById('view-'+(state.currentView||'home'));
+  if(ok&&(!v||v.children.length)){setTimeout(ready,160);return}
+  if(Date.now()-t0>4500){ready();return}
+  setTimeout(wait,60);
+})();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')snapshot()});
+
+/* ---------- 2. versión: si el celular abrió una copia vieja, se recarga sola una vez ---------- */
+const justOpened=()=>Date.now()-t0<12000&&!document.querySelector('input:focus,textarea:focus,[role="dialog"]:not(#intro414)');
+function reloadOnce(v){const k='noted_vr436';if(sessionStorage.getItem(k)===v)return false;sessionStorage.setItem(k,v);location.reload();return true}
+async function checkVersion(){try{const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const j=await r.json();const v=String(j.v||'');if(!v||v===VERSION)return;
+  if(justOpened()){try{const reg=await navigator.serviceWorker?.getRegistration();await reg?.update()}catch{}if(reloadOnce(v))return}
+  showUpdate()}catch{}}
+function showUpdate(auto){if($('.upd435'))return;const d=document.createElement('div');d.className='upd435'+(auto?' auto436':'');d.setAttribute('role','status');d.innerHTML=`<span>${auto?'Actualizando NOTED…':'Hay una versión nueva de NOTED.'}</span><button type="button">Actualizar</button>`;d.querySelector('button').addEventListener('click',()=>location.reload());document.body.appendChild(d)}
+if(location.protocol.startsWith('http')){setTimeout(checkVersion,1800);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')setTimeout(checkVersion,600)})}
+if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&justOpened()&&reloadOnce('sw'+Date.now().toString().slice(0,-5)))return})}
+
+/* ---------- 3. formatos: buscador arriba y chips de géneros (Carruseles) ---------- */
+const lay=()=>document.body.dataset.cLay||'';
+const SVG_S='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+function goSearch(q){try{switchView('search')}catch{}setTimeout(()=>{const i=document.getElementById('n38Input');if(!i)return;if(q!=null){i.value=q;i.dispatchEvent(new Event('input',{bubbles:true}))}i.focus()},90)}
+function chips(){
+  const root=$('#view-home .nh-root');const want=lay()==='carrusel';
+  document.querySelectorAll('.ch436').forEach(x=>{if(!want||x.parentElement!==root)x.remove()});
+  const inner=$('.topbar-inner');let ys=$('.ys436');
+  if(want&&inner&&!ys){ys=document.createElement('button');ys.type='button';ys.className='ys436';ys.innerHTML=SVG_S+'<span>Buscar discos, artistas y canciones</span>';const nav=document.getElementById('desktopNav');if(nav)nav.after(ys);else inner.append(ys)}
+  else if(!want&&ys)ys.remove();
+  if(!want||!root)return;
+  const cnt={};(state.albums||[]).forEach(a=>(a.genres||[]).forEach(g=>{g=String(g).trim();if(g)cnt[g]=(cnt[g]||0)+1}));
+  const gs=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,10).map(x=>x[0]);
+  const base=['Recientes','Mejor nota','Pendientes'];
+  const html=[...base.map(b=>`<button type="button" data-ch436="${b}">${b}</button>`),...gs.map(g=>`<button type="button" data-chg436="${g.replace(/"/g,'&quot;')}">${g.replace(/</g,'&lt;')}</button>`)].join('');
+  let el=root.querySelector(':scope > .ch436');
+  if(!el){el=document.createElement('div');el.className='ch436';el.setAttribute('aria-label','Atajos');const g=root.querySelector(':scope > .n39h-greet');if(g)g.after(el);else root.prepend(el)}
+  if(el.dataset.h!==html){el.dataset.h=html;el.innerHTML=html}
+}
+document.addEventListener('click',e=>{
+  if(e.target.closest('.ys436')){goSearch();return}
+  const c=e.target.closest('[data-ch436]');if(c){const k=c.dataset.ch436;try{if(k==='Pendientes')switchView('queue');else{switchView('library');setTimeout(()=>{const b=[...document.querySelectorAll('#view-library .n40-sort button,#view-library .n40-sc')].find(x=>x.textContent.trim().toLowerCase().startsWith(k==='Recientes'?'recien':'mejor'));b?.click()},120)}}catch{}return}
+  const g=e.target.closest('[data-chg436]');if(g)goSearch(g.dataset.chg436);
+});
+let cq=0;const chipsSoon=()=>{if(cq)return;cq=setTimeout(()=>{cq=0;chips()},80)};
+const hv=document.getElementById('view-home');if(hv)new MutationObserver(chipsSoon).observe(hv,{childList:true,subtree:false});
+new MutationObserver(chipsSoon).observe(document.body,{attributes:true,attributeFilter:['data-c-lay']});
+setTimeout(chips,900);
+
+/* ---------- 4. Ajustes: inicio en lista, cada sección se abre aparte ---------- */
+const P=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const IC={
+  paint:P('<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1.3" fill="currentColor"/><circle cx="12" cy="7.5" r="1.3" fill="currentColor"/><circle cx="16" cy="10" r="1.3" fill="currentColor"/><path d="M12 21a2.5 2.5 0 0 1 0-5h1.5a2.5 2.5 0 0 0 0-5"/>'),
+  brush:P('<path d="m14 4 6 6-9 9H5v-6z"/><path d="m12 6 6 6"/>'),
+  drop:P('<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>'),
+  type:P('<path d="M5 7V5h14v2M12 5v14M9 19h6"/>'),
+  shape:P('<rect x="4" y="4" width="9" height="9" rx="2"/><circle cx="15.5" cy="15.5" r="4.5"/>'),
+  sliders:P('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>'),
+  home:P('<path d="m3 11 9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>'),
+  grid:P('<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'),
+  user:P('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'),
+  search:P('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
+  star:P('<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'),
+  ten:P('<path d="M5 9l2-1.5V17M11 12a3 4 0 1 0 6 0a3 4 0 1 0-6 0"/>'),
+  save:P('<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>'),
+  clock:P('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+  bell:P('<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>'),
+  code:P('<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>'),
+  dot:P('<circle cx="12" cy="12" r="4"/>')
+};
+const CHEV=P('<path d="m9 6 6 6-6 6"/>'),BACK=P('<path d="m15 6-6 6 6 6"/>');
+const IDN={simple:'Simple',tune:'Pulso',editorial:'Editorial',vinilo:'Vinilo',zine:'Brutal',neon:'Escritorio',cassette:'Terminal',minimal:'Bento',classic:'Clásica',trackym:'Trackym',carmesi:'Carmesí',reliquia:'Reliquia',bloque:'Bloque',ceniza:'Ceniza',escenario:'Escenario',laboratorio:'Laboratorio',butaca:'Butaca',esencial:'Esencial'};
+const ui=()=>{try{return window.ui402?ui402():{}}catch{return{}}};
+const idName=()=>{const o=ui();if(o.theme==='custom')return'Tu estilo: '+(o.custom?.name||'Mi estilo');return IDN[o.theme]||'Pulso'};
+const GROUPS=[
+ ['Cómo se ve',[
+  ['x402-identidad','Identidad',idName,'paint','#ff6b57','identidad estilo tema logo look'],
+  ['x402-mio','Mi estilo','Creá el tuyo, con formatos de streaming','brush','#a463f2','mi estilo plantilla crear propio formato streaming verde cereza rojo'],
+  ['x402-color','Color y fondo','Acento y fondo','drop','#2f80ed','color acento fondo'],
+  ['x402-texto','Letra','Tipografía y tamaño','type','#27ae60','texto letra tipografia fuente tamaño'],
+  ['x402-formas','Formas','Esquinas, botones y tapas','shape','#f2994a','formas esquinas botones tarjetas tapas portadas']]],
+ ['Qué se muestra',[
+  ['x402-perfiles','Cantidad de cosas','Todo, equilibrado o mínimo','sliders','#6b7280','perfil minimo equilibrado todo cantidad'],
+  ['x402-inicio','Inicio','Saludo, bloques y accesos','home','#ff6b57','inicio saludo bloques accesos'],
+  ['x402-biblio','Biblioteca','Qué se ve en tu colección','grid','#2f80ed','biblioteca coleccion'],
+  ['x402-artistas','Artistas','Lista, perfil y firmas','user','#a463f2','artistas perfil firmas'],
+  ['x402-busqueda','Búsqueda','Qué sale primero','search','#27ae60','buscar busqueda orden']]],
+ ['Calificar',[
+  ['x407-modos','Modo de calificar','Rápido o completo','star','#f2c94c','calificar rapido completo modo'],
+  ['scores','Notas','Escala y colores','ten','#eb5757','notas escala colores puntaje']]],
+ ['Tus datos',[
+  ['data','Backup e importación','Guardá o traé tu archivo','save','#27ae60','backup respaldo importar exportar datos archivo guardar'],
+  ['history','Historial','Qué cambió en cada versión','clock','#6b7280','historial versiones cambios novedades']]],
+ ['Más',[
+  ['appearance','Vista y avisos','Cómo abre la biblioteca y qué avisos ves','bell','#2f80ed','vista avisos notificaciones'],
+  ['dev436','Modo desarrollador','Herramientas para probar NOTED','code','#4b5563','desarrollador dev pruebas herramientas']]]
+];
+const LABEL={};GROUPS.forEach(g=>g[1].forEach(r=>LABEL[r[0]]=r[1]));
+const drawer=()=>$('#settingsRoot .settings-drawer');
+let mode='home',want=null,wantAt=0,q='',open=false;
+const locked=()=>{try{return !!window.NOTED_433?.isLocked()}catch{return false}};
+const rated=()=>{try{return window.NOTED_433?.rated()||0}catch{return 0}};
+function rowsHTML(d){
+  const have=k=>k==='dev436'||!!d.querySelector(`[data-track402="${k}"]`);
+  const known=new Set(Object.keys(LABEL).concat(['search']));
+  const extra=[...d.querySelectorAll('[data-track402]')].map(b=>b.dataset.track402).filter(k=>!known.has(k)).map(k=>[k,d.querySelector(`[data-track402="${k}"] b`)?.textContent.trim()||k,'','dot','#6b7280','']);
+  const L=locked(),dev=localStorage.getItem('noted_dev414')==='1',ql=q.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const match=r=>!ql||(r[1]+' '+(typeof r[2]==='function'?'':r[2])+' '+r[5]).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(ql);
+  let any=false;
+  const out=GROUPS.map(([title,rows],gi)=>{const list=rows.concat(gi===GROUPS.length-1?extra:[]).filter(r=>have(r[0])&&match(r));if(!list.length)return'';any=true;
+    return `<div class="gr436"><h4>${title}</h4><div class="ls436">${list.map(([k,label,sub,ic,c])=>{const lk=L&&/^x402-/.test(k);const s=lk?'Se desbloquea con tu 5.º disco':(typeof sub==='function'?sub():sub);
+      if(k==='dev436')return `<button type="button" class="rw436" role="switch" aria-checked="${dev}" data-dev436><span class="ic436" style="--c436:${c}">${IC[ic]}</span><span class="tx436"><b>${label}</b><small>${s}</small></span><span class="sw436" aria-hidden="true"></span></button>`;
+      return `<button type="button" class="rw436${lk?' lock436':''}" data-go436="${k}"><span class="ic436" style="--c436:${c}">${IC[ic]||IC.dot}</span><span class="tx436"><b>${label}</b><small>${String(s).replace(/</g,'&lt;')}</small></span>${lk?'<span aria-hidden="true">🔒</span>':CHEV.replace('<svg','<svg class="ch436r"')}</button>`}).join('')}</div></div>`}).join('');
+  return any?out:'<p class="none436">No encontré ningún ajuste con esa palabra.</p>';
+}
+function homeHTML(d){
+  const m=document.documentElement.dataset.theme==='light'?'light':'dark',ts=ui().textSize||'100';
+  const n=rated(),L=locked();
+  const lock=L?`<div class="lk436"><b>🔒 La personalización llega con tu 5.º disco</b><p>Identidades, colores y qué se ve en cada pantalla. ${5-n===1?'Te falta 1 disco calificado.':'Te faltan '+(5-n)+' discos calificados.'} Mientras tanto, NOTED queda simple.</p><div class="bar436"><i style="width:${Math.min(100,n/5*100)}%"></i></div></div>`:'';
+  return `<div class="q436">${IC.search}<input type="search" placeholder="Buscar un ajuste" aria-label="Buscar un ajuste" value="${q.replace(/"/g,'&quot;')}" autocomplete="off"></div>
+  <div class="fast436"><div class="fc436"><b>Modo</b><div class="sg436" role="radiogroup" aria-label="Modo"><button type="button" data-md433="dark" class="${m==='dark'?'on':''}" aria-checked="${m==='dark'}" role="radio">Oscuro</button><button type="button" data-md433="light" class="${m==='light'?'on':''}" aria-checked="${m==='light'}" role="radio">Claro</button></div></div>
+  <div class="fc436"><b>Tamaño de la letra</b><div class="sg436" role="radiogroup" aria-label="Tamaño de la letra">${[['90','A−'],['100','A'],['110','A+'],['120','A++']].map(([v,l])=>`<button type="button" data-ts436="${v}" class="${ts===v?'on':''}" aria-checked="${ts===v}" role="radio">${l}</button>`).join('')}</div></div></div>
+  ${lock}<div class="rows436">${rowsHTML(d)}</div><p class="ft436">NOTED ${VERSION}</p>`;
+}
+function paneTitle(d){const k=d.querySelector('.settings-pane.active')?.dataset.settingsPane||'';return LABEL[k]||d.querySelector('.settings-pane.active > h3')?.textContent.trim()||'Ajustes'}
+function paint(){
+  const d=drawer(),vis=d&&d.offsetParent!==null;if(!d||!vis){open=false;return}
+  if(!d.classList.contains('s436')){d.classList.add('s436');if(want&&Date.now()-wantAt<1500)mode=want;else if(!open){mode='home';q=''}want=null}
+  else if(!open){mode=want&&Date.now()-wantAt<1500?want:'home';want=null;q=''}
+  open=true;
+  const head=d.querySelector('.settings-head');
+  if(head&&!head.querySelector('.back436')){const b=document.createElement('button');b.type='button';b.className='back436';b.innerHTML=BACK+'<span>Ajustes</span>';b.addEventListener('click',()=>{mode='home';paint();const sc=d.querySelector('.settings-scroll');if(sc)sc.scrollTop=0});const h=head.querySelector('h2');(h?.parentElement||head).prepend(b)}
+  d.classList.toggle('det436',mode==='detail');
+  const h2=head?.querySelector('h2'),eb=h2?.previousElementSibling;
+  const title=mode==='detail'?paneTitle(d):'Ajustes';if(h2&&h2.textContent!==title)h2.textContent=title;
+  if(eb&&eb.classList.contains('eyebrow')&&!eb.children.length&&eb.textContent!=='NOTED')eb.textContent='NOTED';
+  const sc=d.querySelector('.settings-scroll');if(!sc)return;
+  let home=sc.querySelector(':scope > .home436');
+  if(mode==='home'){
+    if(!home){home=document.createElement('div');home.className='home436';sc.prepend(home)}
+    const typing=document.activeElement&&home.contains(document.activeElement)&&document.activeElement.matches('input');
+    if(typing){const r=home.querySelector('.rows436');const h=rowsHTML(d);if(r&&r.dataset.h!==h){r.dataset.h=h;r.innerHTML=h}}
+    else{const h=homeHTML(d);if(home.dataset.h!==h){home.dataset.h=h;home.innerHTML=h}}
+  }
+}
+function go(k){
+  const d=drawer();if(!d)return;
+  if(k==='dev436')return;
+  if(locked()&&/^x402-/.test(k)){T('🔒 Se desbloquea cuando califiques tu 5.º disco.');return}
+  const b=d.querySelector(`[data-track402="${CSS.escape(k)}"]`);mode='detail';
+  if(b)b.click();
+  setTimeout(()=>{paint();const sc=drawer()?.querySelector('.settings-scroll');if(sc)sc.scrollTop=0},60);
+  paint();
+}
+document.addEventListener('click',async e=>{
+  const r=e.target.closest('#settingsRoot [data-go436]');if(r){go(r.dataset.go436);return}
+  const dv=e.target.closest('#settingsRoot [data-dev436]');if(dv){const on=localStorage.getItem('noted_dev414')==='1';if(on){localStorage.removeItem('noted_dev414');document.getElementById('devfab414')?.remove();document.getElementById('dev414')?.remove();T('Modo desarrollador apagado.')}else{try{window.NOTED?.dev?.()}catch{}T('Modo desarrollador activo: tocá el botón </> para abrirlo.')}paint();return}
+  const ts=e.target.closest('#settingsRoot [data-ts436]');if(ts){try{await setUI402({textSize:ts.dataset.ts436})}catch{}paint();return}
+  if(e.target.closest('#settingsRoot [data-md433]'))setTimeout(paint,80);
+  const tr=e.target.closest('#settingsRoot [data-track402]');if(tr&&e.isTrusted!==false&&!r){mode='detail';setTimeout(paint,40)}
+},true);
+document.addEventListener('input',e=>{const i=e.target;if(!i.matches?.('#settingsRoot .home436 .q436 input'))return;q=i.value;paint()});
+/* cuando algo abre una sección concreta (por ejemplo «Personalizar inicio»), se abre directo ahí */
+const os=window.openSettingsDrawer;
+if(typeof os==='function'&&!os.w436){const w=function(...a){const k=a[0];want=(a.length&&k&&k!=='appearance')?'detail':'home';wantAt=Date.now();return os.apply(this,a)};w.w436=1;window.openSettingsDrawer=w}
+const oc=window.closeSettingsDrawer;
+if(typeof oc==='function'&&!oc.w436){const w=function(...a){open=false;q='';mode='home';return oc.apply(this,a)};w.w436=1;window.closeSettingsDrawer=w}
+let pq=0;const paintSoon=()=>{if(pq)return;pq=setTimeout(()=>{pq=0;paint()},40)};
+const sr=document.getElementById('settingsRoot');if(sr)new MutationObserver(paintSoon).observe(sr,{childList:true,subtree:true});
+
+window.NOTED_436={chips,paint,checkVersion,go,ready};
+}catch(e){console.warn('noted-436',e)}})();
+</script>
+<!--436-end-->
 </body>
 </html>

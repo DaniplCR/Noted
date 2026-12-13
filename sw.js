@@ -3,7 +3,7 @@
    Tipografías: primero la copia guardada. Portadas y fotos de internet: se guardan las que ya viste, hasta 200.
    Cuando hay versión nueva, la app lo avisa con un botón «Actualizar». 
    Tus datos no pasan por acá: viven en el navegador (IndexedDB). */
-const V = 'noted-v4033';
+const V = 'noted-v4034';
 const SHELL = ['./', './NOTED_4_0_2.html', './manifest.webmanifest', './icons/icon-192-v2.png', './icons/icon-512-v2.png'];
 
 self.addEventListener('install', e => {
@@ -27,7 +27,7 @@ self.addEventListener('fetch', e => {
   if (url.origin === location.origin) {
     e.respondWith(
       /* siempre pregunta al servidor si hay algo nuevo (sin esto, el celular podía seguir mostrando la versión vieja un rato) */
-      fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' }).then(res => {
+      fetch(req.url, { cache: req.mode === 'navigate' || /\.(html|json|webmanifest)$/.test(url.pathname) ? 'no-store' : 'no-cache', credentials: 'same-origin' }).then(res => {
         if (res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(req, cp)); }
         return res;
       }).catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || (req.mode === 'navigate' ? caches.match('./NOTED_4_0_2.html') : Response.error())))
