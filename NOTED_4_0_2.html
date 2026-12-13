@@ -5597,6 +5597,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.38 · Más simple y más seguro", "Tu archivo, cuidado", "Si tenés varios discos y nunca hiciste una copia, Inicio te lo avisa con un botón para hacerla o para que te lo recuerde cada 14 días, y NOTED le pide al navegador que no borre tus datos. Inicio arranca más liviano: «En rotación» va justo después del disco destacado y «Tu universo musical» y «Tu temporada» quedan ocultos hasta que los actives en Ajustes → Inicio (si ya lo habías personalizado, no cambia). La ficha del disco deja a la vista Guardar imagen y Editar, y el resto está en «•••». En el celular, la barra de abajo de los formatos Panel lateral y Carruseles se parece más a la de esas apps. Además: anillo visible al usar el teclado, enlace «Saltar al contenido», nombres para los botones de solo ícono, texto gris con contraste suficiente y menos movimiento si tu sistema lo pide."],
   ["4.0.37 · El formato Panel lateral, mucho más pulido", "Como una app de streaming", "En la compu, el formato Panel lateral tiene una barra arriba con el buscador al centro y tus botones a la derecha, y el panel de la izquierda muestra «Tu biblioteca» con tus discos para abrirlos de un toque. En Inicio aparecen chips para filtrar, los accesos rápidos muestran la nota al costado de la tapa y los botones son redondeados. La ficha del disco tiene una cabecera con degradé. Vidrio suma un buscador en la barra lateral y Carruseles tiene chips más claros."],
   ["4.0.36 · Buscar y Calificar más prolijos", "Directo al disco", "En el celular, Buscar tiene un título más compacto y centrado y un buscador más grande que se marca al tocarlo, sin que el iPhone agrande la pantalla. Calificar arranca en modo rápido: un buscador para elegir el álbum y listo; el modo completo sigue en Ajustes. Los grupos de Ajustes tienen más aire entre sí y el modo desarrollador ya no aparece ahí."],
   ["4.0.35 · Ícono nuevo", "Solo el logo", "El ícono de la app instalada ahora es el logo de NOTED a pantalla completa: el cuadrado coral con la n blanca, sin la palabra «noted» ni el fondo negro."],
@@ -16589,8 +16590,8 @@ saveArtist=async function(a){
     o.accent=o.accentSet?raw.accent.toLowerCase():(THEMES[o.theme].accent||'');
     o.greetName=String(raw.greetName||'').replace(/[<>]/g,'').slice(0,40);
     const ids=HOME_BLOCKS.map(b=>b[0]);
-    o.homeOrder=(Array.isArray(raw.homeOrder)?raw.homeOrder:[]).filter((x,i,a)=>ids.includes(x)&&a.indexOf(x)===i);for(const id of ids)if(!o.homeOrder.includes(id)){const pv=ids[ids.indexOf(id)-1],at=pv?o.homeOrder.indexOf(pv):-1;o.homeOrder.splice(at+1,0,id)}
-    o.homeHidden=(Array.isArray(raw.homeHidden)?raw.homeHidden:[]).filter(x=>ids.includes(x));
+    o.homeOrder=(Array.isArray(raw.homeOrder)&&raw.homeOrder.length?raw.homeOrder:['nh-top','n39h-greet','nh-hero-layout','nh-recent','nh-shortcuts','n39h-pulse','temp403','nh-lead','nd48-empty-discover','nh-finale','nh-footer']).filter((x,i,a)=>ids.includes(x)&&a.indexOf(x)===i);for(const id of ids)if(!o.homeOrder.includes(id)){const pv=ids[ids.indexOf(id)-1],at=pv?o.homeOrder.indexOf(pv):-1;o.homeOrder.splice(at+1,0,id)}
+    o.homeHidden=(Array.isArray(raw.homeHidden)?raw.homeHidden:['nh-finale','temp403']).filter(x=>ids.includes(x));
     o.shortcutsHidden=(Array.isArray(raw.shortcutsHidden)?raw.shortcutsHidden:[]).map(Number).filter(n=>Number.isInteger(n)&&n>=0&&n<12);
     return o;
   }
@@ -24200,7 +24201,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.37';
+const VERSION='4.0.38';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -24561,5 +24562,196 @@ window.NOTED_438={run};
 }catch(e){console.warn('noted-438',e)}})();
 </script>
 <!--438-end-->
+<!--439-start-->
+<style id="noted-439-css">
+/* 4.0.38 · respaldo visible, ficha más limpia, barra por formato y accesibilidad */
+
+/* ---------- aviso de respaldo en Inicio ---------- */
+.bk439{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start;margin:4px 0 18px;padding:16px 18px;border-radius:16px;border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));background:color-mix(in srgb,var(--accent) 8%,transparent);color:var(--text)}
+.bk439 > svg{grid-row:1 / 3;width:26px;height:26px;color:var(--accent);margin-top:2px}
+.bk439 b{font-size:.98rem;font-weight:800;line-height:1.3}
+.bk439 p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.45}
+.bk439 .ac439{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.bk439 .ac439 button{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);font:inherit;font-size:.86rem;font-weight:700;cursor:pointer}
+.bk439 .ac439 button:first-child{background:var(--accent);border-color:transparent;color:var(--accent-ink402,#fff)}
+.bk439 .ac439 button:last-child{border-color:transparent;color:var(--muted)}
+@media (max-width:640px){.bk439{padding:14px}.bk439 .ac439 button{flex:1 1 130px}.bk439 .ac439 button:last-child{flex:1 1 100%;min-height:32px}}
+
+/* ---------- ficha del disco: botones secundarios en «…» ---------- */
+.mo439{display:inline-flex}
+.mo439 > .more439{min-width:44px;padding:0 12px!important;font-size:1.15rem!important;letter-spacing:.08em;line-height:1}
+.pop439{position:fixed;z-index:9000;min-width:210px;max-width:calc(100vw - 24px);padding:6px;border-radius:14px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface,var(--bg)) 96%,var(--text));box-shadow:0 18px 50px rgba(0,0,0,.45);display:none;flex-direction:column;gap:2px}
+.pop439.open{display:flex}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] :is(#z439,.pop439) .btn{all:unset;box-sizing:border-box;display:flex!important;align-items:center;gap:10px;width:100%!important;min-height:42px!important;padding:0 12px!important;border-radius:9px!important;color:var(--text);font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;background:transparent!important;border:0!important;box-shadow:none!important;justify-content:flex-start!important;height:auto!important;transform:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] :is(#z439,.pop439) .btn:hover,html[data-theme] body[data-theme402][data-theme402][data-theme402] :is(#z439,.pop439) .btn:focus-visible{background:color-mix(in srgb,var(--text) 9%,transparent)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] :is(#z439,.pop439) .btn svg{width:18px;height:18px;flex:none}
+
+/* ---------- barra de abajo según el formato (celular) ---------- */
+@media (max-width:999px){
+  /* Panel lateral: íconos más grandes, texto chico, el activo en blanco */
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2 button.mn-rate409:not(.active){color:color-mix(in srgb,var(--text) 62%,transparent)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav button{color:color-mix(in srgb,var(--text) 62%,transparent)!important;background:none!important;box-shadow:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav button svg{width:25px!important;height:25px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav button :is(span,small,b){font-size:.66rem!important;font-weight:600!important;letter-spacing:0!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav button:is(.active,[aria-current="page"]){color:var(--text)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav button:is(.active,[aria-current="page"]) :is(span,small,b){font-weight:800!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav button:is(.active,[aria-current="page"])::before,
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #mobileNav button:is(.active,[aria-current="page"])::after{display:none!important}
+  /* Carruseles: barra negra plana y el activo en blanco */
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #mobileNav button{color:color-mix(in srgb,var(--text) 60%,transparent)!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #mobileNav button:is(.active,[aria-current="page"]){color:var(--text)!important}
+  html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #mobileNav button :is(span,small,b){font-size:.66rem!important;font-weight:600!important}
+}
+
+/* ---------- accesibilidad ---------- */
+/* anillo visible al moverse con el teclado */
+html body :is(button,a,summary,[role="button"],[role="tab"],[role="menuitem"],[tabindex]:not([tabindex="-1"])):focus-visible{outline:2px solid var(--accent)!important;outline-offset:2px!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 25%,transparent)!important}
+html body :is(input,select,textarea):focus-visible{outline:2px solid var(--accent)!important;outline-offset:1px!important}
+/* saltar al contenido */
+.skip439{position:fixed;left:12px;top:-60px;z-index:10000;padding:10px 16px;border-radius:10px;background:var(--accent);color:var(--accent-ink402,#fff);font-weight:800;text-decoration:none}
+.skip439:focus{top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+<script>
+/* 4.0.38 */
+(()=>{try{
+const S=()=>typeof state!=='undefined'?state:null;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* =============== 1 · Respaldo =============== */
+const AB='noted_ab430',BK='noted_bk439',PS='noted_ps439';
+const abCfg=()=>{try{return JSON.parse(localStorage.getItem(AB)||'{}')}catch{return{}}};
+const lastCopy=()=>{const a=abCfg().last,b=S()?.settings?.prefs?.lastBackup;return[a,b].filter(Boolean).sort().pop()||null};
+const SHIELD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>';
+function needsCard(){
+  const n=(S()?.albums||[]).length;if(n<5)return null;
+  const c=abCfg();if(c.on||c.remind)return null;
+  const snooze=Number(localStorage.getItem(BK)||0);if(snooze&&Date.now()<snooze)return null;
+  const last=lastCopy();const days=last?(Date.now()-new Date(last))/864e5:Infinity;
+  if(days<30)return null;
+  return {n,last,days};
+}
+function card(){
+  const root=document.querySelector('#view-home .nh-root');if(!root)return;
+  let el=root.querySelector(':scope > .bk439');const info=needsCard();
+  if(!info){el?.remove();return}
+  if(el)return;
+  el=document.createElement('section');el.className='bk439';el.setAttribute('aria-label','Respaldo de tu archivo');
+  const t=info.last?`Hace ${Math.floor(info.days)} días que no hacés una copia`:'Tu archivo vive solo en este navegador';
+  el.innerHTML=`${SHIELD}<b>${esc(t)}</b><p>Tenés ${info.n} discos guardados acá. Si se borran los datos del sitio o cambiás de dispositivo, se pierden. Una copia tarda unos segundos.</p><div class="ac439"><button type="button" data-bk439="now">Hacer una copia</button><button type="button" data-bk439="remind">Recordarme cada 14 días</button><button type="button" data-bk439="later">Ahora no</button></div>`;
+  const greet=root.querySelector(':scope > .n39h-greet');
+  if(greet){greet.after(el);el.style.order=getComputedStyle(greet).order}else root.prepend(el);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-bk439]');if(!b)return;const k=b.dataset.bk439;
+  if(k==='now'){try{exportBackupVerified()}catch(err){console.warn(err)}localStorage.setItem(BK,String(Date.now()+3*864e5))}
+  if(k==='remind'){const c=abCfg();c.remind=true;c.days=14;c.snooze=new Date().toISOString();localStorage.setItem(AB,JSON.stringify(c));try{toast('Listo: te aviso cada 14 días. Lo cambiás en Ajustes → Tus datos.')}catch{}}
+  if(k==='later')localStorage.setItem(BK,String(Date.now()+14*864e5));
+  b.closest('.bk439')?.remove();
+});
+/* pedirle al navegador que no borre los datos por su cuenta (una vez por semana como mucho) */
+async function persist(){
+  try{
+    if(!navigator.storage?.persist||!(S()?.albums||[]).length)return;
+    if(await navigator.storage.persisted())return;
+    const last=Number(localStorage.getItem(PS)||0);if(Date.now()-last<7*864e5)return;
+    localStorage.setItem(PS,String(Date.now()));
+    const ok=await navigator.storage.persist();if(S()?.storage)S().storage.persisted=ok;
+  }catch{}
+}
+
+/* =============== 2 · Ficha: «…» con lo secundario =============== */
+const KEEP=new Set(['detailEdit316']);
+let pop=null,owner=null;
+function closePop(){if(!pop)return;pop.classList.remove('open');if(pop._home?.isConnected){if(pop.parentElement!==pop._home)pop._home.append(pop)}else pop.remove();owner?.setAttribute('aria-expanded','false');owner=null}
+function placePop(btn){
+  const r=btn.getBoundingClientRect();pop.classList.add('open');
+  const w=pop.offsetWidth,hh=pop.offsetHeight;
+  let left=Math.min(Math.max(12,r.left+r.width/2-w/2),innerWidth-w-12);
+  let top=r.bottom+8;if(top+hh>innerHeight-12)top=Math.max(12,r.top-hh-8);
+  pop.style.left=left+'px';pop.style.top=top+'px';
+}
+function tidy(){
+  const box=document.querySelector('#modalRoot .detail-actions316');if(!box)return;
+  let mo=box.querySelector(':scope > .mo439');
+  const loose=[...box.children].filter(x=>x.matches('.btn')&&!x.classList.contains('primary-detail316')&&!KEEP.has(x.id)&&!x.classList.contains('more439'));
+  if(!loose.length)return;
+  if(!mo){
+    mo=document.createElement('span');mo.className='mo439';
+    const id='pop439-'+Date.now().toString(36);
+    mo.innerHTML=`<button type="button" class="btn more439" aria-haspopup="menu" aria-expanded="false" aria-controls="${id}" aria-label="Más opciones" title="Más opciones">•••</button><div class="pop439" id="${id}" role="menu" aria-label="Más opciones del disco"></div>`;
+    box.append(mo);
+  }
+  const p=mo.querySelector('.pop439')||(pop&&pop._home===mo?pop:null);if(!p)return;
+  for(const b of loose){b.setAttribute('role','menuitem');p.append(b)}
+  /* si no hay botón principal, «Editar» pasa a ser el principal */
+  if(!box.querySelector('.primary-detail316')){const ed=box.querySelector('#detailEdit316');if(ed)ed.classList.add('primary-detail316')}
+}
+document.addEventListener('click',e=>{
+  const more=e.target.closest('.more439');
+  if(more){e.preventDefault();e.stopPropagation();const p=more.parentElement.querySelector('.pop439');
+    if(owner===more){closePop();return}
+    closePop();pop=p;owner=more;p._home=more.parentElement;document.body.append(p);
+    /* el menú se muestra fijo para que el panel no lo recorte */
+    more.setAttribute('aria-expanded','true');placePop(more);p.querySelector('.btn')?.focus({preventScroll:true});return}
+  if(pop&&pop.classList.contains('open')){
+    if(e.target.closest('.pop439 .btn'))setTimeout(closePop,0);
+    else if(!e.target.closest('.pop439'))closePop();
+  }
+},true);
+document.addEventListener('keydown',e=>{
+  if(!pop||!pop.classList.contains('open'))return;
+  if(e.key==='Escape'){e.stopPropagation();const o=owner;closePop();o?.focus();return}
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const it=[...pop.querySelectorAll('.btn')];const i=it.indexOf(document.activeElement);const n=e.key==='ArrowDown'?(i+1)%it.length:(i-1+it.length)%it.length;it[n]?.focus()}
+},true);
+addEventListener('resize',closePop);
+/* al desplazarse, el menú sigue al botón; si el botón sale de la pantalla, se cierra */
+document.addEventListener('scroll',()=>{if(!pop||!owner||!pop.classList.contains('open'))return;const r=owner.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)closePop();else placePop(owner)},true);
+
+/* =============== 3 · Accesibilidad =============== */
+/* botones de solo ícono: les damos nombre a partir de su título */
+function names(scope){
+  (scope||document).querySelectorAll('button:not([aria-label]):not([aria-labelledby]),[role="button"]:not([aria-label])').forEach(b=>{
+    if((b.textContent||'').trim())return;
+    const t=b.getAttribute('title')||b.dataset.tip||b.dataset.label;if(t)b.setAttribute('aria-label',t);
+  });
+}
+/* texto gris chico: si no se lee bien sobre el fondo, lo aclaramos/oscurecemos lo justo */
+const toRGB=s=>{const m=String(s).match(/[\d.]+/g);return m?m.slice(0,3).map(Number):null};
+const lum=c=>{const v=c.map(x=>{x/=255;return x<=.03928?x/12.92:((x+.055)/1.055)**2.4});return .2126*v[0]+.7152*v[1]+.0722*v[2]};
+const ratio=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+function contrast(){
+  const b=document.body;if(!b)return;
+  b.style.removeProperty('--muted');
+  const probe=document.createElement('span');probe.style.cssText='position:absolute;visibility:hidden;color:var(--muted);background:var(--bg)';b.append(probe);
+  const cs=getComputedStyle(probe);const fg=toRGB(cs.color);probe.style.color='var(--text)';const tx=toRGB(getComputedStyle(probe).color);probe.remove();
+  const bg=toRGB(getComputedStyle(b).backgroundColor)||toRGB(getComputedStyle(document.documentElement).backgroundColor);
+  if(!fg||!bg||!tx)return;
+  const a=String(getComputedStyle(b).backgroundColor).match(/rgba\([^)]*,\s*0\)$/);if(a)return;
+  if(ratio(fg,bg)>=4.5)return;
+  for(let t=.08;t<=1;t+=.04){const m=fg.map((v,i)=>Math.round(v+(tx[i]-v)*t));if(ratio(m,bg)>=4.5){b.style.setProperty('--muted',`rgb(${m.join(',')})`);return}}
+}
+function skip(){
+  if(document.querySelector('.skip439'))return;const main=document.querySelector('main.main,main');if(!main)return;
+  if(!main.id)main.id='main439';main.setAttribute('tabindex','-1');
+  const a=document.createElement('a');a.className='skip439';a.href='#'+main.id;a.textContent='Saltar al contenido';
+  a.addEventListener('click',e=>{e.preventDefault();main.focus()});document.body.prepend(a);
+}
+
+/* =============== arranque y observadores =============== */
+let t1=0;
+const mo=new MutationObserver(muts=>{
+  clearTimeout(t1);t1=setTimeout(()=>{try{tidy()}catch{}try{card()}catch{}try{names()}catch{}},80);
+});
+mo.observe(document.body,{childList:true,subtree:true});
+let t2=0;
+new MutationObserver(()=>{clearTimeout(t2);t2=setTimeout(contrast,120)}).observe(document.body,{attributes:true,attributeFilter:['data-theme402','data-theme','data-c-lay']});
+new MutationObserver(()=>{clearTimeout(t2);t2=setTimeout(contrast,120)}).observe(document.head,{childList:true,subtree:true,characterData:true});
+new MutationObserver(()=>{clearTimeout(t2);t2=setTimeout(contrast,120)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','class']});
+setTimeout(()=>{skip();contrast();names();card();persist()},1500);
+window.NOTED_439={card,tidy,contrast,names,needsCard};
+}catch(e){console.warn('noted-439',e)}})();
+</script>
+<!--439-end-->
 </body>
 </html>
