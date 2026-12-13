@@ -5597,6 +5597,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.37 · El formato Panel lateral, mucho más pulido", "Como una app de streaming", "En la compu, el formato Panel lateral tiene una barra arriba con el buscador al centro y tus botones a la derecha, y el panel de la izquierda muestra «Tu biblioteca» con tus discos para abrirlos de un toque. En Inicio aparecen chips para filtrar, los accesos rápidos muestran la nota al costado de la tapa y los botones son redondeados. La ficha del disco tiene una cabecera con degradé. Vidrio suma un buscador en la barra lateral y Carruseles tiene chips más claros."],
   ["4.0.36 · Buscar y Calificar más prolijos", "Directo al disco", "En el celular, Buscar tiene un título más compacto y centrado y un buscador más grande que se marca al tocarlo, sin que el iPhone agrande la pantalla. Calificar arranca en modo rápido: un buscador para elegir el álbum y listo; el modo completo sigue en Ajustes. Los grupos de Ajustes tienen más aire entre sí y el modo desarrollador ya no aparece ahí."],
   ["4.0.35 · Ícono nuevo", "Solo el logo", "El ícono de la app instalada ahora es el logo de NOTED a pantalla completa: el cuadrado coral con la n blanca, sin la palabra «noted» ni el fondo negro."],
   ["4.0.34 · Ajustes claros y formatos de streaming", "Más fácil de usar", "Configuración ahora se abre como una lista ordenada: arriba, Oscuro/Claro y el tamaño de la letra; abajo, cada sección con su ícono y una frase, y un buscador de ajustes. Cada sección se abre aparte con un botón para volver. Las plantillas Verde noche, Cereza y Rojo play de Mi estilo ahora traen su formato: panel lateral, barra de vidrio o barra arriba con buscador, chips y carruseles. Se corrigieron los logos y las descripciones de las demás plantillas. Al abrir, NOTED muestra su logo hasta que está lista, sin pasar por la interfaz vieja, y si el celular abrió una copia vieja se actualiza sola. El modo desarrollador se puede prender desde Configuración y destraba la personalización."],
@@ -24199,7 +24200,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.36';
+const VERSION='4.0.37';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -24231,11 +24232,11 @@ const lay=()=>document.body.dataset.cLay||'';
 const SVG_S='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
 function goSearch(q){try{switchView('search')}catch{}setTimeout(()=>{const i=document.getElementById('n38Input');if(!i)return;if(q!=null){i.value=q;i.dispatchEvent(new Event('input',{bubbles:true}))}i.focus()},90)}
 function chips(){
-  const root=$('#view-home .nh-root');const want=lay()==='carrusel';
+  const root=$('#view-home .nh-root');const want=['carrusel','lateral'].includes(lay()),wantYs=want||lay()==='vidrio';
   document.querySelectorAll('.ch436').forEach(x=>{if(!want||x.parentElement!==root)x.remove()});
   const inner=$('.topbar-inner');let ys=$('.ys436');
-  if(want&&inner&&!ys){ys=document.createElement('button');ys.type='button';ys.className='ys436';ys.innerHTML=SVG_S+'<span>Buscar discos, artistas y canciones</span>';const nav=document.getElementById('desktopNav');if(nav)nav.after(ys);else inner.append(ys)}
-  else if(!want&&ys)ys.remove();
+  if(wantYs&&inner&&!ys){ys=document.createElement('button');ys.type='button';ys.className='ys436';ys.innerHTML=SVG_S+'<span>Buscar discos, artistas y canciones</span>';const nav=document.getElementById('desktopNav');if(nav)nav.after(ys);else inner.append(ys)}
+  else if(!wantYs&&ys)ys.remove();
   if(!want||!root)return;
   const cnt={};(state.albums||[]).forEach(a=>(a.genres||[]).forEach(g=>{g=String(g).trim();if(g)cnt[g]=(cnt[g]||0)+1}));
   const gs=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,10).map(x=>x[0]);
@@ -24420,5 +24421,145 @@ setTimeout(deco,800);
 }catch(e){console.warn('noted-437',e)}})();
 </script>
 <!--437-end-->
+<!--438-start-->
+<style id="noted-438-css">
+/* 4.0.37 · formatos de Mi estilo pulidos */
+
+/* ===================== común a los tres formatos ===================== */
+/* la franja con letra de máquina y «Personalizar inicio» no va con estos formatos */
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-home .nh-root > .nh-top{display:none!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid .nh-album-item > :is(.library-album-kicker315,.library-origin318,.library-album-band315){display:none!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .nh-section-title{align-items:flex-end!important;margin-bottom:14px!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .nh-section-title > button{border:0!important;background:none!important;box-shadow:none!important;color:var(--muted)!important;font-weight:700!important;font-size:.82rem!important;padding:4px 0!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .nh-section-title > button:hover{color:var(--text)!important;text-decoration:underline}
+/* chips: también en el panel lateral */
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .ch436{display:flex;order:-5;margin:0 0 18px;gap:8px;overflow-x:auto;scrollbar-width:none;min-width:0;max-width:100%}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .ch436 button{flex:none;height:32px;padding:0 14px;color:var(--text);border:0;border-radius:999px;background:color-mix(in srgb,var(--text) 9%,transparent);font-size:.85rem;font-weight:600}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .ch436 button:first-child{background:var(--accent);color:var(--bg)}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .ch436 button:hover{background:color-mix(in srgb,var(--text) 16%,transparent)}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .ch436 button:first-child:hover{background:color-mix(in srgb,var(--accent) 85%,#fff)}
+
+/* ===================== PANEL LATERAL ===================== */
+/* accesos rápidos: la nota va al costado, no encima de la tapa */
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item{position:relative!important;grid-template-columns:56px minmax(0,1fr) auto!important;padding-right:12px!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art{display:contents!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art > img{grid-column:1!important;grid-row:1 / 3!important;width:56px!important;height:56px!important;object-fit:cover!important;border-radius:0!important;margin:0!important;border:0!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art > .library-kind318{display:none!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art > .library-album-score315{position:static!important;grid-column:3!important;grid-row:1 / 3!important;align-self:center!important;width:auto!important;height:auto!important;min-width:0!important;padding:0!important;margin:0!important;background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;font-size:.95rem!important;font-weight:800!important;transform:none!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > :is(.nh-library-title352,.nh-library-artist352){grid-column:2!important}
+@media (min-width:1000px){
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item{grid-template-columns:64px minmax(0,1fr) auto!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art > img{width:64px!important;height:64px!important}
+}
+/* saludo arriba, después los chips y los accesos rápidos */
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-root > .n39h-greet{order:-6!important}
+@media (max-width:640px){
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item > .art > .library-album-score315{display:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid > .nh-album-item{grid-template-columns:56px minmax(0,1fr)!important;padding-right:8px!important}
+}
+/* tarjetas: estilo de app de streaming */
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-library .library-album-card315 :is(h3){font-size:.98rem!important;font-weight:700!important;margin-top:10px!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #view-library .library-album-card315 :is(p){color:var(--muted)!important;font-size:.84rem!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .btn:not(.accent){border-radius:999px!important;background:transparent!important;border:1px solid color-mix(in srgb,var(--text) 35%,transparent)!important;font-weight:700!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .btn:not(.accent):hover{border-color:var(--text)!important;transform:scale(1.03)}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .btn.accent{color:var(--bg)!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .btn.accent:hover{transform:scale(1.04);background:color-mix(in srgb,var(--accent) 88%,#fff)!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] :is(.nd48-primary,.nd48-secondary){border-radius:999px!important;font-weight:800!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .nd48-secondary{background:transparent!important;border:1px solid color-mix(in srgb,var(--text) 35%,transparent)!important;box-shadow:none!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .nd48-primary{color:var(--bg)!important}
+/* ficha del disco: cabecera con degradé, título grande, botones píldora */
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #modalRoot .modal{background:var(--bg)!important;border:0!important;border-radius:10px!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #modalRoot .detail-hero316{border:0!important;border-radius:8px!important;box-shadow:none!important;background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 34%,var(--bg)) 0,var(--bg) 100%)!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #modalRoot .detail-hero316 h1,
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #modalRoot .detail-copy316 h2{font-weight:900!important;letter-spacing:-.04em!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #modalRoot .detail-cover316 img{box-shadow:0 16px 48px rgba(0,0,0,.55)!important}
+html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #modalRoot :is(.detail-stat316,.detail-card316){border:0!important;box-shadow:none!important;background:color-mix(in srgb,var(--text) 5%,var(--bg))!important}
+/* barra de arriba en la compu: logo, buscador al centro y tus botones a la derecha */
+.lib438{display:none}
+@media (min-width:1000px){
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402]{background:color-mix(in srgb,var(--bg) 25%,#000)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] header.topbar{top:64px!important;left:8px!important;bottom:8px!important;width:280px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .topbar-inner{padding:10px 8px 8px!important;gap:2px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .topbar-inner .brand-button{position:fixed!important;left:24px!important;top:14px!important;margin:0!important;z-index:61!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav button{height:42px!important;font-size:1rem!important;gap:18px!important;padding:0 14px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] #desktopNav button svg{width:22px!important;height:22px!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .top-actions{position:fixed!important;top:8px!important;right:16px!important;left:auto!important;bottom:auto!important;width:auto!important;height:48px!important;margin:0!important;display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:8px!important;z-index:61!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .top-actions .clk421{display:none!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .top-actions :is(.header-icon,#moreMenu > summary){width:40px!important;height:40px!important;border-radius:50%!important;border:0!important;background:color-mix(in srgb,var(--text) 9%,transparent)!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .more-popover{top:calc(100% + 8px)!important;bottom:auto!important;right:0!important;left:auto!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .ys436{display:flex;align-items:center;gap:12px;position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:61;width:min(480px,36vw);height:48px;margin:0;padding:0 18px;border-radius:999px;border:1px solid transparent;background:color-mix(in srgb,var(--text) 11%,#000);color:var(--muted);font:inherit;font-size:.95rem;text-align:left;cursor:pointer}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .ys436:hover{border-color:color-mix(in srgb,var(--text) 28%,transparent);background:color-mix(in srgb,var(--text) 15%,#000)}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .ys436 svg{width:22px;height:22px;flex:none;color:var(--text)}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .app-shell{margin:0 0 0 296px!important;padding:64px 8px 8px 0!important}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .main{min-height:calc(100vh - 72px)!important}
+  /* «Tu biblioteca» en el panel */
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .lib438{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;margin:10px -8px 0;padding:12px 8px 0;border-top:1px solid var(--line)}
+  .lib438 > header{display:flex;align-items:center;gap:14px;padding:2px 14px 10px;color:var(--muted);font-weight:800;font-size:1rem}
+  .lib438 > header svg{width:22px;height:22px;flex:none}
+  .lib438 .ls438{flex:1 1 auto;min-height:0;overflow-y:auto;scrollbar-width:thin;display:grid;align-content:start;gap:2px}
+  .lib438 .it438{display:grid;grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;align-items:center;width:100%;padding:8px;border:0;border-radius:6px;background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}
+  .lib438 .it438:hover{background:color-mix(in srgb,var(--text) 7%,transparent)}
+  .lib438 .it438 :is(img,i){grid-row:1 / 3;width:48px;height:48px;border-radius:4px;object-fit:cover;background:color-mix(in srgb,var(--text) 10%,transparent)}
+  .lib438 .it438 b{align-self:end;font-size:.93rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lib438 .it438 small{align-self:start;margin-top:2px;font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  html[data-theme] body[data-c-lay="lateral"][data-theme402][data-theme402][data-theme402] .top-actions{order:0}
+}
+
+/* ===================== VIDRIO ===================== */
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .nh-section-title h2::after{content:" ›";color:var(--muted);font-weight:600}
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid .nh-album-item :is(.nh-library-title352){font-size:.86rem!important;font-weight:600!important;margin-top:8px!important}
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid .nh-album-item :is(.nh-library-artist352){font-size:.82rem!important;color:var(--muted)!important}
+html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .btn{border-radius:10px!important}
+@media (min-width:1000px){
+  /* buscador arriba de todo en la barra lateral */
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .ys436{display:flex;align-items:center;gap:8px;order:0;width:100%;height:34px;margin:0 0 14px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:color-mix(in srgb,var(--text) 6%,transparent);color:var(--muted);font:inherit;font-size:.88rem;text-align:left;cursor:pointer}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] .ys436 svg{width:16px;height:16px;flex:none}
+  html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid{--cw436:190px}
+}
+
+/* ===================== CARRUSELES ===================== */
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid .nh-album-item :is(.nh-library-title352){font-size:.95rem!important;font-weight:700!important;margin-top:10px!important}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid .nh-album-item :is(.nh-library-artist352){font-size:.86rem!important;color:var(--muted)!important}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .ch436 button:first-child{background:var(--text)!important;color:var(--bg)!important;border-color:transparent!important}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .btn{border-radius:999px!important}
+html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-theme402] .btn.accent{background:var(--text)!important;color:var(--bg)!important;border-color:transparent!important}
+</style>
+<script>
+/* 4.0.37 · «Tu biblioteca» en el panel lateral y buscador en Vidrio */
+(()=>{try{
+const lay=()=>document.body.dataset.cLay||'';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const IC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16M9 4v16M14 5l5 15"/></svg>';
+const SVG_S='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+let sig='';
+async function lib(){
+  const inner=document.querySelector('.topbar-inner');if(!inner)return;
+  let box=inner.querySelector(':scope > .lib438');
+  if(lay()!=='lateral'||innerWidth<1000){box?.remove();sig='';return}
+  const al=(typeof state!=='undefined'&&state.albums||[]).filter(a=>!a.standaloneTrack).sort((a,b)=>String(b.updatedAt||b.createdAt||'').localeCompare(String(a.updatedAt||a.createdAt||''))).slice(0,40);
+  const s=al.map(a=>a.id+':'+(a.updatedAt||'')).join('|');
+  if(box&&s===sig)return;sig=s;
+  if(!box){box=document.createElement('section');box.className='lib438';box.setAttribute('aria-label','Tu biblioteca');const ta=inner.querySelector(':scope > .top-actions');if(ta)inner.insertBefore(box,ta);else inner.append(box)}
+  const urls=await Promise.all(al.map(a=>{try{return draftCoverURL(a)}catch{return ''}}));
+  box.innerHTML=`<header>${IC}<span>Tu biblioteca</span></header><div class="ls438">${al.length?al.map((a,i)=>`<button type="button" class="it438" data-al438="${esc(a.id)}">${urls[i]?`<img src="${esc(urls[i])}" alt="" loading="lazy">`:'<i></i>'}<b>${esc(a.title||'Sin título')}</b><small>Álbum · ${esc(a.artistName||'')}</small></button>`).join(''):'<small style="padding:8px 14px;color:var(--muted)">Todavía no calificaste discos.</small>'}</div>`;
+}
+function search(){
+  const inner=document.querySelector('.topbar-inner');if(!inner)return;let ys=inner.querySelector('.ys436');const want=['lateral','vidrio','carrusel'].includes(lay());
+  if(want&&!ys){ys=document.createElement('button');ys.type='button';ys.className='ys436';ys.innerHTML=SVG_S+'<span>Buscar discos, artistas y canciones</span>';const nav=document.getElementById('desktopNav');if(nav)nav.after(ys);else inner.append(ys)}
+  if(!ys)return;
+  /* en Vidrio el buscador va arriba, justo debajo del logo */
+  if(lay()==='vidrio'){const b=inner.querySelector('.brand-button');if(b&&b.nextElementSibling!==ys)b.after(ys);ys.querySelector('span').textContent='Buscar'}
+  else{const nav=document.getElementById('desktopNav');if(nav&&nav.nextElementSibling!==ys)nav.after(ys);ys.querySelector('span').textContent=lay()==='lateral'?'¿Qué querés escuchar?':'Buscar discos, artistas y canciones'}
+}
+function run(){try{search()}catch{}lib()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-al438]');if(!b)return;try{openAlbumDetail(b.dataset.al438)}catch(err){console.warn(err)}});
+new MutationObserver(()=>setTimeout(run,60)).observe(document.body,{attributes:true,attributeFilter:['data-c-lay']});
+addEventListener('resize',()=>{clearTimeout(run.t);run.t=setTimeout(run,200)});
+setInterval(()=>{if(lay()==='lateral')lib()},3000);
+setTimeout(run,1000);
+window.NOTED_438={run};
+}catch(e){console.warn('noted-438',e)}})();
+</script>
+<!--438-end-->
 </body>
 </html>
