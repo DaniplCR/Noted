@@ -5597,6 +5597,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.36 · Buscar y Calificar más prolijos", "Directo al disco", "En el celular, Buscar tiene un título más compacto y centrado y un buscador más grande que se marca al tocarlo, sin que el iPhone agrande la pantalla. Calificar arranca en modo rápido: un buscador para elegir el álbum y listo; el modo completo sigue en Ajustes. Los grupos de Ajustes tienen más aire entre sí y el modo desarrollador ya no aparece ahí."],
   ["4.0.35 · Ícono nuevo", "Solo el logo", "El ícono de la app instalada ahora es el logo de NOTED a pantalla completa: el cuadrado coral con la n blanca, sin la palabra «noted» ni el fondo negro."],
   ["4.0.34 · Ajustes claros y formatos de streaming", "Más fácil de usar", "Configuración ahora se abre como una lista ordenada: arriba, Oscuro/Claro y el tamaño de la letra; abajo, cada sección con su ícono y una frase, y un buscador de ajustes. Cada sección se abre aparte con un botón para volver. Las plantillas Verde noche, Cereza y Rojo play de Mi estilo ahora traen su formato: panel lateral, barra de vidrio o barra arriba con buscador, chips y carruseles. Se corrigieron los logos y las descripciones de las demás plantillas. Al abrir, NOTED muestra su logo hasta que está lista, sin pasar por la interfaz vieja, y si el celular abrió una copia vieja se actualiza sola. El modo desarrollador se puede prender desde Configuración y destraba la personalización."],
   ["4.0.33 · Simple de verdad, todo centrado", "Lo justo y nada más", "Simple ahora es mínima: el inicio es un saludo, un buscador, el botón Calificar y tus últimos discos; Biblioteca, Artistas y Buscar quedan en título, barra de búsqueda y la lista. En el celular los títulos, el disco en portada y los encabezados van centrados en todas las identidades. La app instalada ahora pregunta por versiones nuevas cada vez que la abrís y te avisa con un botón «Actualizar», y el ícono cambió de nombre para que el celular lo tome."], ["4.0.32 · Simple, con aire y logros que cuestan", "Menos ruido, más NOTED", "Nueva identidad Simple, la inicial: solo lo necesario (tus discos, calificar y buscar), sin secciones de actividad, temporada ni novedades. La personalización (identidades, colores, letras, qué se ve en cada pantalla) se desbloquea al calificar tu 5.º disco y es opcional. Los niveles ahora cuestan: ya no se suben de golpe con el primer disco y los retos dan menos experiencia. Más márgenes en el celular, el logo ya no cambia en capas al cargar y el ícono de la app ahora es el logo de NOTED."], ["4.0.31 · Hecha para el celular", "Ahora sí se siente app", "En el celular, NOTED ahora se maneja como una app: barra de arriba limpia que muestra el nombre de la pantalla al bajar, barra de pestañas de borde a borde con Calificar como botón redondo, ventanas y confirmaciones que suben desde abajo y se cierran deslizando hacia abajo, títulos grandes a la izquierda, filas de botones que se deslizan de costado y el menú «…» como hoja de opciones. Tocar la pestaña en la que estás te lleva arriba de todo."], ["4.0.30 · Copia automática y app para el celular", "Tu archivo, a salvo y en el bolsillo", "Copia automática opcional: elegís un archivo y NOTED lo actualiza solo cada vez que cambiás algo, o te recuerda hacer una copia cada 7, 14 o 30 días. En el celular, botones más grandes para el dedo, letra que se lee sin forzar, campos que no agrandan la pantalla y se puede instalar como app con su ícono y accesos a Calificar, Biblioteca y Buscar."], ["4.0.29 · Editorial de diario y menú pulido", "Un diario de verdad", "Editorial ahora parece un diario de verdad: papel con grano, fecha bien escrita con número de edición, títulos en serif, botones en versalitas, todo en ángulo recto y separado por filetes. El menú a un lado o abajo ya no se pisa con el disco de Vinilo, la barra de Terminal ni los paneles de juego, y el selector muestra dibujitos de cada lugar."], ["4.0.28 · El menú donde quieras", "Arriba, a un lado o abajo", "En Identidad elegís dónde va el menú en pantallas anchas: el que trae cada estilo, arriba, como barra al costado o en una bandeja flotante abajo. Funciona con todas las identidades; en el celular sigue abajo."],
@@ -19378,7 +19379,7 @@ async function migrateLib(){if(localStorage.getItem('noted_lib407')==='1')return
    2. Modos: calificar rápido o completo, ventanas
    ========================================================= */
 const RK='noted_rate407',FSK='noted_fs407';
-const rateMode=()=>state?.settings?.[RK]==='quick'?'quick':'full';
+const rateMode=()=>state?.settings?.[RK]==='full'?'full':'quick';
 const fsMode=()=>'none';
 function applyFs(){document.body.classList.add('win406');document.body.classList.remove('fsall407');try{localStorage.setItem('noted_win406','1');localStorage.removeItem(FSK)}catch{}}
 async function setRate(m){if(!state.settings)return;state.settings[RK]=m;try{await saveSetting(RK,m)}catch{}applyRate()}
@@ -19387,7 +19388,7 @@ function applyRate(){document.body.classList.toggle('rq407',rateMode()==='quick'
 window.N407={extra:()=>({rate:rateMode()}),applyExtra:async x=>{if(!x)return;if(x.rate)await setRate(x.rate)},label:x=>x&&x.rate?(x.rate==='quick'?'Calificar rápido':'Calificar completo'):''};
 const opt=(k,v,on,t,d)=>`<button type="button" class="opt407${on?' on':''}" data-${k}407="${v}" aria-pressed="${on}"><b>${t}</b><span>${d}</span></button>`;
 window.modesHTML407=function(){const r=rateMode(),f=fsMode();return `<section class="md407"><h3>Modo de calificar</h3><p>Elegí cómo calificás. Esto también se guarda en tus perfiles.</p>
-<div class="md-grp407">CALIFICAR</div><div class="md-opts407">${opt('rate','full',r==='full','Completo','Editás todo a tu gusto: portada, título, artista, año, géneros, etiquetas y canciones.')}${opt('rate','quick',r==='quick','Rápido','Tocás «Agregar álbum», lo buscás y lo calificás. Los datos se cargan solos y no se pueden cambiar.')}</div></section>`};
+<div class="md-grp407">CALIFICAR</div><div class="md-opts407">${opt('rate','quick',r==='quick','Rápido (recomendado)','Tocás «Agregar álbum», lo buscás y lo calificás. Los datos se cargan solos y no se pueden cambiar.')}${opt('rate','full',r==='full','Completo','Editás todo a tu gusto: portada, título, artista, año, géneros, etiquetas y canciones.')}</div></section>`};
 // el panel de Perfiles muestra los modos arriba de «Mis perfiles»
 {const base=window.myProfilesHTML406;if(typeof base==='function'&&!base.__407){const w=function(...a){return window.modesHTML407()+base.apply(this,a)};w.__407=1;window.myProfilesHTML406=w}}
 async function rerenderPane(key){try{await openSettingsDrawer(key||'x407-modos')}catch{}}
@@ -23981,24 +23982,24 @@ window.NOTED_435={home};
 .tpl-meta402 em.lay436{display:inline-block;margin-top:6px;margin-right:6px;padding:2px 8px;border-radius:999px;font-style:normal;font-size:.7rem;font-weight:800;letter-spacing:.04em;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent)}
 
 /* --- lo común a los tres: títulos a la izquierda, como en esas apps --- */
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .main :is(.view .page-head h1,#view-library .lib406 h1,.n39h-greet h1,.ns27-top h1,#view-search .n38 h1){text-align:left!important;margin-left:0!important;margin-right:auto!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .view .page-head{align-items:flex-start!important;text-align:left!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .view .page-head > *{text-align:left!important;align-items:flex-start}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .view .page-head .page-actions{justify-content:flex-start!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-library .lib406:not(.hidden){text-align:left!important;align-items:flex-start!important;justify-items:start!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-library .lib406 :is(.lib-meta407,.lib-row406){justify-content:flex-start!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .n39h-greet{text-align:left!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .n39h-greet p{margin-left:0!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] :is(.ns27-top,#view-search .n38-eyebrow,#view-search .n38 > p){text-align:left!important;align-items:flex-start!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .main h1{font-weight:900!important;letter-spacing:-.03em!important}
-html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] .nh-section-title h2{font-weight:800!important;letter-spacing:-.02em!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .main :is(.view .page-head h1,#view-library .lib406 h1,.n39h-greet h1,.ns27-top h1,#view-search .n38 h1){text-align:left!important;margin-left:0!important;margin-right:auto!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .view .page-head{align-items:flex-start!important;text-align:left!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .view .page-head > *{text-align:left!important;align-items:flex-start}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .view .page-head .page-actions{justify-content:flex-start!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-library .lib406:not(.hidden){text-align:left!important;align-items:flex-start!important;justify-items:start!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-library .lib406 :is(.lib-meta407,.lib-row406){justify-content:flex-start!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .n39h-greet{text-align:left!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .n39h-greet p{margin-left:0!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] :is(.ns27-top,#view-search .n38-eyebrow,#view-search .n38 > p){text-align:left!important;align-items:flex-start!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .main h1{font-weight:900!important;letter-spacing:-.03em!important}
+html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] .nh-section-title h2{font-weight:800!important;letter-spacing:-.02em!important}
 /* el botón de calificar del celular deja de flotar: una pestaña más */
 @media (max-width:999px){
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button svg{padding:4px!important;background:none!important}
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409{color:var(--muted)!important}
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409 svg{width:22px!important;height:22px!important;padding:4px!important;margin-top:0!important;border-radius:0!important;background:none!important;color:currentColor!important;box-shadow:none!important}
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409.active{color:var(--text)!important}
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409) svg{background:none!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button svg{padding:4px!important;background:none!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409{color:var(--muted)!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409 svg{width:22px!important;height:22px!important;padding:4px!important;margin-top:0!important;border-radius:0!important;background:none!important;color:currentColor!important;box-shadow:none!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.mn-rate409.active{color:var(--text)!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #mobileNav.mobile-nav-v2>button.active:not(.mn-rate409) svg{background:none!important}
 }
 /* carruseles horizontales en el inicio (vidrio y carruseles) */
 html[data-theme] body[data-c-lay="vidrio"][data-theme402][data-theme402][data-theme402] #view-home .nh-listen-grid,
@@ -24159,7 +24160,8 @@ html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-
 .home436 .lk436 p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45}
 .home436 .lk436 .bar436{height:8px;border-radius:99px;background:color-mix(in srgb,var(--text) 12%,transparent);overflow:hidden}
 .home436 .lk436 .bar436 i{display:block;height:100%;border-radius:inherit;background:var(--accent)}
-.home436 .gr436{display:grid;gap:8px}
+.home436 .rows436{display:grid;gap:26px}
+.home436 .gr436{display:grid;gap:10px}
 .home436 .gr436 > h4{margin:0 0 0 4px;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .home436 .ls436{display:grid;border-radius:16px;overflow:hidden;background:color-mix(in srgb,var(--text) 5%,var(--surface,var(--bg)));border:1px solid var(--line)}
 .home436 .rw436{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;padding:8px 14px;border:0;border-top:1px solid var(--line);background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}
@@ -24185,10 +24187,10 @@ html[data-theme] body[data-c-lay="carrusel"][data-theme402][data-theme402][data-
 body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* en los formatos, el disco en portada también va a la izquierda */
 @media (max-width:999px){
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nd48-copy{text-align:left!important}
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nd48-copy > :is(.nd48-kicker,.nd48-score,.nd48-actions,.nd48-stage-bottom){justify-content:flex-start!important}
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nd48-copy h2{margin-left:0}
-  html[data-theme] body[data-c-lay][data-theme402][data-theme402][data-theme402] #view-home .nh-top{justify-content:flex-start!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-home .nd48-copy{text-align:left!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-home .nd48-copy > :is(.nd48-kicker,.nd48-score,.nd48-actions,.nd48-stage-bottom){justify-content:flex-start!important}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-home .nd48-copy h2{margin-left:0}
+  html[data-theme] body[data-c-lay]:not([data-c-lay=""])[data-theme402][data-theme402][data-theme402] #view-home .nh-top{justify-content:flex-start!important}
 }
 /* el aviso de versión nueva, mientras la app se recarga sola */
 .upd435.auto436 button{display:none}
@@ -24197,7 +24199,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.35';
+const VERSION='4.0.36';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -24298,8 +24300,7 @@ const GROUPS=[
   ['data','Backup e importación','Guardá o traé tu archivo','save','#27ae60','backup respaldo importar exportar datos archivo guardar'],
   ['history','Historial','Qué cambió en cada versión','clock','#6b7280','historial versiones cambios novedades']]],
  ['Más',[
-  ['appearance','Vista y avisos','Cómo abre la biblioteca y qué avisos ves','bell','#2f80ed','vista avisos notificaciones'],
-  ['dev436','Modo desarrollador','Herramientas para probar NOTED','code','#4b5563','desarrollador dev pruebas herramientas']]]
+  ['appearance','Vista y avisos','Cómo abre la biblioteca y qué avisos ves','bell','#2f80ed','vista avisos notificaciones']]]
 ];
 const LABEL={};GROUPS.forEach(g=>g[1].forEach(r=>LABEL[r[0]]=r[1]));
 const drawer=()=>$('#settingsRoot .settings-drawer');
@@ -24307,7 +24308,7 @@ let mode='home',want=null,wantAt=0,q='',open=false;
 const locked=()=>{try{return !!window.NOTED_433?.isLocked()}catch{return false}};
 const rated=()=>{try{return window.NOTED_433?.rated()||0}catch{return 0}};
 function rowsHTML(d){
-  const have=k=>k==='dev436'||!!d.querySelector(`[data-track402="${k}"]`);
+  const have=k=>!!d.querySelector(`[data-track402="${k}"]`);
   const known=new Set(Object.keys(LABEL).concat(['search']));
   const extra=[...d.querySelectorAll('[data-track402]')].map(b=>b.dataset.track402).filter(k=>!known.has(k)).map(k=>[k,d.querySelector(`[data-track402="${k}"] b`)?.textContent.trim()||k,'','dot','#6b7280','']);
   const L=locked(),dev=localStorage.getItem('noted_dev414')==='1',ql=q.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -24378,5 +24379,46 @@ window.NOTED_436={chips,paint,checkVersion,go,ready};
 }catch(e){console.warn('noted-436',e)}})();
 </script>
 <!--436-end-->
+<!--437-start-->
+<style id="noted-437-css">
+/* 4.0.36 · Buscar y Calificar más prolijos en el celular */
+@media (max-width:999px){
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-search .n38 h1{font-size:clamp(1.55rem,7vw,1.9rem)!important;line-height:1.12!important;letter-spacing:-.025em!important;text-wrap:balance;max-width:15ch;margin:6px auto 18px!important;text-align:center!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-search .n38-eyebrow{text-align:center!important;margin-bottom:6px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-search .n38-field{height:54px!important;border-radius:16px!important;background:color-mix(in srgb,var(--text) 7%,var(--bg))!important;border:1.5px solid color-mix(in srgb,var(--text) 13%,transparent)!important;box-shadow:0 8px 22px rgba(0,0,0,.16)!important;transition:border-color .2s ease,box-shadow .2s ease}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-search .n38-field:focus-within{border-color:var(--accent)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 20%,transparent)!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-search .n38-field > svg{color:var(--accent)!important}
+  /* 16 px: con menos, el iPhone agranda la pantalla al tocar el buscador */
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-search .n38-field input{font-size:16px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-search #n38Tabs{margin-top:14px!important}
+}
+
+/* Calificar en modo rápido: un buscador de verdad en vez de dos botones */
+.rq-cta407 .rf437{box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;max-width:440px;min-height:54px;margin:8px auto 0;padding:0 18px;border-radius:16px;border:1.5px solid color-mix(in srgb,var(--text) 13%,transparent);background:color-mix(in srgb,var(--text) 7%,var(--bg));color:var(--muted);font:inherit;font-size:1rem;text-align:left;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.rq-cta407 .rf437:active{transform:scale(.99)}
+.rq-cta407 .rf437 svg{width:22px;height:22px;flex:none;color:var(--accent)}
+.rq-cta407 .rf437 span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .rq-cta407:has(.rf437) [data-rq-add407]{display:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .rq-cta407{grid-template-columns:minmax(0,1fr)!important}
+/* dentro de una sección de Ajustes el título ya está arriba */
+#settingsRoot .settings-drawer.s436.det436 .settings-pane.active > :first-child > h3:first-child{display:none}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .rq-cta407 .rq-acts407{justify-content:center!important;margin-top:6px!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .rq-cta407 .rq-acts407 [data-rq-mode407]{min-height:36px!important;padding:4px 10px!important;border:0!important;background:none!important;box-shadow:none!important;color:var(--muted)!important;font-size:.88rem!important;font-weight:600!important;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:999px){
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .rq-cta407 h2{font-size:1.45rem!important;line-height:1.15!important;text-wrap:balance}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .rq-cta407 p{max-width:32ch;margin-left:auto!important;margin-right:auto!important}
+}
+</style>
+<script>
+/* 4.0.36 · Calificar rápido: buscador directo */
+(()=>{try{
+const ic='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+function deco(){const c=document.querySelector('#view-rate .rq-cta407');if(!c||c.querySelector('.rf437'))return;const b=document.createElement('button');b.type='button';b.className='rf437';b.innerHTML=ic+'<span>Buscá el álbum a calificar</span>';const a=c.querySelector('.rq-acts407');if(a)a.before(b);else c.append(b)}
+document.addEventListener('click',e=>{if(!e.target.closest('.rf437'))return;try{switchView('search')}catch{}setTimeout(()=>document.getElementById('n38Input')?.focus(),90)});
+let q=0;const v=document.getElementById('view-rate');if(v)new MutationObserver(()=>{if(q)return;q=setTimeout(()=>{q=0;deco()},50)}).observe(v,{childList:true,subtree:true});
+setTimeout(deco,800);
+}catch(e){console.warn('noted-437',e)}})();
+</script>
+<!--437-end-->
 </body>
 </html>
