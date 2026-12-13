@@ -2,7 +2,7 @@
    La página y sus íconos: primero la red (para tener siempre la última versión) y, si no hay conexión, la copia guardada.
    Tipografías: primero la copia guardada. Portadas y fotos de internet: se guardan las que ya viste, hasta 200.
    Tus datos no pasan por acá: viven en el navegador (IndexedDB). */
-const V = 'noted-v4031';
+const V = 'noted-v4032';
 const SHELL = ['./', './NOTED_4_0_2.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {

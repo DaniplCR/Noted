@@ -4472,7 +4472,11 @@ if(/^https?:$/.test(location.protocol))addEventListener('load',()=>{
   exists('manifest.webmanifest').then(ok=>{if(!ok)return;const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.appendChild(l)});
   if('serviceWorker'in navigator)exists('sw.js').then(ok=>{if(ok)navigator.serviceWorker.register('sw.js').catch(()=>{})});
 });</script>
-</head>
+<style id="boot433">/* 4.0.32 · al cargar no se ven logos viejos: el logo aparece cuando ya está el de tu identidad */
+html:not(.boot433) body:not([data-theme402]) .brand-button{visibility:hidden}
+html:not(.boot433) body[data-theme402]:not([data-theme402="classic"]) .brand-button:not(:has(.logo402)){visibility:hidden}
+html:not(.boot433) body:not([data-theme402]) :is(header.topbar .top-actions,main.main,#mobileNav){opacity:0}</style>
+<script>setTimeout(function(){document.documentElement.classList.add('boot433')},3500)</script></head>
 <body>
 <header class="topbar">
   <div class="topbar-inner">
@@ -5590,7 +5594,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
-  ["4.0.31 · Hecha para el celular", "Ahora sí se siente app", "En el celular, NOTED ahora se maneja como una app: barra de arriba limpia que muestra el nombre de la pantalla al bajar, barra de pestañas de borde a borde con Calificar como botón redondo, ventanas y confirmaciones que suben desde abajo y se cierran deslizando hacia abajo, títulos grandes a la izquierda, filas de botones que se deslizan de costado y el menú «…» como hoja de opciones. Tocar la pestaña en la que estás te lleva arriba de todo."], ["4.0.30 · Copia automática y app para el celular", "Tu archivo, a salvo y en el bolsillo", "Copia automática opcional: elegís un archivo y NOTED lo actualiza solo cada vez que cambiás algo, o te recuerda hacer una copia cada 7, 14 o 30 días. En el celular, botones más grandes para el dedo, letra que se lee sin forzar, campos que no agrandan la pantalla y se puede instalar como app con su ícono y accesos a Calificar, Biblioteca y Buscar."], ["4.0.29 · Editorial de diario y menú pulido", "Un diario de verdad", "Editorial ahora parece un diario de verdad: papel con grano, fecha bien escrita con número de edición, títulos en serif, botones en versalitas, todo en ángulo recto y separado por filetes. El menú a un lado o abajo ya no se pisa con el disco de Vinilo, la barra de Terminal ni los paneles de juego, y el selector muestra dibujitos de cada lugar."], ["4.0.28 · El menú donde quieras", "Arriba, a un lado o abajo", "En Identidad elegís dónde va el menú en pantallas anchas: el que trae cada estilo, arriba, como barra al costado o en una bandeja flotante abajo. Funciona con todas las identidades; en el celular sigue abajo."],
+  ["4.0.32 · Simple, con aire y logros que cuestan", "Menos ruido, más NOTED", "Nueva identidad Simple, la inicial: solo lo necesario (tus discos, calificar y buscar), sin secciones de actividad, temporada ni novedades. La personalización (identidades, colores, letras, qué se ve en cada pantalla) se desbloquea al calificar tu 5.º disco y es opcional. Los niveles ahora cuestan: ya no se suben de golpe con el primer disco y los retos dan menos experiencia. Más márgenes en el celular, el logo ya no cambia en capas al cargar y el ícono de la app ahora es el logo de NOTED."], ["4.0.31 · Hecha para el celular", "Ahora sí se siente app", "En el celular, NOTED ahora se maneja como una app: barra de arriba limpia que muestra el nombre de la pantalla al bajar, barra de pestañas de borde a borde con Calificar como botón redondo, ventanas y confirmaciones que suben desde abajo y se cierran deslizando hacia abajo, títulos grandes a la izquierda, filas de botones que se deslizan de costado y el menú «…» como hoja de opciones. Tocar la pestaña en la que estás te lleva arriba de todo."], ["4.0.30 · Copia automática y app para el celular", "Tu archivo, a salvo y en el bolsillo", "Copia automática opcional: elegís un archivo y NOTED lo actualiza solo cada vez que cambiás algo, o te recuerda hacer una copia cada 7, 14 o 30 días. En el celular, botones más grandes para el dedo, letra que se lee sin forzar, campos que no agrandan la pantalla y se puede instalar como app con su ícono y accesos a Calificar, Biblioteca y Buscar."], ["4.0.29 · Editorial de diario y menú pulido", "Un diario de verdad", "Editorial ahora parece un diario de verdad: papel con grano, fecha bien escrita con número de edición, títulos en serif, botones en versalitas, todo en ángulo recto y separado por filetes. El menú a un lado o abajo ya no se pisa con el disco de Vinilo, la barra de Terminal ni los paneles de juego, y el selector muestra dibujitos de cada lugar."], ["4.0.28 · El menú donde quieras", "Arriba, a un lado o abajo", "En Identidad elegís dónde va el menú en pantallas anchas: el que trae cada estilo, arriba, como barra al costado o en una bandeja flotante abajo. Funciona con todas las identidades; en el celular sigue abajo."],
   ["4.0.27 · Cambio de modo al toque", "Claro y oscuro sin trabas", "Pasar de oscuro a claro ya no traba la página: el modo nuevo se abre en un círculo desde donde tocaste. Las plantillas de Mi estilo tienen escenas propias y, al pasar el mouse, te muestran su otro modo."],
   ["4.0.26 · Repaso general", "Más claro y más seguro", "Eliminar un álbum ahora pide confirmación, como ya pasaba con las canciones. En modo claro se leen mejor las notas de colores, las etiquetas de Artistas, los avisos de Noticias y la nota grande de cada disco."],
   ["4.0.25 · Terminal, siempre en negro", "Sin modo claro", "Terminal ya no tiene modo claro: mientras la usás, NOTED se ve en negro aunque tengas elegido el claro, y al cambiar de identidad vuelve tu modo. En Color y fondo lo avisa y «Claro» queda tachado."],
@@ -16490,6 +16494,7 @@ saveArtist=async function(a){
   const UI_KEY='ui402';
   const HOME_BLOCKS=[['nh-top','Encabezado y fecha'],['n39h-greet','Saludo'],['nh-hero-layout','Disco destacado'],['nh-shortcuts','Accesos rápidos'],['n39h-pulse','Actividad, promedio y logros'],['temp403','Tu temporada: nivel, racha y retos'],['nh-lead','Novedades y eventos'],['nd48-empty-discover','Descubrir música'],['nh-recent','En rotación'],['nh-finale','Tu universo musical'],['nh-footer','Pie de página']];
   const THEMES={
+    simple:{name:'Simple',desc:'Lo justo para usar NOTED: tus discos, calificar y buscar. Sin adornos ni secciones de más.',accent:'#ff6b57',radius:'round',bg:'flat',buttons:'pill',covers:'round',sw:['#0b0b0e','#16161b','#ff6b57','#f4f4f6']},
     tune:{name:'Pulso',desc:'El NOTED de siempre: negro profundo, acento coral y botones de vidrio, con el menú arriba.',accent:'#ff6b57',radius:'round',bg:'flat',buttons:'pill',covers:'round',sw:['#07070a','#17171e','#ff6b57','#f6f6f8']},
     editorial:{name:'Editorial',desc:'Un diario de papel: fecha en la portada, títulos en serif, todo en ángulo recto y separado por filetes de tinta.',accent:'#ff6a3d',radius:'soft',bg:'grain',buttons:'round',covers:'square',sw:['#0f0d0b','#25201b','#ff6a3d','#f2ece2']},
     vinilo:{name:'Vinilo',desc:'Sin barra arriba: navegás desde una bandeja abajo con un disco que gira, y las tapas giran al pasar el mouse.',accent:'#e8b04b',radius:'round',bg:'grain',buttons:'pill',covers:'disc',sw:['#0b1210','#18241f','#e8b04b','#efe9d8']},
@@ -16509,7 +16514,7 @@ saveArtist=async function(a){
     esencial:{name:'Esencial',desc:'Menú a la izquierda, vidrio claro y un inicio con solo lo básico, sin distracciones.',accent:'#5b7cff',radius:'round',bg:'flat',buttons:'pill',covers:'round',sw:['#dff3ea','#ffffff','#5b7cff','#14161c']}
   };
   const ENUM={theme:[...Object.keys(THEMES),'custom'],headFont:['theme','serif','sans','mono','display','script'],italic:['off','on'],radius:['theme','sharp','soft','round'],buttons:['theme','pill','round','square'],cards:['theme','fill','outline','glass'],nav:['pill','line','icons'],covers:['theme','square','round','disc'],textSize:['90','100','110','120'],bg:['theme','flat','grain','aura','dots'],motion:['on','off'],pageColor:['soft','strong','off'],signature:['on','off'],artistView:['grid','list'],cardPhoto:['color','mono','duo'],searchTab:['all','albums','tracks','artists','mine']};
-  const DEF={theme:'tune',headFont:'theme',italic:'off',radius:'theme',buttons:'theme',cards:'theme',nav:'pill',covers:'theme',textSize:'100',bg:'theme',motion:'on',pageColor:'soft',signature:'on',artistView:'grid',cardPhoto:'color',searchTab:'all',greetName:'',homeOrder:[],homeHidden:[],shortcutsHidden:[],hide:[],searchOrder:[],styles:[],customId:''};
+  const DEF={theme:'simple',headFont:'theme',italic:'off',radius:'theme',buttons:'theme',cards:'theme',nav:'pill',covers:'theme',textSize:'100',bg:'theme',motion:'on',pageColor:'soft',signature:'on',artistView:'grid',cardPhoto:'color',searchTab:'all',greetName:'',homeOrder:[],homeHidden:[],shortcutsHidden:[],hide:[],searchOrder:[],styles:[],customId:''};
   const REWARD_ACCENTS=[['#d4af37',2,'Oro viejo'],['#cfe3f5',6,'Platino'],['#b48cff',10,'Lila secreto']];
   const myLevel=()=>{try{return globalThis.N403?N403.level():1}catch{return 1}};
   const lockLv=t=>t&&t.lvl&&myLevel()<t.lvl?t.lvl:0;
@@ -16627,7 +16632,8 @@ saveArtist=async function(a){
     butaca:a=>`<rect width="64" height="64" rx="16" fill="#120709"/><circle cx="32" cy="32" r="24" fill="${a}"/><circle cx="32" cy="18" r="6" fill="#120709"/><circle cx="32" cy="46" r="6" fill="#120709"/><circle cx="18" cy="32" r="6" fill="#120709"/><circle cx="46" cy="32" r="6" fill="#120709"/>`
   };
   let originalBrand=null;
-  const logoKey=t=>t==='custom'?(THEMES.custom?.logo||'tune'):t==='classic'?'tune':t;
+  const logoKey=t=>t==='custom'?(THEMES.custom?.logo||'tune'):(t==='classic'||t==='simple')?'tune':t;
+  LOGOS.simple=LOGOS.tune;if(typeof FAV!=='undefined')FAV.simple=FAV.tune;
   function paintLogo(theme){
     theme=logoKey(theme);
     document.querySelectorAll('.brand-button').forEach(b=>{
@@ -16667,7 +16673,7 @@ body[data-theme402="custom"]{--sans:${FONTS[s.font][1]};--head402:${FONTS[s.head
     customCSS(o.custom);
     const C=o.theme==='custom'?o.custom:null;
     Object.assign(b.dataset,{hide402:o.hide.join(' '),cUpper:C?.upper||'',cBar:C?.bar||'',cShadow:C?.shadow||'',cCards:C?.cards||''});
-    Object.assign(b.dataset,{theme402:o.theme,uiHead:o.headFont,uiItalic:o.italic,uiRadius:o.radius==='theme'?T.radius:o.radius,uiButtons:o.buttons==='theme'?T.buttons:o.buttons,uiCards:o.cards==='theme'?(C?.cards||'theme'):o.cards,uiNav:o.nav,uiCovers:o.covers==='theme'?T.covers:o.covers,uiBg:o.bg==='theme'?T.bg:o.bg,uiMotion:o.motion,uiSig:o.signature,uiArtistView:o.artistView,uiCardPhoto:o.cardPhoto});
+    b.dataset.simple433=o.theme==='simple'?'1':'';Object.assign(b.dataset,{theme402:o.theme==='simple'?'tune':o.theme,uiHead:o.headFont,uiItalic:o.italic,uiRadius:o.radius==='theme'?T.radius:o.radius,uiButtons:o.buttons==='theme'?T.buttons:o.buttons,uiCards:o.cards==='theme'?(C?.cards||'theme'):o.cards,uiNav:o.nav,uiCovers:o.covers==='theme'?T.covers:o.covers,uiBg:o.bg==='theme'?T.bg:o.bg,uiMotion:o.motion,uiSig:o.signature,uiArtistView:o.artistView,uiCardPhoto:o.cardPhoto});
     if(o.accent){b.style.setProperty('--accent',o.accent);b.style.setProperty('--accent2',`color-mix(in srgb, ${o.accent} 55%, white)`);b.style.setProperty('--accent-ink402',inkOn(o.accent))}
     else{b.style.removeProperty('--accent');b.style.removeProperty('--accent2');b.style.setProperty('--accent-ink402','#ffffff')}
     r.style.fontSize=o.textSize==='100'?'':o.textSize+'%';
@@ -17818,7 +17824,7 @@ if(main){$$(':scope>section.view',main).forEach(watchView);new MutationObserver(
 
 /* ---------- 2. actividad, racha y retos ---------- */
 const KEY='noted_temporada403';
-const curve=p=>{let l=1,need=100;p=Math.max(0,p|0);while(p>=need&&l<99){p-=need;l++;need=100+40*(l-1)}return{lvl:l,into:p,need}};
+const curve=p=>{let l=1,need=300;p=Math.max(0,p|0);while(p>=need&&l<99){p-=need;l++;need=300+180*(l-1)}return{lvl:l,into:p,need}};
 const pad=n=>String(n).padStart(2,'0');
 const dk=d=>{const x=d instanceof Date?d:new Date(d);return isNaN(x)?'':x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate())};
 const dayOf=v=>/^\d{4}-\d\d-\d\d$/.test(String(v||''))?String(v):dk(v);
@@ -17856,7 +17862,7 @@ const POOL={
      ['w-days','📅','Calificá algo en 4 días distintos',4,E=>new Set(E.filter(e=>e.k!=='artist').map(e=>e.d)).size],
      ['w-deep','💎','Sumá 2 discos de artistas que ya tenías',2,(E,from)=>news(E).filter(a=>(state.albums||[]).some(b=>b!==a&&a.artistId&&b.artistId===a.artistId&&dk(b.createdAt)<from)).length],
      ['w-tracks','🎼','Calificá 40 canciones',40,E=>news(E).reduce((n,a)=>n+rated(a),0)]]};
-const XP={d:30,w:80},BONUS={d:40,w:120};
+const XP={d:10,w:40},BONUS={d:15,w:60};
 function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 const pick=(list,seed,n)=>list.map(x=>({x,r:hash(seed+':'+x[0])})).sort((a,b)=>a.r-b.r).slice(0,n).map(o=>o.x);
 function period(t){const now=new Date();if(t==='d'){const k=dk(now);return{key:'d'+k,from:k,to:k,ends:new Date(now.getFullYear(),now.getMonth(),now.getDate()+1)}}
@@ -20703,10 +20709,10 @@ globalThis.badgeExtra410=function(s,ser){const e=e0?e0(s,ser):{};let E;try{E=raw
 
 /* ---------- 2. una sola moneda: XP y nivel ---------- */
 const LK='noted_legacy413';
-function legacy(E){const s=LS(LK,null);if(s)return s.xp||0;if(!(state.albums||[]).length)return 0;const xp=E.ach||0;localStorage.setItem(LK,JSON.stringify({xp,at:new Date().toISOString()}));return xp}
+function legacy(E){const s=LS(LK,null);if(s)return s.xp||0;if(!(state.albums||[]).length)return 0;/* 4.0.32: los puntos viejos eran solo para quien ya usaba NOTED antes del cambio; alguien que recién empieza arranca de cero */if(localStorage.getItem('noted_unify413')||(state.albums||[]).length<15){localStorage.setItem(LK,JSON.stringify({xp:0,at:new Date().toISOString(),fresh433:1}));return 0}const xp=E.ach||0;localStorage.setItem(LK,JSON.stringify({xp,at:new Date().toISOString()}));return xp}
 function unified(){const E=raw();let c=null;try{c=N407B.compute()}catch{}const leg=legacy(E),bon=globalThis.N403?N403.bonus():0,days=LS('noted_daily411',[]).length,wk=c?.rows.find(r=>r.ser[0]==='desafios')?.v||0,badge=c?.pts||0;
-  const pts=leg+bon+badge+days*30+wk*80,cv=globalThis.N403?N403.curve(pts):{lvl:Math.floor(pts/120)+1,into:pts%120,need:120};
-  return{...E,ach:leg,pts,lvl:cv.lvl,into:cv.into,need:cv.need,parts:{legacy:leg,bonus:bon,badge,days:days*30,weekly:wk*80}}}
+  const pts=leg+bon+badge+days*10+wk*40,cv=globalThis.N403?N403.curve(pts):{lvl:Math.floor(pts/120)+1,into:pts%120,need:120};
+  return{...E,ach:leg,pts,lvl:cv.lvl,into:cv.into,need:cv.need,parts:{legacy:leg,bonus:bon,badge,days:days*10,weekly:wk*40}}}
 if(A){A.eval=unified;A.nextN=n=>{try{const c=N407B.compute();return c.rows.filter(r=>r.next&&!(r.ser[5]?.secret&&!r.lv)&&!globalThis.groupSealed411?.(r.ser[5]?.group)).sort((a,b)=>b.v/b.next-a.v/a.next).slice(0,n).map(r=>({icon:r.ser[2],name:N407B.tierName(r.ser,r.lv),desc:'Te faltan '+r.ser[4](r.next-r.v),v:r.v,max:r.next,tier:'gold'}))}catch{return[]}};A.next=()=>A.nextN(1)[0]||null}
 // los avisos de nivel también cuando se gana una insignia por otra vía
 {const b=globalThis.N407B;if(b&&typeof b.check==='function'){const c0=b.check;let t=0;b.check=function(...a){const r=c0.apply(this,a);clearTimeout(t);t=setTimeout(()=>{try{N403.check(false)}catch{}},1600);return r}}}
@@ -23747,5 +23753,118 @@ document.getElementById('moreMenu')?.addEventListener('click',e=>{if(mq.matches&
 </script>
 
 <!--432-end-->
+<!--433-start-->
+<style id="noted-433-css">
+/* 4.0.32 · Simple, personalización que se gana y más aire en el celular */
+
+/* ---------- identidad Simple: solo lo necesario ---------- */
+html[data-theme] body[data-theme402][data-theme402][data-theme402][data-simple433="1"] #view-home .nh-root > :is(.nh-top,.n39h-pulse,.prog413,.bdg-home407,.wk-home410,.dm-home411,.nh-lead,.nh-finale,.nh-footer,.temp403),
+html[data-theme] body[data-theme402][data-theme402][data-theme402][data-simple433="1"] header.topbar .top-actions > :is(.news406btn,.clk421),
+html[data-theme] body[data-theme402][data-theme402][data-theme402][data-simple433="1"] #view-artists .n40-ls-stats{display:none!important}
+
+/* ---------- personalización bloqueada hasta el 5.º disco ---------- */
+html[data-theme] body[data-theme402][data-theme402][data-theme402][data-lock433="1"] :is(.customize402,[data-track402^="x402-"],.reset402){display:none!important}
+.lock433{margin:0 0 14px;padding:16px 16px 14px;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--accent) 8%,var(--surface))}
+.lock433 b{display:block;font-size:1rem;margin-bottom:4px}
+.lock433 p{margin:0 0 12px;color:var(--muted);font-size:.86rem;line-height:1.45}
+.lock433 .bar433{height:6px;border-radius:9px;background:var(--surface3,rgba(255,255,255,.1));overflow:hidden;margin-bottom:12px}
+.lock433 .bar433 i{display:block;height:100%;background:var(--accent);border-radius:inherit}
+.lock433 .md433{display:flex;gap:6px}
+.lock433 .md433 button{flex:1;min-height:40px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.lock433 .md433 button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink402,#fff)}
+.pill433{position:fixed;left:12px;right:12px;bottom:calc(88px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;padding:14px 14px 14px 16px;border-radius:18px;background:var(--surface);color:var(--text);border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.pill433 span{flex:1;font-size:.88rem;line-height:1.35}.pill433 span b{display:block}
+.pill433 button{border:0;border-radius:999px;font:inherit;font-weight:700;cursor:pointer;min-height:38px;padding:0 14px;background:var(--accent);color:var(--accent-ink402,#fff)}
+.pill433 button.x433{background:transparent;color:var(--muted);padding:0 8px;font-size:1.2rem}
+@media (min-width:1000px){.pill433{left:auto;right:24px;bottom:24px;max-width:420px}}
+
+/* ---------- más aire en el celular ---------- */
+@media (max-width:999px){
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] main.main{padding-left:20px!important;padding-right:20px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] :is(.chips402,.n40-ls-stats,.library-kind-tabs,.n40-sort,.ns27-tabs,.np37-tabs.stats405,.n38-tabs,.az402){margin-left:-20px!important;margin-right:-20px!important;padding-left:20px!important;padding-right:20px!important;scroll-padding-inline:20px}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-home .nh-root > *:not(:last-child){margin-bottom:28px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-home .n39h-greet{margin-bottom:22px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .view .page-head,
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-library .lib406{margin-bottom:22px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .view > :is(section,div,nav,form):not(.hidden) + :is(section,div,nav,form){margin-top:max(16px,var(--g433,0px))}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] :is(.album-grid,.library-grid,#libraryGrid,.artist-grid303,.n40-grid){gap:18px 14px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] :is(.nh-shortcuts){gap:10px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #modalRoot .modal{padding-left:20px!important;padding-right:20px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .dlg404 .dlg-card404{padding:24px 20px calc(20px + env(safe-area-inset-bottom,0px))!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .settings-drawer{padding-left:max(20px,env(safe-area-inset-left,0px))!important;padding-right:max(20px,env(safe-area-inset-right,0px))!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] header.topbar .topbar-inner{padding-left:18px!important;padding-right:10px!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .t432{left:20px!important}
+}
+</style>
+<script>
+/* 4.0.32 · identidad Simple, personalización que se desbloquea con el 5.º disco */
+(()=>{
+const NEED=5,UK='noted_unlock433',SK='noted_lockseen433';
+const ui=()=>{try{return window.ui402?ui402():{}}catch{return{}}};
+const rated=()=>{try{return(state.albums||[]).filter(a=>!a.standaloneTrack&&a.score!=null&&!isNaN(a.score)).length}catch{return 0}};
+const isLocked=()=>{if(localStorage.getItem(UK)==='1')return false;if(typeof state==='undefined'||!state.settings)return false;return ui().theme==='simple'&&rated()<NEED};
+let last=null;
+function pill(){if(document.querySelector('.pill433'))return;const d=document.createElement('div');d.className='pill433';d.setAttribute('role','status');
+  d.innerHTML='<span><b>Desbloqueaste la personalización</b>Identidades, colores y cómo se ve cada pantalla. Es opcional: si te gusta así, no toques nada.</span><button type="button" class="go433">Ver</button><button type="button" class="x433" aria-label="Cerrar">×</button>';
+  d.addEventListener('click',e=>{if(e.target.closest('.go433')){d.remove();openStudio()}else if(e.target.closest('.x433'))d.remove()});document.body.appendChild(d);setTimeout(()=>d.remove(),15000)}
+function openStudio(){const b=[...document.querySelectorAll('.top-actions .header-icon')].find(x=>!x.matches('.news406btn,.np37-profile-access'));b?.click();setTimeout(()=>document.querySelector('[data-track402="x402-identidad"]')?.click(),500)}
+function check(){
+  if(typeof state==='undefined'||!state.settings)return;
+  const n=rated();
+  if(n>=NEED&&localStorage.getItem(UK)!=='1'){const wasLocked=localStorage.getItem(SK)==='1';localStorage.setItem(UK,'1');if(wasLocked)pill()}
+  const L=isLocked();if(L)localStorage.setItem(SK,'1');
+  if(L!==last){last=L;document.body.dataset.lock433=L?'1':''}
+  if(L)decorate();else document.querySelectorAll('.lock433').forEach(x=>x.remove());
+}
+function decorate(){
+  const d=document.querySelector('.settings-drawer');if(!d)return;
+  const list=d.querySelector('[data-track402]')?.parentElement;
+  const n=rated(),left=Math.max(0,NEED-n);
+  const pane=d.querySelector('[data-settings-pane]:not([hidden])')||d.querySelector('.x402-body,.settings-body');
+  let card=d.querySelector('.lock433');
+  const mode=document.documentElement.dataset.theme==='light'?'light':'dark';
+  const html=`<b>🔒 Personalización</b><p>Identidades, colores, letras y qué se ve en cada pantalla se desbloquean cuando califiques tu ${NEED}.º disco. ${left===1?'Te falta 1.':'Te faltan '+left+'.'} Mientras tanto, NOTED queda simple.</p><div class="bar433"><i style="width:${Math.min(100,n/NEED*100)}%"></i></div><div class="md433" role="radiogroup" aria-label="Modo"><button type="button" data-md433="dark" class="${mode==='dark'?'on':''}">Oscuro</button><button type="button" data-md433="light" class="${mode==='light'?'on':''}">Claro</button></div>`;
+  if(!card){card=document.createElement('div');card.className='lock433';const host=list||d;host.parentElement?host.parentElement.insertBefore(card,host):d.prepend(card)}
+  if(card.dataset.h!==html){card.dataset.h=html;card.innerHTML=html}
+  const on=d.querySelector('[data-track402].on');if(on&&/^x402-/.test(on.dataset.track402)&&d.dataset.moved433!==on.dataset.track402){d.dataset.moved433=on.dataset.track402;const alt=d.querySelector('[data-track402="appearance"]');if(alt)setTimeout(()=>alt.click(),0)}
+}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-md433]');if(!b)return;const want=b.dataset.md433;if((document.documentElement.dataset.theme==='light'?'light':'dark')===want)return;const p={...(state.settings.prefs||{}),theme:want};state.settings.prefs=p;if(typeof applyPrefs==='function')applyPrefs();else document.documentElement.dataset.theme=want;try{await saveSetting('prefs',p)}catch{}try{applyUI402()}catch{}const c=document.querySelector('.lock433');if(c){c.dataset.h='';}check()});
+setInterval(check,2000);setTimeout(check,900);
+let dq=0,burst=0,burstAt=0;const soon=()=>{if(!last||dq)return;const now=Date.now();if(now-burstAt>2000){burst=0;burstAt=now}if(++burst>12)return;dq=setTimeout(()=>{dq=0;decorate()},120)};
+new MutationObserver(soon).observe(document.body,{childList:true});
+const sr=document.getElementById('settingsRoot');if(sr)new MutationObserver(soon).observe(sr,{childList:true});
+window.NOTED_433={check,isLocked,rated};
+})();
+</script>
+
+<!--433-end-->
+<!--434-start-->
+<style id="noted-434-css">
+/* 4.0.32 · repaso: detalles del celular */
+@media (max-width:999px){
+  /* Calificar: Título y Artista ocupan todo el ancho, como el resto de los campos */
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-rate .form-block > :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea){width:100%!important;max-width:100%;box-sizing:border-box}
+  /* Biblioteca: el selector Portadas / Lista queda dentro de su caja y a lo ancho */
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-library .library-toolbar-v2 .mode-toggle{grid-column:1/-1;margin:0!important;padding:3px!important;width:100%!important;-webkit-mask-image:none!important;mask-image:none!important;display:flex!important;overflow:visible!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #view-library .library-toolbar-v2 .mode-toggle > button{flex:1 1 0!important;justify-content:center!important;text-align:center;min-width:0!important;max-width:none!important}
+  /* ninguna fila deslizable puede correr la pantalla de costado (en Editorial se salía 12 px) */
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] main.main{overflow-x:clip}
+  /* Inicio: «Recientes / Mejor nota» en una sola línea */
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .nd48-modes{flex:1 1 auto;min-width:0}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] .nd48-mode{white-space:nowrap}
+}
+</style>
+<script>
+/* 4.0.32 · el saludo del inicio siempre aparece (a veces la primera pantalla se dibujaba antes de que estuviera listo) */
+(()=>{
+const need=()=>{try{return typeof state!=='undefined'&&state.currentView==='home'&&document.querySelector('#view-home .nh-root')&&!document.querySelector('#view-home .n39h-greet')}catch{return false}};
+let busy=false;const fix=async()=>{if(busy||!need())return;busy=true;try{await renderHome()}catch{}busy=false};
+[1200,2600,5000].forEach(ms=>setTimeout(fix,ms));
+document.getElementById('mobileNav')?.addEventListener('click',()=>setTimeout(fix,400));
+document.getElementById('desktopNav')?.addEventListener('click',()=>setTimeout(fix,400));
+})();
+</script>
+
+<!--434-end-->
 </body>
 </html>
