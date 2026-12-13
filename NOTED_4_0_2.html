@@ -7,7 +7,7 @@
 <meta name="application-name" content="NOTED">
 <meta name="apple-mobile-web-app-title" content="NOTED">
 <title>NOTED — tu archivo musical</title>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;700;800&family=Space+Mono:wght@400;700&family=Bebas+Neue&family=Pacifico&family=Archivo+Black&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;700;800&family=Space+Mono:wght@400;700&family=Bebas+Neue&family=Pacifico&family=Archivo+Black&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;700;800&family=Space+Mono:wght@400;700&family=Bebas+Neue&family=Pacifico&family=Archivo+Black&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
 <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjU4IiBoZWlnaHQ9IjU4IiByeD0iMTkiIGZpbGw9IiMwYzBjMGUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4yMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTIxIDQ1VjMwYTExIDExIDAgMCAxIDIyIDB2MTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI3LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==">
 <style>
 :root{
@@ -4708,7 +4708,7 @@ async function reconcileLibraryData(){
   }
 }
 const DEFAULT_BANDS=[
- {min:0,label:'Basura',color:'#6f6f78'},{min:2.1,label:'Malísimo',color:'#8c5d78'},{min:4.1,label:'Malo',color:'#d05e67'},{min:5.1,label:'Regular',color:'#e99052'},{min:7.1,label:'Bueno',color:'#d7bd58'},{min:8,label:'Muy bueno',color:'#9fcb68'},{min:8.6,label:'Excelente',color:'#64d2a1'},{min:9,label:'God',color:'#56c8d8'},{min:9.7,label:'Casi perfecto',color:'#9ea7ff'},{min:10,label:'Obra de arte',color:'#d5a6ff'}
+ {min:0,label:'Basura',color:'#6f6f78'},{min:2.1,label:'Malísimo',color:'#8c5d78'},{min:4.1,label:'Malo',color:'#d05e67'},{min:5.1,label:'Regular',color:'#e99052'},{min:7,label:'Bueno',color:'#d7bd58'},{min:8,label:'Muy bueno',color:'#9fcb68'},{min:8.6,label:'Excelente',color:'#64d2a1'},{min:9,label:'Brillante',color:'#56c8d8'},{min:9.7,label:'Casi perfecto',color:'#9ea7ff'},{min:10,label:'Obra de arte',color:'#d5a6ff'}
 ];
 const DEFAULT_PREFS={theme:'dark',accent:'#9ea7ff',tagline:'tu música, a tu manera.',lastBackup:null,libraryMode:'grid'};
 /* 4.0.2 · Seguridad: los colores y textos de ajustes se insertan en HTML/CSS.
@@ -4738,8 +4738,10 @@ function sanitizePrefs402(prefs){
 /* 4.0.2 · Privacidad: allorigins.win y corsproxy.io solo se usan si el usuario los activa. */
 function proxiesEnabled402(){return state.settings?.prefs?.useProxies402===true}
 function sanitizeSetting402(id,value){return id==='bands'?sanitizeBands402(value):id==='prefs'?sanitizePrefs402(value):value}
+/* 4.0.42 · si nunca tocaste la escala, pasa a la nueva: 7 es «Bueno» y «God» pasa a «Brillante» */
+function migrateBands443(b){try{const old=[0,2.1,4.1,5.1,7.1,8,8.6,9,9.7,10],lab=['Basura','Malísimo','Malo','Regular','Bueno','Muy bueno','Excelente','God','Casi perfecto','Obra de arte'];if(Array.isArray(b)&&b.length===10&&b.every((x,i)=>x.min===old[i]&&x.label===lab[i]&&x.color===DEFAULT_BANDS[i].color))return structuredClone(DEFAULT_BANDS)}catch{}return b}
 function ensureSettings(){
-  state.settings.bands=sanitizeBands402(state.settings.bands);
+  state.settings.bands=migrateBands443(sanitizeBands402(state.settings.bands));
   state.settings.prefs=sanitizePrefs402(state.settings.prefs);applyPrefs();
 }
 async function saveSetting(id,value){value=sanitizeSetting402(id,value);state.settings[id]=value;await putOne('settings',{id,value})}
@@ -4874,7 +4876,7 @@ function libraryModeIntro315(kind,count){
 async function renderLibrary(){
   const root=$('#view-library'),mode=state.settings.prefs.libraryMode||'grid';
   const counts={all:state.albums.length,albums:state.albums.filter(a=>!a.standaloneTrack&&normalizeReleaseType19(a.type)==='album').length,tracks:state.albums.filter(a=>a.standaloneTrack).length};
-  root.innerHTML=pageHead('Colección','Biblioteca','Tu archivo musical completo, organizado en álbumes y canciones.',`<button class="btn accent" data-view="rate">+ Calificar</button>`)+`<div class="library-toolbar-v2"><div class="search-shell"><input type="search" id="libQ" placeholder="Álbum, canción, artista, género o etiqueta" value="${esc(libFilters.q)}"></div><button class="btn filter-toggle" id="libFiltersBtn">Filtros</button><div class="mode-toggle"><button data-mode="grid" class="${mode==='grid'?'active':''}">Portadas</button><button data-mode="list" class="${mode==='list'?'active':''}">Lista</button></div></div><div class="library-kind-tabs" id="libraryKindTabs"><button data-kind="all" class="${libFilters.kind==='all'?'active':''}">Todo <span class="kind-count">${counts.all}</span></button><button data-kind="albums" class="${libFilters.kind==='albums'?'active':''}">Álbumes <span class="kind-count">${counts.albums}</span></button><button data-kind="tracks" class="${libFilters.kind==='tracks'?'active':''}">Canciones <span class="kind-count">${counts.tracks}</span></button></div><div class="library-filters ${libFilters.filtersOpen?'':'hidden'}" id="libFilters"><select id="libSort"><option value="recent">Más recientes</option><option value="score">Mejor nota</option><option value="az">A–Z</option><option value="artist">Por artista</option><option value="year">Año</option></select><select id="libType"><option value="">Todos los tipos</option><option>Álbum</option><option>EP</option><option>Single</option><option>Mixtape</option></select></div><div id="libGrid"></div>`;
+  root.innerHTML=pageHead('Colección','Biblioteca','Tu archivo musical completo, organizado en álbumes y canciones.',`<button class="btn accent" data-view="rate">+ Calificar</button>`)+`<div class="library-toolbar-v2"><div class="search-shell"><input type="search" id="libQ" placeholder="Buscar en tu biblioteca" value="${esc(libFilters.q)}"></div><button class="btn filter-toggle" id="libFiltersBtn">Filtros</button><div class="mode-toggle"><button data-mode="grid" class="${mode==='grid'?'active':''}">Portadas</button><button data-mode="list" class="${mode==='list'?'active':''}">Lista</button></div></div><div class="library-kind-tabs" id="libraryKindTabs"><button data-kind="all" class="${libFilters.kind==='all'?'active':''}">Todo <span class="kind-count">${counts.all}</span></button><button data-kind="albums" class="${libFilters.kind==='albums'?'active':''}">Álbumes <span class="kind-count">${counts.albums}</span></button><button data-kind="tracks" class="${libFilters.kind==='tracks'?'active':''}">Canciones <span class="kind-count">${counts.tracks}</span></button></div><div class="library-filters ${libFilters.filtersOpen?'':'hidden'}" id="libFilters"><select id="libSort"><option value="recent">Más recientes</option><option value="score">Mejor nota</option><option value="az">A–Z</option><option value="artist">Por artista</option><option value="year">Año</option></select><select id="libType"><option value="">Todos los tipos</option><option>Álbum</option><option>EP</option><option>Single</option><option>Mixtape</option></select></div><div id="libGrid"></div>`;
   $('#libSort').value=libFilters.sort;$('#libType').value=libFilters.type;
   const syncTypeControl=()=>{const t=$('#libType');if(!t)return;t.disabled=libFilters.kind!=='all';t.title=libFilters.kind==='all'?'Filtrar por tipo de lanzamiento':'Volvé a Todo para combinar con el tipo de lanzamiento'};
   syncTypeControl();
@@ -5597,6 +5599,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.42 · Más clara y más liviana", "Revisión de diseño", "En el perfil de cada artista hay un solo mensaje de platino, con su barra de progreso, y la etiqueta de arriba dice lo mismo. Los botones de color ahora se leen bien en todas las identidades. En la ficha del disco el botón principal es «Editar»; «Guardar imagen» y «Buscar foto» pasan a ser secundarios. Los nombres de la barra de abajo son más grandes y el logo es más fácil de tocar. Ya no se muestran números en cero, el buscador de Biblioteca dice «Buscar en tu biblioteca» y un 7 ahora es «Bueno» (si nunca cambiaste la escala). En la compu, «Calificar un disco» tiene el ancho del buscador. Ajustes muestra lo básico y guarda lo avanzado bajo «Más opciones». La app arranca más rápido y la pantalla Calificar entra sin demora."],
   ["4.0.41 · Platinos más justos", "Oro, Platino, Diamante", "En el perfil de cada artista ves en una línea cómo vas: «Vas 3 de 5», «Platino · 5 de 5» o qué falta. Con la mitad de sus álbumes de estudio calificados ganás Oro, con todos Platino, y si además completás sus EP y sencillos guardados, Diamante. Si NOTED no encuentra la discografía de un artista poco conocido, la confirmás vos: marcás qué discos son de estudio y sumás los que falten. Los artistas con un solo álbum quedan como «Completo». Si sale un disco nuevo, tu platino se mantiene. Cuando guardás un disco de otro artista con el mismo nombre, NOTED te pregunta si es el mismo, y con «Separar discos» movés a un perfil aparte los que se mezclaron. El aviso de copia de seguridad ahora tiene «No volver a mostrar»."],
   ["4.0.40 · Todo en su lugar", "Centrado", "En el celular, la portada destacada de Inicio queda centrada, y en la ficha del disco el año y la nota también. En Buscar, el título tiene aire respecto al buscador y el campo ya no muestra un borde doble al tocarlo. «Lugar del menú» aparece solo en la compu, porque en el celular el menú va siempre abajo. El ícono de la app ahora es negro con la «n» blanca."],
   ["4.0.39 · Ajustes más fino", "Detalles", "En la compu, Ajustes es más angosto y ya no deja espacio vacío a los costados; se ensancha solo donde hay galerías, como Identidad o las plantillas de Mi estilo. El botón «Nuevo estilo» tiene un contorno punteado y un + de trazo fino. El botón de play de la vista previa al calificar canción por canción ahora es redondo en el celular."],
@@ -24204,18 +24207,18 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.41';
+const VERSION='4.0.42';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
 const t0=Date.now();
 function snapshot(){try{const b=document.body,cs=getComputedStyle(b);const bg=cs.backgroundColor;const acc=(cs.getPropertyValue('--accent')||'').trim();const ink=(cs.getPropertyValue('--accent-ink402')||'').trim();
   localStorage.setItem('noted_boot436',JSON.stringify({m:document.documentElement.dataset.theme==='light'?'light':'dark',bg:/^(rgb|#)/.test(bg)&&bg!=='rgba(0, 0, 0, 0)'?bg:'',a:/^#[0-9a-f]{3,8}$/i.test(acc)?acc:'',i:/^#[0-9a-f]{3,8}$/i.test(ink)?ink:''}))}catch{}}
-function ready(){const r=document.documentElement;if(r.classList.contains('ready436'))return;r.classList.add('ready436');r.classList.add('boot433');setTimeout(snapshot,400)}
+function ready(){const r=document.documentElement;if(r.classList.contains('ready436'))return;try{performance.mark('noted-ready')}catch{}r.classList.add('ready436');r.classList.add('boot433');setTimeout(snapshot,400)}
 (function wait(){
   const b=document.body,ok=b&&b.dataset.theme402&&typeof state!=='undefined'&&state.settings&&state.albums;
   const v=ok&&document.getElementById('view-'+(state.currentView||'home'));
-  if(ok&&(!v||v.children.length)){setTimeout(ready,160);return}
+  if(ok&&(!v||v.children.length)){setTimeout(ready,60);return}
   if(Date.now()-t0>4500){ready();return}
   setTimeout(wait,60);
 })();
@@ -24307,6 +24310,8 @@ const GROUPS=[
  ['Más',[
   ['appearance','Vista y avisos','Cómo abre la biblioteca y qué avisos ves','bell','#2f80ed','vista avisos notificaciones']]]
 ];
+/* 4.0.42 · lo avanzado queda bajo «Más opciones» */
+const ADV=new Set(['x402-mio','x402-texto','x402-formas','x402-biblio','x402-artistas','x402-busqueda','appearance','dev436']);
 const LABEL={};GROUPS.forEach(g=>g[1].forEach(r=>LABEL[r[0]]=r[1]));
 const drawer=()=>$('#settingsRoot .settings-drawer');
 let mode='home',want=null,wantAt=0,q='',open=false;
@@ -24318,12 +24323,14 @@ function rowsHTML(d){
   const extra=[...d.querySelectorAll('[data-track402]')].map(b=>b.dataset.track402).filter(k=>!known.has(k)).map(k=>[k,d.querySelector(`[data-track402="${k}"] b`)?.textContent.trim()||k,'','dot','#6b7280','']);
   const L=locked(),dev=localStorage.getItem('noted_dev414')==='1',ql=q.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const match=r=>!ql||(r[1]+' '+(typeof r[2]==='function'?'':r[2])+' '+r[5]).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(ql);
-  let any=false;
+  let any=false,nAdv=0;
   const out=GROUPS.map(([title,rows],gi)=>{const list=rows.concat(gi===GROUPS.length-1?extra:[]).filter(r=>have(r[0])&&match(r));if(!list.length)return'';any=true;
     return `<div class="gr436"><h4>${title}</h4><div class="ls436">${list.map(([k,label,sub,ic,c])=>{const lk=L&&/^x402-/.test(k);const s=lk?'Se desbloquea con tu 5.º disco':(typeof sub==='function'?sub():sub);
-      if(k==='dev436')return `<button type="button" class="rw436" role="switch" aria-checked="${dev}" data-dev436><span class="ic436" style="--c436:${c}">${IC[ic]}</span><span class="tx436"><b>${label}</b><small>${s}</small></span><span class="sw436" aria-hidden="true"></span></button>`;
-      return `<button type="button" class="rw436${lk?' lock436':''}" data-go436="${k}"><span class="ic436" style="--c436:${c}">${IC[ic]||IC.dot}</span><span class="tx436"><b>${label}</b><small>${String(s).replace(/</g,'&lt;')}</small></span>${lk?'<span aria-hidden="true">🔒</span>':CHEV.replace('<svg','<svg class="ch436r"')}</button>`}).join('')}</div></div>`}).join('');
-  return any?out:'<p class="none436">No encontré ningún ajuste con esa palabra.</p>';
+      const adv=!ql&&(ADV.has(k)||gi===GROUPS.length-1);if(adv)nAdv++;const AC=adv?' adv436':'';
+      if(k==='dev436')return `<button type="button" class="rw436${AC}" role="switch" aria-checked="${dev}" data-dev436><span class="ic436" style="--c436:${c}">${IC[ic]}</span><span class="tx436"><b>${label}</b><small>${s}</small></span><span class="sw436" aria-hidden="true"></span></button>`;
+      return `<button type="button" class="rw436${lk?' lock436':''}${AC}" data-go436="${k}"><span class="ic436" style="--c436:${c}">${IC[ic]||IC.dot}</span><span class="tx436"><b>${label}</b><small>${String(s).replace(/</g,'&lt;')}</small></span>${lk?'<span aria-hidden="true">🔒</span>':CHEV.replace('<svg','<svg class="ch436r"')}</button>`}).join('')}</div></div>`}).join('');
+  const tog=nAdv?`<button type="button" class="adv436t" data-adv436 aria-expanded="${document.documentElement.dataset.adv436==='1'}"><span class="o">Más opciones · ${nAdv}</span><span class="c">Menos opciones</span></button>`:'';
+  return any?out+tog:'<p class="none436">No encontré ningún ajuste con esa palabra.</p>';
 }
 function homeHTML(d){
   const m=document.documentElement.dataset.theme==='light'?'light':'dark',ts=ui().textSize||'100';
@@ -24666,7 +24673,7 @@ async function persist(){
 }
 
 /* =============== 2 · Ficha: «…» con lo secundario =============== */
-const KEEP=new Set(['detailEdit316']);
+const KEEP=new Set(['detailEdit316','detailPng316']);
 let pop=null,owner=null;
 function closePop(){if(!pop)return;pop.classList.remove('open');if(pop._home?.isConnected){if(pop.parentElement!==pop._home)pop._home.append(pop)}else pop.remove();owner?.setAttribute('aria-expanded','false');owner=null}
 function placePop(btn){
@@ -24678,6 +24685,9 @@ function placePop(btn){
 }
 function tidy(){
   const box=document.querySelector('#modalRoot .detail-actions316');if(!box)return;
+  /* 4.0.42 · el color va a «Editar»; «Guardar imagen» queda como secundario */
+  const png=box.querySelector(':scope > #detailPng316.primary-detail316'),ed0=box.querySelector(':scope > #detailEdit316');
+  if(png&&ed0){png.classList.remove('primary-detail316');ed0.classList.add('primary-detail316');box.prepend(ed0)}
   let mo=box.querySelector(':scope > .mo439');
   const loose=[...box.children].filter(x=>x.matches('.btn')&&!x.classList.contains('primary-detail316')&&!KEEP.has(x.id)&&!x.classList.contains('more439'));
   if(!loose.length)return;
@@ -24830,6 +24840,11 @@ html body :is(.n38-field,.q436,.rf437,.library-toolbar-v2,[class*="search"]) :is
 .np37-platinum-hero .st442{margin-top:12px;background:transparent}
 /* reemplaza a la tarjeta chica «Rumbo al platino» del perfil */
 .np37-artist-platinum:has(+ .st442){display:none!important}
+/* 4.0.42 · un solo mensaje de platino en el perfil: las tarjetas viejas que repetían (o contradecían) el progreso se ocultan */
+#modalRoot [data-artist303]:has(.st442) :is(.pl405,.nd368-artist-roadmap,.nd368-artist-premium.locked){display:none!important}
+.st442 .bar442{height:6px;border-radius:99px;background:color-mix(in srgb,var(--text) 10%,transparent);overflow:hidden}
+.st442 .bar442 i{display:block;height:100%;border-radius:inherit;background:var(--accent)}
+.st442 .ed442{color:var(--muted);font-size:.78rem;line-height:1.4}
 /* ventana para armar la discografía */
 .dl442,.sp442{display:grid;gap:14px}
 .dl442 .ls442,.sp442 .ls442{display:grid;gap:6px;max-height:min(52vh,460px);overflow:auto;padding-right:4px}
@@ -24943,7 +24958,9 @@ function statusHTML(a){
     title=`Vas ${p.done} de ${p.total} álbumes`;
     copy=lv.k==='oro'?`Ya tenés Oro. Te falta${p.total-p.done===1?'':'n'} ${p.total-p.done} para el Platino.`:`Oro con ${need} de ${p.total}; Platino con los ${p.total}.`;acts.push(fixBtn);
   }
-  return `<div class="hd442">${chip}<b>${esc(title)}</b></div><p>${esc(copy)}</p><div class="ac442">${acts.join('')}</div>`;
+  const pct=p.total?Math.round(p.done/p.total*100):0,bar=p.verified&&p.total?`<div class="bar442" role="progressbar" aria-label="Álbumes completos" aria-valuemin="0" aria-valuemax="${p.total}" aria-valuenow="${p.done}"><i style="width:${pct}%"></i></div>`:'';
+  const ed=!lv.award&&!p.complete&&!p.single442?'<small class="ed442">Con el platino se desbloquea tu edición especial del artista.</small>':'';
+  return `<div class="hd442">${chip}<b>${esc(title)}</b></div>${bar}<p>${esc(copy)}</p>${ed}<div class="ac442">${acts.join('')}</div>`;
 }
 
 /* ---- dónde se muestra ---- */
@@ -24956,6 +24973,8 @@ function paintProfile(){
   if(anchor.nextElementSibling!==box)anchor.after(box);
   const full=root.querySelector('.np37-artist-platinum')?html.replace(/<\/div>$/,'<button type="button" data-pl442>Ver en Platinos</button></div>'):html;
   if(box.dataset.h!==full){box.dataset.h=full;box.innerHTML=full}
+  /* la etiqueta de arriba dice lo mismo que la tarjeta */
+  const chipTop=root.querySelector('.nd368-artist-state');if(chipTop){const lv=level(a),p=lv.p;const txt=lv.k==='diamante'?'DIAMANTE':lv.k==='platino'?'PLATINO':lv.k==='oro'?'ORO':lv.k==='completo'?'COMPLETO':p.single442?'UN SOLO ÁLBUM':!p.verified?'DISCOGRAFÍA SIN CONFIRMAR':'RUMBO AL ORO';const tn=[...chipTop.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(tn){if(tn.textContent.trim()!==txt)tn.textContent=txt}else if(chipTop.textContent.trim()!==txt&&!chipTop.children.length)chipTop.textContent=txt}
   /* separar discos mezclados: junto a «¿No es este artista?» */
   const row=root.querySelector('.identity-row402.in-profile');
   if(row&&!row.querySelector('[data-sp442]')&&state.albums.filter(x=>C.related(x,a)).length>=2){
@@ -25076,5 +25095,86 @@ window.NOTED_442={level,progress,openCatalog,openSplit,manual};
 }catch(e){console.warn('noted-442',e)}})();
 </script>
 <!--442-end-->
+<!--443-start-->
+<style id="noted-443-css">
+/* 4.0.42 · revisión de diseño: contraste, jerarquía, tamaños, ajustes avanzados y animaciones */
+/* texto legible sobre el color de acento (lo marca el script cuando hace falta) */
+html body .ink443,html body .ink443 :is(span,b,small,strong,em,i,svg){color:var(--ink443,var(--accent-ink402,#111))!important}
+/* barra de abajo: nombres más grandes */
+html body #mobileNav :is(button,a) span:not(:has(svg)):not(:empty){font-size:12px!important;letter-spacing:0!important}
+/* el logo de arriba se puede tocar cómodo (44 px) sin mover nada */
+html body header .brand-button{min-height:44px!important;padding-block:9px!important;margin-block:-9px!important;box-sizing:border-box}
+/* ficha del disco: «Editar» arriba y a lo ancho; «Guardar imagen» y «•••» abajo */
+@media (max-width:760px){html body #modalRoot .modal .detail-actions316 > #detailEdit316.primary-detail316{grid-column:1 / -1!important}html body #modalRoot .modal .detail-actions316:has(> #detailEdit316.primary-detail316){grid-template-columns:minmax(0,1fr) auto!important}html body #modalRoot .modal .detail-actions316 > #detailPng316:not(.primary-detail316){grid-column:auto!important;white-space:nowrap}html body #modalRoot .modal .detail-actions316 > .mo439 .more439{min-width:48px}}
+/* números en cero: no se muestran */
+html body .z443{display:none!important}
+html body #modalRoot .detail-stats316:has(.z443){grid-template-columns:repeat(auto-fit,minmax(120px,1fr))!important}
+/* compu: «Calificar un disco» del ancho del buscador, no de toda la pantalla */
+@media (min-width:761px){html body #view-home .s435 .cta435{width:100%!important;max-width:var(--w443,560px)!important;margin-inline:auto!important}}
+/* ajustes: lo avanzado queda guardado bajo «Más opciones» */
+html:not([data-adv436="1"]) #settingsRoot .rw436.adv436{display:none!important}
+html:not([data-adv436="1"]) #settingsRoot .gr436:not(:has(.rw436:not(.adv436))){display:none!important}
+#settingsRoot .adv436t{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:6px 0 2px;border-radius:14px;border:1px dashed var(--line);background:transparent;color:var(--muted);font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
+#settingsRoot .adv436t:hover{color:var(--text);border-color:color-mix(in srgb,var(--text) 30%,var(--line))}
+#settingsRoot .adv436t::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+html[data-adv436="1"] #settingsRoot .adv436t::after{transform:translateY(2px) rotate(225deg)}
+html[data-adv436="1"] #settingsRoot .adv436t .o,html:not([data-adv436="1"]) #settingsRoot .adv436t .c{display:none}
+/* identidad Bloque: el gris de los botones un poco más oscuro para que el texto blanco se lea (4.3 → 5.2) */
+html body[data-theme402="bloque"] .btn:not(.primary-detail316):not(.ink443){background:rgb(110,110,110)!important}
+/* pantallas que entran más rápido */
+html body #view-rate .rq-cta407{animation-duration:.22s!important}
+</style>
+<script>
+/* 4.0.42 · contraste automático sobre el acento, ceros ocultos, «Buscar foto» secundario y ajustes avanzados */
+(()=>{try{
+const root=document.documentElement;
+/* ---- ajustes avanzados ---- */
+if(localStorage.getItem('noted_adv443')==='1')root.dataset.adv436='1';
+document.addEventListener('click',e=>{const b=e.target.closest('[data-adv436]');if(!b)return;e.preventDefault();const on=root.dataset.adv436!=='1';if(on)root.dataset.adv436='1';else delete root.dataset.adv436;try{localStorage.setItem('noted_adv443',on?'1':'0')}catch{}b.setAttribute('aria-expanded',String(on));if(on){const first=b.closest('.rows436')?.querySelector('.rw436.adv436');first?.scrollIntoView({block:'nearest',behavior:'smooth'})}},true);
+
+/* ---- contraste ---- */
+const probe=document.createElement('i');
+function rgb(c){probe.style.color='';probe.style.color=c;if(!probe.isConnected)document.body.append(probe);const v=getComputedStyle(probe).color;return v}
+function parts(c){const m=String(c).match(/[\d.]+/g);return m?m.slice(0,4).map(Number):null}
+function lum(p){const [r,g,b]=p.slice(0,3).map(v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4});return .2126*r+.7152*g+.0722*b}
+function cr(a,b){const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)}
+function same(a,b){return a&&b&&Math.abs(a[0]-b[0])<3&&Math.abs(a[1]-b[1])<3&&Math.abs(a[2]-b[2])<3&&(a[3]===undefined||a[3]>.9)}
+/* copia el aspecto de un botón secundario vecino (respeta cada identidad); espera a que el vecino no esté en transición */
+function copyLook(b,ref){if(ref.getAnimations&&ref.getAnimations().length)return;const r=getComputedStyle(ref);b.style.setProperty('transition','none','important');for(const k of ['background-color','color','border-color','box-shadow']){const v=r.getPropertyValue(k);if(b.style.getPropertyValue(k)!==v)b.style.setProperty(k,v,'important')}if(b.style.getPropertyValue('background-image')!=='none')b.style.setProperty('background-image','none','important')}
+function sweep(){
+  const cs=getComputedStyle(document.body),acc=parts(rgb(cs.getPropertyValue('--accent').trim()||'#ff6b57')),ink=parts(rgb(cs.getPropertyValue('--accent-ink402').trim()||'#111'));
+  if(acc&&ink)for(const el of document.querySelectorAll('button,a,[role=button],[role=tab],[role=radio]')){
+    if(!el.offsetParent&&getComputedStyle(el).position!=='fixed')continue;
+    const s=getComputedStyle(el),bg=parts(s.backgroundColor),on=el.classList.contains('ink443');
+    if(!same(bg,acc)){if(on){el.classList.remove('ink443');el.style.removeProperty('--ink443');el.style.removeProperty('color')}continue}
+    const fg=parts(s.color);if(!fg||cr(fg,bg)>=4.5)continue;
+    /* el mejor entre la tinta de la identidad, casi negro y blanco */
+    const opts=[[ink,'rgb('+ink.slice(0,3).join(',')+')'],[[18,16,14],'#12100e'],[[255,255,255],'#ffffff']].sort((x,y)=>cr(y[0],bg)-cr(x[0],bg));
+    if(cr(opts[0][0],bg)<=cr(fg,bg))continue;
+    /* en línea con prioridad: algunas identidades fijan el color con reglas muy específicas */
+    el.style.setProperty('--ink443',opts[0][1]);el.style.setProperty('color',opts[0][1],'important');
+    el.classList.add('ink443');
+  }
+  /* ceros que no dicen nada */
+  document.querySelectorAll('#modalRoot .detail-stat316,#modalRoot .artist-stats303 > *').forEach(c=>{const v=c.querySelector('b,strong')?.textContent.trim();const z=v==='0';if(c.classList.contains('z443')!==z)c.classList.toggle('z443',z)});
+  /* «Buscar foto» con el mismo estilo que «Editar perfil» */
+  const ref=document.querySelector('#modalRoot #editArtist303');
+  if(ref)document.querySelectorAll('#modalRoot :is(#artistFindPhoto304,#artistFindPhoto30562)').forEach(b=>copyLook(b,ref));
+  /* «Guardar imagen» con el mismo estilo que «•••» (botón secundario de cada identidad) */
+  const png=document.querySelector('#modalRoot .detail-actions316 > #detailPng316:not(.primary-detail316)'),more=document.querySelector('#modalRoot .detail-actions316 .more439');
+  if(png&&more){png.classList.remove('ink443');copyLook(png,more)}
+  /* compu: el botón de Inicio toma el ancho del buscador */
+  const s435=document.querySelector('#view-home .s435');if(s435){const sb=[...s435.children].find(x=>!x.classList.contains('cta435')&&x.offsetWidth>200);const w=sb?Math.round(sb.getBoundingClientRect().width):0;if(w&&s435.style.getPropertyValue('--w443')!==w+'px')s435.style.setProperty('--w443',w+'px')}
+}
+/* a lo sumo una pasada cada 200 ms, aunque la pantalla siga cambiando */
+let t=0;const later=()=>{if(t)return;t=setTimeout(()=>{t=0;try{sweep()}catch(e){console.warn('noted-443',e)}},200)};
+new MutationObserver(later).observe(document.body,{childList:true,subtree:true});
+new MutationObserver(later).observe(document.body,{attributes:true,attributeFilter:['data-theme402','class','style']});
+new MutationObserver(later).observe(root,{attributes:true,attributeFilter:['data-theme','style','class']});
+addEventListener('resize',later);later();
+window.NOTED_443={sweep};
+}catch(e){console.warn('noted-443',e)}})();
+</script>
+<!--443-end-->
 </body>
 </html>
