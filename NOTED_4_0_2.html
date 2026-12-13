@@ -5597,6 +5597,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.39 · Ajustes más fino", "Detalles", "En la compu, Ajustes es más angosto y ya no deja espacio vacío a los costados; se ensancha solo donde hay galerías, como Identidad o las plantillas de Mi estilo. El botón «Nuevo estilo» tiene un contorno punteado y un + de trazo fino. El botón de play de la vista previa al calificar canción por canción ahora es redondo en el celular."],
   ["4.0.38 · Más simple y más seguro", "Tu archivo, cuidado", "Si tenés varios discos y nunca hiciste una copia, Inicio te lo avisa con un botón para hacerla o para que te lo recuerde cada 14 días, y NOTED le pide al navegador que no borre tus datos. Inicio arranca más liviano: «En rotación» va justo después del disco destacado y «Tu universo musical» y «Tu temporada» quedan ocultos hasta que los actives en Ajustes → Inicio (si ya lo habías personalizado, no cambia). La ficha del disco deja a la vista Guardar imagen y Editar, y el resto está en «•••». En el celular, la barra de abajo de los formatos Panel lateral y Carruseles se parece más a la de esas apps. Además: anillo visible al usar el teclado, enlace «Saltar al contenido», nombres para los botones de solo ícono, texto gris con contraste suficiente y menos movimiento si tu sistema lo pide."],
   ["4.0.37 · El formato Panel lateral, mucho más pulido", "Como una app de streaming", "En la compu, el formato Panel lateral tiene una barra arriba con el buscador al centro y tus botones a la derecha, y el panel de la izquierda muestra «Tu biblioteca» con tus discos para abrirlos de un toque. En Inicio aparecen chips para filtrar, los accesos rápidos muestran la nota al costado de la tapa y los botones son redondeados. La ficha del disco tiene una cabecera con degradé. Vidrio suma un buscador en la barra lateral y Carruseles tiene chips más claros."],
   ["4.0.36 · Buscar y Calificar más prolijos", "Directo al disco", "En el celular, Buscar tiene un título más compacto y centrado y un buscador más grande que se marca al tocarlo, sin que el iPhone agrande la pantalla. Calificar arranca en modo rápido: un buscador para elegir el álbum y listo; el modo completo sigue en Ajustes. Los grupos de Ajustes tienen más aire entre sí y el modo desarrollador ya no aparece ahí."],
@@ -24201,7 +24202,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.38';
+const VERSION='4.0.39';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -24753,5 +24754,32 @@ window.NOTED_439={card,tidy,contrast,names,needsCard};
 }catch(e){console.warn('noted-439',e)}})();
 </script>
 <!--439-end-->
+<!--440-start-->
+<style id="noted-440-css">
+/* 4.0.39 · Ajustes más angosto, «Nuevo estilo» más fino y play redondo */
+
+/* Ajustes en la compu: la lista no deja espacio muerto a los costados */
+@media (min-width:760px){
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #settingsRoot .settings-drawer.studio402d.s436{width:min(720px,calc(100vw - 32px))!important;max-width:none!important;transition:width .25s ease}
+  /* adentro de una sección: un poco más ancho, y ancho completo donde hay galerías */
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #settingsRoot .settings-drawer.studio402d.s436.det436{width:min(820px,calc(100vw - 32px))!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #settingsRoot .settings-drawer.studio402d.s436.det436:is(:has(.settings-pane.active[data-settings-pane="x402-identidad"]),:has(.settings-pane.active[data-settings-pane="x402-mio"] .tpls402)){width:min(1080px,calc(100vw - 32px))!important}
+  html[data-theme] body[data-theme402][data-theme402][data-theme402] #settingsRoot .settings-drawer.s436 .home436{width:100%!important;max-width:none!important}
+}
+
+/* botón «Nuevo estilo»: contorno punteado y un + de trazo fino */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .mys402.add402{background:transparent!important;border:1px dashed color-mix(in srgb,var(--text) 30%,transparent)!important;padding:6px 16px 6px 10px!important;gap:8px!important;color:color-mix(in srgb,var(--text) 82%,transparent)!important;box-shadow:none!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .mys402.add402:hover{border-color:var(--accent)!important;border-style:solid!important;color:var(--text)!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .mys402.add402 > i{position:relative;width:18px!important;height:18px!important;min-width:18px;padding:0!important;border:0!important;border-radius:0!important;background:none!important;font-size:0!important;color:var(--accent)}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .mys402.add402 > i::before,
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .mys402.add402 > i::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:1.6px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%)}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .mys402.add402 > i::after{transform:translate(-50%,-50%) rotate(90deg)}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .mys402.add402 > b{font-weight:600!important;letter-spacing:0!important}
+
+/* play de la vista previa al calificar: círculo perfecto en todas las identidades */
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .noted-focus302 .noted-preview-meta302 .noted-play302{flex:none!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;max-width:44px!important;max-height:44px!important;aspect-ratio:1/1!important;padding:0!important;border-radius:50%!important;display:grid!important;place-items:center!important}
+html[data-theme] body[data-theme402][data-theme402][data-theme402] .noted-focus302 .noted-preview-meta302 .noted-play302 svg{width:16px!important;height:16px!important;margin:0 0 0 2px!important}
+</style>
+<!--440-end-->
 </body>
 </html>
