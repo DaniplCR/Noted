@@ -10,13 +10,13 @@
   "theme_color": "#0c0c0e",
   "categories": ["music", "entertainment", "lifestyle"],
   "icons": [
-    { "src": "icons/icon-192-v3.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512-v3.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512-v3.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icons/icon-192-v4.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-v4.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512-v4.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Calificar", "short_name": "Calificar", "url": "./NOTED_4_0_2.html?v=rate", "icons": [{ "src": "icons/icon-192-v3.png", "sizes": "192x192" }] },
-    { "name": "Biblioteca", "short_name": "Biblioteca", "url": "./NOTED_4_0_2.html?v=library", "icons": [{ "src": "icons/icon-192-v3.png", "sizes": "192x192" }] },
-    { "name": "Buscar", "short_name": "Buscar", "url": "./NOTED_4_0_2.html?v=search", "icons": [{ "src": "icons/icon-192-v3.png", "sizes": "192x192" }] }
+    { "name": "Calificar", "short_name": "Calificar", "url": "./NOTED_4_0_2.html?v=rate", "icons": [{ "src": "icons/icon-192-v4.png", "sizes": "192x192" }] },
+    { "name": "Biblioteca", "short_name": "Biblioteca", "url": "./NOTED_4_0_2.html?v=library", "icons": [{ "src": "icons/icon-192-v4.png", "sizes": "192x192" }] },
+    { "name": "Buscar", "short_name": "Buscar", "url": "./NOTED_4_0_2.html?v=search", "icons": [{ "src": "icons/icon-192-v4.png", "sizes": "192x192" }] }
   ]
 }
