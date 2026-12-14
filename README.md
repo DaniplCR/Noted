@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.0.47-ee6a55?style=flat-square">
+  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.0.48-ee6a55?style=flat-square">
   <img alt="Funciona sin internet" src="https://img.shields.io/badge/funciona-sin_internet-2a2a30?style=flat-square">
   <img alt="Tus datos en tu dispositivo" src="https://img.shields.io/badge/tus_datos-en_tu_dispositivo-2a2a30?style=flat-square">
 </p>
@@ -31,6 +31,7 @@ No hace falta cuenta. Todo lo que guardás queda **en tu dispositivo**.
 | 🏆 **Logros y perfil musical** | Estadísticas, rachas y un resumen de tu gusto. |
 | 🎨 **Identidades** | 18 estilos visuales para que NOTED se vea como vos querés. |
 | 🖼️ **Imágenes para compartir** | Convertí un disco, un artista o tu perfil en una imagen lista para tus redes. |
+| 🌎 **Español o inglés** | Elegí el idioma en Configuración. |
 | 💾 **Respaldos** | Guardá una copia de todo y llevala a otro dispositivo. |
 
 ## Cómo instalarla

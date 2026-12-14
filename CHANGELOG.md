@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.48 · En español o en inglés
+*Idioma*
+
+En Configuración, debajo de Modo y Tamaño de la letra, hay un selector nuevo: Español o English. Al elegir inglés, NOTED traduce toda la interfaz, las insignias, la bienvenida, los avisos y las fichas que se guardan como imagen, y las fechas pasan al formato en inglés. La biografía del artista se busca en inglés. Tus discos, reseñas y nombres quedan como los escribiste, y este historial sigue en español. También se revisó el diseño en celular y computadora: el menú «⋯» de la identidad Vinilo ya no se abre cortado, y la barra del editor de imágenes entra completa en celulares chicos.
+
 ### 4.0.47 · Sin nombres de catálogos
 *Textos*
 
