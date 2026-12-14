@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.47 · Sin nombres de catálogos
+*Textos*
+
+NOTED ya no muestra de qué catálogo de música sale cada dato. Al elegir la foto de un artista o una portada, en los resultados de búsqueda y en las firmas de la banda aparece un nombre genérico, como «Catálogo» o «Archivo público». También se corrigieron seis entradas viejas de este historial.
+
 ### 4.0.46 · El artista, mejor encuadrado
 *Perfil del artista*
 
@@ -304,7 +309,7 @@ Se rediseña Clasificar en tres etapas: identidad del lanzamiento, canciones y r
 ### 3.5.32 · Portadas y fragmentos
 *Portadas desde el disco y previews sin calificar*
 
-Se alinean los botones Subir imagen y Volver a la portada anterior y se anima la subida. El botón Cambiar portada pasa de las tarjetas del artista a la ficha del disco. Los álbumes sin nota consultan otros catálogos para recuperar fragmentos de canciones cuando el catálogo principal no los entrega.
+Se alinean los botones Subir imagen y Volver a la portada anterior y se anima la subida. El botón Cambiar portada pasa de las tarjetas del artista a la ficha del disco. Los álbumes sin nota consultan otros catálogos de música para recuperar fragmentos de canciones cuando el catálogo principal no los entrega.
 
 ### 3.5.31 · Selector de portadas
 *Galería unificada en Clasificar y Editar*
@@ -324,7 +329,7 @@ El selector de álbumes del artista permite elegir portadas de distintas edicion
 ### 3.5.28 · Estadísticas y logros
 *Rankings corregidos, nuevos indicadores y platinos verificables*
 
-Se corrige el exceso de altura del primer puesto, se moderniza su podio, se incluyen géneros frecuentes y la nueva pestaña Logros. Las insignias se calculan con notas reales y los platinos de artista solo se otorgan al completar un catálogo de estudio verificado en el catálogo de música; se preservan animaciones y compatibilidad móvil.
+Se corrige el exceso de altura del primer puesto, se moderniza su podio, se incluyen géneros frecuentes y la nueva pestaña Logros. Las insignias se calculan con notas reales y los platinos de artista solo se otorgan al completar un catálogo de estudio verificado; se preservan animaciones y compatibilidad móvil.
 
 ### 3.5.27 · Estadísticas
 *Nuevo panel de estadísticas editorial*
@@ -344,7 +349,7 @@ Se renombra Canción suelta a Canción, se alinean mejor las tarjetas recientes 
 ### 3.5.24 · Artistas
 *Discografías verificadas por categoría*
 
-La sección Álbumes consulta grupos de lanzamientos del catálogo de música y conserva únicamente los clasificados como Album sin categorías secundarias. Elimina ediciones y duplicados, mantiene tus calificaciones y distingue los catálogos sin verificar. Incluye actualización manual; se prepara para futuros logros, sin implementarlos.
+La sección Álbumes consulta los lanzamientos de cada artista en el catálogo de música y conserva únicamente los clasificados como Album sin categorías secundarias. Elimina ediciones y duplicados, mantiene tus calificaciones y distingue los catálogos sin verificar. Incluye actualización manual; se prepara para futuros logros, sin implementarlos.
 
 ### 3.5.23 · Previsualizaciones
 *Controles para cambiar de canción*
@@ -454,12 +459,12 @@ Avisos del día para artistas guardados: cumpleaños y edades, cumpleaños póst
 ### 3.5.8 · Artistas
 *Fechas biográficas editables*
 
-Se añade la fecha de fallecimiento al editor y se consultan fechas disponibles del catálogo de música para alimentar los avisos sin inventar datos.
+Se añade la fecha de fallecimiento al editor y se consultan las fechas disponibles en el catálogo de música para alimentar los avisos sin inventar datos.
 
 ### 3.5.7 · Búsqueda
 *Artistas sin duplicados*
 
-Se unifican nombres alternativos de un mismo artista entre distintos catálogos y resultados inferidos; se evita repetir perfiles que ya están en tu biblioteca.
+Se unifican nombres alternativos de un mismo artista entre distintos catálogos de música y resultados inferidos; se evita repetir perfiles que ya están en tu biblioteca.
 
 ### 3.5.7 · Configuración
 *Configuración más limpia*
