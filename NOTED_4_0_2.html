@@ -5599,6 +5599,8 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.46 · El artista, mejor encuadrado", "Perfil del artista", "En la compu, la foto del artista ya no se estira a todo el ancho ni queda cortada en una franja: va como retrato a la derecha, del tamaño en que se ve nítida, y se funde con una versión desenfocada de la misma foto detrás del texto. Si la foto es chica, se muestra como una tarjeta para que no se vea borrosa. En el celular, la parte de abajo de la foto es un poco más oscura para que el texto se lea bien sobre fotos claras."],
+  ["4.0.45 · Las fichas se cierran bien", "Celular", "Deslizar hacia abajo para cerrar una ficha ahora funciona como en las apps del teléfono. Si estás más abajo en la ficha del artista, el dedo desplaza el contenido; desde arriba de todo, o desde la manija, la ficha baja con el dedo, y al soltarla sigue de largo y se cierra sin volver a aparecer. Antes la ficha del artista medía un poco más que la pantalla, saltaba al tocarla y parpadeaba al cerrarse."],
   ["4.0.44 · Los artistas, con su foto", "Perfil del artista", "El perfil de cada artista ahora muestra su foto en grande. En el celular la foto va arriba y su firma, el nombre y la cantidad de discos entran sobre la parte de abajo; los botones son de vidrio sobre la foto. En la compu la foto ocupa todo el encabezado y el texto queda a la izquierda, sobre un degradado oscuro para que se lea siempre, también en modo claro. Si el artista no tiene foto, se ve como antes."],
   ["4.0.43 · La curva se desliza bien", "Celular", "En el celular, la curva de canciones de la ficha del disco ahora se desliza con el dedo como cualquier lista: sin saltos, con inercia y sin cortarse si el dedo se mueve un poco en diagonal. En la compu se sigue pudiendo arrastrar con el mouse."],
   ["4.0.42 · Más clara y más liviana", "Revisión de diseño", "En el perfil de cada artista hay un solo mensaje de platino, con su barra de progreso, y la etiqueta de arriba dice lo mismo. Los botones de color ahora se leen bien en todas las identidades. En la ficha del disco el botón principal es «Editar»; «Guardar imagen» y «Buscar foto» pasan a ser secundarios. Los nombres de la barra de abajo son más grandes y el logo es más fácil de tocar. Ya no se muestran números en cero, el buscador de Biblioteca dice «Buscar en tu biblioteca» y un 7 ahora es «Bueno» (si nunca cambiaste la escala). En la compu, «Calificar un disco» tiene el ancho del buscador. Ajustes muestra lo básico y guarda lo avanzado bajo «Más opciones». La app arranca más rápido y la pantalla Calificar entra sin demora."],
@@ -23756,14 +23758,36 @@ document.getElementById('mobileNav')?.addEventListener('click',e=>{const b=e.tar
 /* deslizar hacia abajo para cerrar una hoja */
 const root=document.getElementById('modalRoot');
 let drag=null;
-root?.addEventListener('touchstart',e=>{if(!mq.matches)return;const sheet=e.target.closest('.modal-backdrop>.modal');if(!sheet)return;const bd=sheet.parentElement;const r=sheet.getBoundingClientRect();const t=e.touches[0];
-  /* desde la manija/arriba de la hoja, o desde cualquier lado si la hoja ya está arriba de todo */
-  const nearTop=t.clientY-r.top<70;if(!(nearTop||bd.scrollTop<=0))return;
+/* 4.0.45 · mira todo lo que se desplaza dentro de la hoja (la del artista se desplaza sola, no el fondo):
+   si el contenido no está arriba de todo, el dedo desplaza el contenido; la hoja solo baja desde arriba de todo o desde la manija.
+   Al soltar, la hoja sigue de largo hacia abajo y se cierra sin volver a aparecer. */
+const scrollers=(el,bd)=>{const out=[];for(let n=el;n&&n!==bd.parentElement;n=n.parentElement){if(n.nodeType!==1)continue;const oy=getComputedStyle(n).overflowY;if((oy==='auto'||oy==='scroll')&&n.scrollHeight>n.clientHeight+1)out.push(n)}return out};
+const atTop=list=>list.every(n=>n.scrollTop<=0);
+root?.addEventListener('touchstart',e=>{drag=null;if(!mq.matches||e.touches.length>1)return;const sheet=e.target.closest('.modal-backdrop>.modal');if(!sheet)return;const bd=sheet.parentElement;if(bd.classList.contains('noted-dialog-exit')||bd.classList.contains('sw446'))return;const r=sheet.getBoundingClientRect();const t=e.touches[0];
   if(e.target.closest('input,textarea,select,[contenteditable],input[type=range]'))return;
-  drag={sheet,bd,y0:t.clientY,dy:0,t0:Date.now(),on:false}},{passive:true});
-root?.addEventListener('touchmove',e=>{if(!drag)return;const dy=e.touches[0].clientY-drag.y0;if(!drag.on){if(dy<8||drag.bd.scrollTop>0){if(dy<-4||drag.bd.scrollTop>0)drag=null;return}drag.on=true;drag.sheet.classList.add('drag432')}drag.dy=Math.max(0,dy);drag.sheet.style.transform='translateY('+drag.dy+'px)';if(e.cancelable)e.preventDefault()},{passive:false});
-root?.addEventListener('touchend',()=>{if(!drag)return;const d=drag;drag=null;if(!d.on)return;d.sheet.classList.remove('drag432');const fast=d.dy>60&&(Date.now()-d.t0)<260;if(d.dy>130||fast){d.sheet.style.transform='translateY(100%)';setTimeout(()=>{const x=d.sheet.querySelector('.modal-close');if(x)x.click();else if(typeof closeModal==='function')closeModal()},180)}else{d.sheet.style.transform=''}});
-root?.addEventListener('touchcancel',()=>{if(drag?.on){drag.sheet.classList.remove('drag432');drag.sheet.style.transform=''}drag=null});
+  const list=scrollers(e.target,bd);const nearTop=t.clientY-r.top<56;
+  if(!(nearTop||atTop(list)))return;
+  drag={sheet,bd,list,nearTop,x0:t.clientX,y0:t.clientY,dy:0,t0:performance.now(),lt:performance.now(),ly:t.clientY,v:0,on:false}},{passive:true});
+root?.addEventListener('touchmove',e=>{if(!drag)return;const t=e.touches[0];const dy=t.clientY-drag.y0,dx=t.clientX-drag.x0;
+  if(!drag.on){
+    if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>6){drag=null;return}
+    if(dy<8){if(dy<-4)drag=null;return}
+    if(!drag.nearTop&&!atTop(drag.list)){drag=null;return}
+    drag.on=true;drag.y0=t.clientY-1;drag.sheet.classList.add('drag432','drag446')}
+  const now=performance.now();if(now>drag.lt){drag.v=drag.v*.4+.6*((t.clientY-drag.ly)/(now-drag.lt))}drag.lt=now;drag.ly=t.clientY;
+  drag.dy=Math.max(0,t.clientY-drag.y0);drag.sheet.style.transform='translate3d(0,'+drag.dy+'px,0)';
+  if(e.cancelable)e.preventDefault()},{passive:false});
+const settle=d=>{d.sheet.classList.remove('drag432');d.sheet.classList.add('back446');d.sheet.style.transform='';setTimeout(()=>{d.sheet.classList.remove('back446','drag446')},260)};
+root?.addEventListener('touchend',()=>{if(!drag)return;const d=drag;drag=null;if(!d.on)return;
+  const flick=d.v>.55&&d.dy>36;
+  if(d.dy>Math.min(150,innerHeight*.22)||flick){
+    d.sheet.classList.remove('drag432');d.bd.classList.add('sw446');
+    const ms=Math.round(Math.max(150,Math.min(280,(innerHeight-d.dy)/Math.max(1.4,d.v||0))));
+    d.bd.style.setProperty('--swt446',ms+'ms');
+    d.sheet.style.transform='translate3d(0,'+(innerHeight+40)+'px,0)';
+    setTimeout(()=>{const x=d.sheet.querySelector('.modal-close');if(x)x.click();else if(typeof closeModal==='function')closeModal()},ms)
+  }else settle(d)});
+root?.addEventListener('touchcancel',()=>{if(drag?.on)settle(drag);drag=null});
 
 /* el menú «…» se cierra solo al elegir una opción */
 document.getElementById('moreMenu')?.addEventListener('click',e=>{if(mq.matches&&e.target===e.currentTarget){e.preventDefault();e.currentTarget.removeAttribute('open');return}if(mq.matches&&e.target.closest('.more-popover button'))setTimeout(()=>document.getElementById('moreMenu')?.removeAttribute('open'),0)});
@@ -24211,7 +24235,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.44';
+const VERSION='4.0.46';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -25210,20 +25234,25 @@ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 :is(.artist-actio
 @media (max-width:760px){
  html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445{grid-template-rows:auto auto!important;border-radius:24px!important}
  html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303{aspect-ratio:4/5!important;-webkit-mask:linear-gradient(180deg,#000 58%,transparent 100%)!important;mask:linear-gradient(180deg,#000 58%,transparent 100%)!important}
- html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303::after{background:linear-gradient(180deg,rgba(8,8,12,.25) 0%,rgba(8,8,12,0) 30%,rgba(8,8,12,.45) 70%,rgba(8,8,12,.6) 100%)}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303::after{background:linear-gradient(180deg,rgba(8,8,12,.25) 0%,rgba(8,8,12,0) 32%,rgba(8,8,12,.55) 64%,rgba(8,8,12,.88) 100%)}
  html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303{grid-area:2/1!important;align-self:start!important;margin-top:-150px!important}
  html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303 h2{font-size:clamp(2rem,9vw,2.6rem)!important;line-height:1.02!important}
  html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-actions303{gap:8px!important}
 }
-/* compu: la foto de fondo a lo ancho, oscurecida a la izquierda para leer */
+/* compu (4.0.46): la foto como retrato a la derecha, a un tamaño en el que se ve nítida (antes se estiraba a todo el ancho y se cortaba en una franja),
+   y la misma foto desenfocada de ambiente detrás del texto */
 @media (min-width:761px){
- html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445{min-height:440px!important}
- html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303{position:absolute!important;inset:0!important;aspect-ratio:auto!important;height:100%!important}
- html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303 img{object-position:70% 25%!important}
- html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303::after{background:linear-gradient(90deg,rgba(12,12,16,.94) 0%,rgba(12,12,16,.72) 38%,rgba(12,12,16,.15) 70%,rgba(12,12,16,0) 100%),linear-gradient(0deg,rgba(12,12,16,.6) 0%,rgba(12,12,16,0) 45%)}
- html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303{padding:40px 36px 32px!important;max-width:620px!important}
-}
-</style>
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445{grid-template-columns:minmax(0,1fr) min(44%,460px)!important;min-height:400px!important;background:#0b0b0f!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445::before{opacity:.6!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445::after{content:""!important;display:block!important;position:absolute!important;inset:0!important;z-index:0!important;pointer-events:none!important;opacity:1!important;transform:none!important;filter:none!important;background:linear-gradient(90deg,rgba(9,9,13,.82) 0%,rgba(9,9,13,.55) 45%,rgba(9,9,13,.2) 100%)!important;border:0!important;border-radius:0!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303{position:relative!important;inset:auto!important;grid-area:1/2!important;width:100%!important;height:auto!important;aspect-ratio:auto!important;align-self:stretch!important;-webkit-mask:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 22%,#000 48%)!important;mask:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 22%,#000 48%)!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303 img{object-position:50% 26%!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303::after{background:linear-gradient(0deg,rgba(9,9,13,.4) 0%,rgba(9,9,13,0) 38%)}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303{grid-area:1/1!important;align-self:center!important;padding:40px 12px 36px 40px!important;max-width:640px!important}
+ /* foto chica (menos de 520 px): en vez de agrandarla, va como tarjeta del tamaño en que se ve bien */
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445.lo446 #artistPortrait303{align-self:center!important;justify-self:center!important;width:min(78%,var(--nat446,300px),300px)!important;aspect-ratio:1/1!important;margin:32px!important;border-radius:22px!important;-webkit-mask:none!important;mask:none!important;box-shadow:0 22px 50px rgba(0,0,0,.45)!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445.lo446 #artistPortrait303::after{content:none!important}
+}</style>
 <script>
 /* 4.0.44 · activa la portada con foto cuando el artista tiene una, y suma «· N discos» */
 (()=>{try{
@@ -25233,6 +25262,10 @@ function paint(){
   const img=hero.querySelector('#artistPortrait303 img');
   const ok=!!(img&&img.getAttribute('src')&&(img.complete?img.naturalWidth>0:true));
   if(hero.classList.contains('ph445')!==ok)hero.classList.toggle('ph445',ok);
+  /* 4.0.46 · foto chica: se muestra como tarjeta en la compu en vez de estirarla */
+  const nat=ok&&img.complete?img.naturalWidth:0,lo=nat>0&&nat<520;
+  if(hero.classList.contains('lo446')!==lo)hero.classList.toggle('lo446',lo);
+  const nv=lo?Math.round(nat)+'px':'';if(hero.style.getPropertyValue('--nat446')!==nv){if(nv)hero.style.setProperty('--nat446',nv);else hero.style.removeProperty('--nat446')}
   if(img&&!img.dataset.l445){img.dataset.l445='1';img.addEventListener('load',later);img.addEventListener('error',()=>{hero.classList.remove('ph445')})}
   const root=hero.closest('[data-artist303]'),type=hero.querySelector('.artist-main303 .type');
   if(root&&type&&typeof state!=='undefined'){
@@ -25250,5 +25283,21 @@ window.NOTED_445={paint};
 }catch(e){console.warn('noted-445',e)}})();
 </script>
 <!--445-end-->
+<!--446-start-->
+<style id="noted-446-css">
+/* 4.0.45 · cerrar una hoja deslizando: sigue de largo hacia abajo y se desvanece, sin volver a aparecer */
+html body #modalRoot#modalRoot#modalRoot .modal-backdrop > .modal:is(.drag446,.back446){animation:none!important;will-change:transform}
+html body #modalRoot#modalRoot#modalRoot .modal-backdrop > .modal.back446{transition:transform .25s cubic-bezier(.2,.8,.2,1)!important}
+html body #modalRoot#modalRoot#modalRoot .modal-backdrop.sw446,
+html body #modalRoot#modalRoot#modalRoot .modal-backdrop.sw446.noted-dialog-exit{animation:none!important;opacity:0!important;transition:opacity var(--swt446,220ms) ease-in!important;pointer-events:none!important}
+html body #modalRoot#modalRoot#modalRoot .modal-backdrop.sw446 > .modal,
+html body #modalRoot#modalRoot#modalRoot .modal-backdrop.sw446.noted-dialog-exit > .modal{animation:none!important;transition:transform var(--swt446,220ms) cubic-bezier(.3,.6,.5,1)!important;will-change:transform}
+/* mientras se arrastra, sin desenfoques caros: en celulares hacían parpadear la foto del artista */
+html body #modalRoot .modal:is(.drag446,.back446) :is(.btn,button),
+html body #modalRoot .modal-backdrop.sw446 :is(.btn,button){-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+/* la ficha del artista medía toda la pantalla más el margen de arriba: el fondo también se desplazaba 26 px y la hoja «saltaba» al deslizar */
+@media (max-width:760px){html body #modalRoot#modalRoot#modalRoot .modal-backdrop > .modal:has(> .nd51-artist-profile){min-height:calc(100dvh - env(safe-area-inset-top,0px) - 26px)!important;max-height:calc(100dvh - env(safe-area-inset-top,0px) - 26px)!important;overscroll-behavior:contain}}
+</style>
+<!--446-end-->
 </body>
 </html>
