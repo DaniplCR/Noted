@@ -1,0 +1,645 @@
+# Historial de NOTED
+
+Todas las versiones, de la más nueva a la primera. Es el mismo historial que ves en la app, en **Configuración → Historial**.
+
+## NOTED 4.0
+
+### 4.0.46 · El artista, mejor encuadrado
+*Perfil del artista*
+
+En la compu, la foto del artista ya no se estira a todo el ancho ni queda cortada en una franja: va como retrato a la derecha, del tamaño en que se ve nítida, y se funde con una versión desenfocada de la misma foto detrás del texto. Si la foto es chica, se muestra como una tarjeta para que no se vea borrosa. En el celular, la parte de abajo de la foto es un poco más oscura para que el texto se lea bien sobre fotos claras.
+
+### 4.0.45 · Las fichas se cierran bien
+*Celular*
+
+Deslizar hacia abajo para cerrar una ficha ahora funciona como en las apps del teléfono. Si estás más abajo en la ficha del artista, el dedo desplaza el contenido; desde arriba de todo, o desde la manija, la ficha baja con el dedo, y al soltarla sigue de largo y se cierra sin volver a aparecer. Antes la ficha del artista medía un poco más que la pantalla, saltaba al tocarla y parpadeaba al cerrarse.
+
+### 4.0.44 · Los artistas, con su foto
+*Perfil del artista*
+
+El perfil de cada artista ahora muestra su foto en grande. En el celular la foto va arriba y su firma, el nombre y la cantidad de discos entran sobre la parte de abajo; los botones son de vidrio sobre la foto. En la compu la foto ocupa todo el encabezado y el texto queda a la izquierda, sobre un degradado oscuro para que se lea siempre, también en modo claro. Si el artista no tiene foto, se ve como antes.
+
+### 4.0.43 · La curva se desliza bien
+*Celular*
+
+En el celular, la curva de canciones de la ficha del disco ahora se desliza con el dedo como cualquier lista: sin saltos, con inercia y sin cortarse si el dedo se mueve un poco en diagonal. En la compu se sigue pudiendo arrastrar con el mouse.
+
+### 4.0.42 · Más clara y más liviana
+*Revisión de diseño*
+
+En el perfil de cada artista hay un solo mensaje de platino, con su barra de progreso, y la etiqueta de arriba dice lo mismo. Los botones de color ahora se leen bien en todas las identidades. En la ficha del disco el botón principal es «Editar»; «Guardar imagen» y «Buscar foto» pasan a ser secundarios. Los nombres de la barra de abajo son más grandes y el logo es más fácil de tocar. Ya no se muestran números en cero, el buscador de Biblioteca dice «Buscar en tu biblioteca» y un 7 ahora es «Bueno» (si nunca cambiaste la escala). En la compu, «Calificar un disco» tiene el ancho del buscador. Ajustes muestra lo básico y guarda lo avanzado bajo «Más opciones». La app arranca más rápido y la pantalla Calificar entra sin demora.
+
+### 4.0.41 · Platinos más justos
+*Oro, Platino, Diamante*
+
+En el perfil de cada artista ves en una línea cómo vas: «Vas 3 de 5», «Platino · 5 de 5» o qué falta. Con la mitad de sus álbumes de estudio calificados ganás Oro, con todos Platino, y si además completás sus EP y sencillos guardados, Diamante. Si NOTED no encuentra la discografía de un artista poco conocido, la confirmás vos: marcás qué discos son de estudio y sumás los que falten. Los artistas con un solo álbum quedan como «Completo». Si sale un disco nuevo, tu platino se mantiene. Cuando guardás un disco de otro artista con el mismo nombre, NOTED te pregunta si es el mismo, y con «Separar discos» movés a un perfil aparte los que se mezclaron. El aviso de copia de seguridad ahora tiene «No volver a mostrar».
+
+### 4.0.40 · Todo en su lugar
+*Centrado*
+
+En el celular, la portada destacada de Inicio queda centrada, y en la ficha del disco el año y la nota también. En Buscar, el título tiene aire respecto al buscador y el campo ya no muestra un borde doble al tocarlo. «Lugar del menú» aparece solo en la compu, porque en el celular el menú va siempre abajo. El ícono de la app ahora es negro con la «n» blanca.
+
+### 4.0.39 · Ajustes más fino
+*Detalles*
+
+En la compu, Ajustes es más angosto y ya no deja espacio vacío a los costados; se ensancha solo donde hay galerías, como Identidad o las plantillas de Mi estilo. El botón «Nuevo estilo» tiene un contorno punteado y un + de trazo fino. El botón de play de la vista previa al calificar canción por canción ahora es redondo en el celular.
+
+### 4.0.38 · Más simple y más seguro
+*Tu archivo, cuidado*
+
+Si tenés varios discos y nunca hiciste una copia, Inicio te lo avisa con un botón para hacerla o para que te lo recuerde cada 14 días, y NOTED le pide al navegador que no borre tus datos. Inicio arranca más liviano: «En rotación» va justo después del disco destacado y «Tu universo musical» y «Tu temporada» quedan ocultos hasta que los actives en Ajustes → Inicio (si ya lo habías personalizado, no cambia). La ficha del disco deja a la vista Guardar imagen y Editar, y el resto está en «•••». En el celular, la barra de abajo de los formatos Panel lateral y Carruseles se parece más a la de esas apps. Además: anillo visible al usar el teclado, enlace «Saltar al contenido», nombres para los botones de solo ícono, texto gris con contraste suficiente y menos movimiento si tu sistema lo pide.
+
+### 4.0.37 · El formato Panel lateral, mucho más pulido
+*Como una app de streaming*
+
+En la compu, el formato Panel lateral tiene una barra arriba con el buscador al centro y tus botones a la derecha, y el panel de la izquierda muestra «Tu biblioteca» con tus discos para abrirlos de un toque. En Inicio aparecen chips para filtrar, los accesos rápidos muestran la nota al costado de la tapa y los botones son redondeados. La ficha del disco tiene una cabecera con degradé. Vidrio suma un buscador en la barra lateral y Carruseles tiene chips más claros.
+
+### 4.0.36 · Buscar y Calificar más prolijos
+*Directo al disco*
+
+En el celular, Buscar tiene un título más compacto y centrado y un buscador más grande que se marca al tocarlo, sin que el iPhone agrande la pantalla. Calificar arranca en modo rápido: un buscador para elegir el álbum y listo; el modo completo sigue en Ajustes. Los grupos de Ajustes tienen más aire entre sí y el modo desarrollador ya no aparece ahí.
+
+### 4.0.35 · Ícono nuevo
+*Solo el logo*
+
+El ícono de la app instalada ahora es el logo de NOTED a pantalla completa: el cuadrado coral con la n blanca, sin la palabra «noted» ni el fondo negro.
+
+### 4.0.34 · Ajustes claros y formatos de streaming
+*Más fácil de usar*
+
+Configuración ahora se abre como una lista ordenada: arriba, Oscuro/Claro y el tamaño de la letra; abajo, cada sección con su ícono y una frase, y un buscador de ajustes. Cada sección se abre aparte con un botón para volver. Las plantillas Verde noche, Cereza y Rojo play de Mi estilo ahora traen su formato: panel lateral, barra de vidrio o barra arriba con buscador, chips y carruseles. Se corrigieron los logos y las descripciones de las demás plantillas. Al abrir, NOTED muestra su logo hasta que está lista, sin pasar por la interfaz vieja, y si el celular abrió una copia vieja se actualiza sola. El modo desarrollador se puede prender desde Configuración y destraba la personalización.
+
+### 4.0.33 · Simple de verdad, todo centrado
+*Lo justo y nada más*
+
+Simple ahora es mínima: el inicio es un saludo, un buscador, el botón Calificar y tus últimos discos; Biblioteca, Artistas y Buscar quedan en título, barra de búsqueda y la lista. En el celular los títulos, el disco en portada y los encabezados van centrados en todas las identidades. La app instalada ahora pregunta por versiones nuevas cada vez que la abrís y te avisa con un botón «Actualizar», y el ícono cambió de nombre para que el celular lo tome.
+
+### 4.0.32 · Simple, con aire y logros que cuestan
+*Menos ruido, más NOTED*
+
+Nueva identidad Simple, la inicial: solo lo necesario (tus discos, calificar y buscar), sin secciones de actividad, temporada ni novedades. La personalización (identidades, colores, letras, qué se ve en cada pantalla) se desbloquea al calificar tu 5.º disco y es opcional. Los niveles ahora cuestan: ya no se suben de golpe con el primer disco y los retos dan menos experiencia. Más márgenes en el celular, el logo ya no cambia en capas al cargar y el ícono de la app ahora es el logo de NOTED.
+
+### 4.0.31 · Hecha para el celular
+*Ahora sí se siente app*
+
+En el celular, NOTED ahora se maneja como una app: barra de arriba limpia que muestra el nombre de la pantalla al bajar, barra de pestañas de borde a borde con Calificar como botón redondo, ventanas y confirmaciones que suben desde abajo y se cierran deslizando hacia abajo, títulos grandes a la izquierda, filas de botones que se deslizan de costado y el menú «…» como hoja de opciones. Tocar la pestaña en la que estás te lleva arriba de todo.
+
+### 4.0.30 · Copia automática y app para el celular
+*Tu archivo, a salvo y en el bolsillo*
+
+Copia automática opcional: elegís un archivo y NOTED lo actualiza solo cada vez que cambiás algo, o te recuerda hacer una copia cada 7, 14 o 30 días. En el celular, botones más grandes para el dedo, letra que se lee sin forzar, campos que no agrandan la pantalla y se puede instalar como app con su ícono y accesos a Calificar, Biblioteca y Buscar.
+
+### 4.0.29 · Editorial de diario y menú pulido
+*Un diario de verdad*
+
+Editorial ahora parece un diario de verdad: papel con grano, fecha bien escrita con número de edición, títulos en serif, botones en versalitas, todo en ángulo recto y separado por filetes. El menú a un lado o abajo ya no se pisa con el disco de Vinilo, la barra de Terminal ni los paneles de juego, y el selector muestra dibujitos de cada lugar.
+
+### 4.0.28 · El menú donde quieras
+*Arriba, a un lado o abajo*
+
+En Identidad elegís dónde va el menú en pantallas anchas: el que trae cada estilo, arriba, como barra al costado o en una bandeja flotante abajo. Funciona con todas las identidades; en el celular sigue abajo.
+
+### 4.0.27 · Cambio de modo al toque
+*Claro y oscuro sin trabas*
+
+Pasar de oscuro a claro ya no traba la página: el modo nuevo se abre en un círculo desde donde tocaste. Las plantillas de Mi estilo tienen escenas propias y, al pasar el mouse, te muestran su otro modo.
+
+### 4.0.26 · Repaso general
+*Más claro y más seguro*
+
+Eliminar un álbum ahora pide confirmación, como ya pasaba con las canciones. En modo claro se leen mejor las notas de colores, las etiquetas de Artistas, los avisos de Noticias y la nota grande de cada disco.
+
+### 4.0.25 · Terminal, siempre en negro
+*Sin modo claro*
+
+Terminal ya no tiene modo claro: mientras la usás, NOTED se ve en negro aunque tengas elegido el claro, y al cambiar de identidad vuelve tu modo. En Color y fondo lo avisa y «Claro» queda tachado.
+
+### 4.0.24 · Todas con su escena
+*Adelantos para las 17 identidades*
+
+Cada tarjeta de Identidad muestra una escena en miniatura de su estilo, también las de juegos (en gris hasta que las ganás). Terminal ahora es un monitor con el logo en letras de bloque, y Terminal y Esencial estrenan logo.
+
+### 4.0.23 · Adelantos nuevos
+*Cada tarjeta, una escena en miniatura*
+
+En Identidad, Brutal, Escritorio, Terminal y Bento muestran una escena chiquita de cómo se ven: el póster con la cinta de números que pasa, la ventana con barra de tareas y reloj, la pantalla verde con cursor y ecualizador, y los bloques de Bento.
+
+### 4.0.22 · Editorial a lo ancho
+*Revista de pantalla completa*
+
+Editorial ocupa toda la pantalla, con un saludo de tapa, la portada enorme y los atajos como índice numerado. Cada identidad explica mejor qué hace, las tarjetas muestran qué cambia de lugar y el «+» de Mi estilo quedó centrado.
+
+### 4.0.21 · Siete formas de ver NOTED
+*Brutal, Escritorio, Terminal y Bento*
+
+Pulso y Clásica quedan como siempre. Fanzine pasa a Brutal (letra gigante, bordes negros y una cinta con tus números), Neón a Escritorio (ventanas de los 90, barra de tareas abajo y reloj), Cassette a Terminal (fósforo verde, comandos y barra de estado; en claro, papel de impresora) y Mínimo a Bento (el inicio en bloques de distintos tamaños). Se suman a Esencial, Vinilo y Editorial: siete estructuras distintas.
+
+### 4.0.20 · Tres formas de usar NOTED
+*Tres disposiciones distintas y la barra siempre encima*
+
+Esencial lleva el menú a la izquierda, Vinilo lo baja a una bandeja y saca la barra de arriba, y Editorial quita todos los marcos y deja solo una franja de menú al bajar. El resto de las identidades vuelve a la barra de arriba con su propio tema. La barra ya no queda debajo del contenido en Neón, Reliquia, Ceniza y Escenario, y se corrigieron textos que no se leían en modo claro.
+
+### 4.0.19 · Cada identidad acomoda NOTED
+*Identidades con su propia disposición*
+
+Editorial arma una portada de revista, Vinilo pone el menú en una bandeja con su disco, Fanzine lo pega como recortes al costado, Neón hace flotar la barra sobre un horizonte, Cassette convierte el menú en una casetera, Mínimo deja solo lo necesario y Trackym usa cabecera de dos pisos. Las identidades de juego se ven bien en modo claro y la raya gris del resultado ya no aparece.
+
+### 4.0.18 · Mundos jugables
+*Cada identidad de juego cobra vida*
+
+Las identidades de juego suman un tablero propio que reacciona a tu archivo: medidor de estilo en Carmesí, brújula y antorcha en Reliquia, barra de experiencia en Bloque, almas en Ceniza, medidor de rock y multiplicador en Escenario, monitor de condición en Laboratorio, y proyector con grano y marquesina en Butaca. Cada una tiene su entrada animada, sus efectos al tocar y sus avisos con estilo propio.
+
+### 4.0.17 · Identidades de verdad
+*Cada identidad cambia todo*
+
+Las identidades que se ganan con insignias ya no son solo colores: cambian la barra de navegación, las tarjetas, las letras y el fondo, y cada una se inspira en su juego. Nueva identidad Esencial, con barra lateral y solo lo básico. Los rangos de nota se eligen con el círculo de color y tienen paletas listas. Trackym y PURA cambian el nombre y el ícono de la pestaña y se cierran con una pastilla flotante. La introducción tapa todo desde el principio y el botón Saltar funciona. Noticias más certeras y sin avisos de discos que ya calificaste. Las medallas ya no tienen esa mancha gris.
+
+### 4.0.16 · Ajustes finos
+*Más rápido, más prolijo*
+
+Trackym ya guarda sus datos y ocupa toda la pantalla. Las pistas de los secretos son más cortas. Siete identidades nuevas que se ganan completando series de Otros mundos. Insignias y platinos se arman en el editor PNG. Guardar un disco tarda menos y el artista nuevo aparece con foto. La discografía de un artista se muestra apenas llega. Noticias y la Vitrina se actualizan solas, sin parpadeos. Los platinos tienen otra animación y la vista previa muestra si está sonando. Modo desarrollador con más herramientas.
+
+### 4.0.15 · Cintas y otros mundos
+*Lo escondido, en su lugar*
+
+Devil May Cry y Tomb Raider llegan a Otros mundos, un apartado que ya no dice de qué saga es cada insignia. La cinta vieja se gana solo con sus cuatro pasos, cuenta su origen al encontrarla y queda guardada en la Vitrina junto con Trackym, que ahora se abre tal cual era. Las fichas de disco y de artista tienen un diseño nuevo, tus logros se comparten como imagen en lugar de PDF y el editor de imágenes vuelve a ser simple.
+
+### 4.0.14 · Más simple y más tuyo
+*Para empezar y para probar*
+
+Juegos y películas ahora es un solo apartado, mezclado y abierto desde el principio. Calificar tiene un solo marco, y en el celular el resultado ocupa menos y la vista previa se ve entera. Los perfiles de Configuración también deciden qué trae el editor de imágenes, y podés armar perfiles con lo que querés que salga en tus PNG. La identidad Clásica usa el logo de NOTED, hay una introducción para quien llega por primera vez y la cinta vieja se hizo más difícil de encontrar.
+
+### 4.0.13 · Todo en un solo lugar
+*Menos ruido*
+
+Insignias, logros, retos y temporada ahora son una sola cosa: Logros, con cuatro pestañas (Insignias, Platinos, Desafíos y Vitrina). Hay una sola moneda, el XP, y un solo nivel; tu progreso de antes se sumó entero. Inicio tiene una sola tarjeta que va rotando y los avisos salen de a uno. Los mejores logros de siempre pasaron a la colección Clásicos, Super Mario dejó su lugar a Guitar Hero y hay una habitación nueva escondida.
+
+### 4.0.12 · Colecciones selladas, cine y un rival
+*Ganártelas cuesta*
+
+Las colecciones de juegos y la nueva de Cine (8 insignias) arrancan selladas: cada una pide tres pasos antes de poder ganar sus insignias. Ahora podés exportar tus insignias y platinos en PDF, y los emojis quedan centrados en cualquier dispositivo. Y hay otra cosa escondida, mucho más difícil que la anterior.
+
+### 4.0.11 · Cinco juegos y tu vitrina
+*Insignias para gamers*
+
+Llegan 35 insignias de cinco sagas: Pokémon, Zelda, Minecraft, Dark Souls y Super Mario, cada una con pasos propios. Completar una colección suma 200 puntos y te da un título para tu perfil. Ahora podés exhibir hasta 5 insignias en Mi perfil, hay tres misiones nuevas cada día y los platinos se celebran con una animación nueva.
+
+### 4.0.10 · Más insignias y un secreto
+*Más razones para volver*
+
+Llegan el Expediente Umbrella, con diez insignias para sobrevivientes de la saga, y diez insignias secretas que aparecen cuando menos te lo esperás. Cada semana hay un desafío nuevo, hay racha de días seguidos y la app te avisa cuando te falta una sola para la próxima. El logo de Configuración ahora se ve bien en el estilo Clásico. Ah, y hay algo escondido. Buscalo.
+
+### 4.0.9 · Menú abajo, géneros y listas
+*Más cómodo en el celular*
+
+En el celular el menú pasa abajo, al alcance del pulgar, con Calificar al centro. Los perfiles de artistas solo muestran géneros de verdad. Desde «Añadir a una lista» se puede crear una lista nueva con el disco adentro. Toda la app te habla de vos y «+ distinción» es un ícono en el celular.
+
+### 4.0.8 · Celular, letras y Una a una
+*Pensado para el celular*
+
+En el celular el menú se esconde al bajar, la biblioteca muestra dos discos por fila, las canciones ocupan menos lugar y la ficha del disco se ordena en una columna. La letra respeta las estrofas, se puede agrandar, copiar y traducir a varios idiomas. «Una a una» toma los colores de la portada, el modo rápido muestra una ficha del disco en lugar de casillas y la configuración lleva el logo real de noted.
+
+### 4.0.7 · Calificar, biblioteca e insignias
+*Modo rápido, insignias y plantillas nuevas*
+
+Calificar tiene dos modos: completo, donde editás todo, y rápido, donde tocás «Agregar álbum», lo buscás y solo ponés tus notas. La biblioteca muestra lo necesario y lo demás se activa en Configuración. Llegan las insignias con rarezas, puntos y rangos, la animación en los cuatro botones de arriba, cinco plantillas nuevas para las imágenes (Recibo, Entrada, Nota gigante, Vidrio y Estuche CD) y los platinos como discos en la imagen del perfil.
+
+### 4.0.6 · Noticias y editor de imágenes
+*Noticias de tus artistas y un editor mucho más completo*
+
+Una campana avisa lanzamientos nuevos, próximos discos, despedidas y aniversarios. El editor de imágenes suma plantillas, tipografías, fondos, stickers, marcos, efectos, deshacer y «Sorprendeme». Los géneros quedan unificados en español, las firmas dudosas se descartan y se pueden guardar perfiles propios.
+
+### 4.0.5 · Platinos y perfiles
+*Platino en el perfil y perfiles listos*
+
+La vitrina de platinos llega al perfil, las cifras pasan adentro del perfil y Configuración ofrece perfiles listos (completo, equilibrado, mínimo) con vista previa real de cada opción.
+
+### 4.0.4 · Diálogos y vistas previas
+*Diálogos propios, firmas en lista y ficha del artista*
+
+Los avisos usan diálogos con el estilo de NOTED, las firmas aparecen en la lista de artistas, la ficha del artista se ordena mejor y cada opción de Configuración muestra una vista previa.
+
+### 4.0.3 · Logros
+*Sin saltos, niveles, retos y placas de platino*
+
+La página deja de saltar al cargar y llegan los niveles, los retos de la semana, la temporada y las placas de platino para tus artistas completos.
+
+### 4.0.2 · Identidad y estudio
+*Discografía canon, firmas reales y un estudio nuevo*
+
+Cada artista tiene su discografía oficial para medir el camino al platino, las fotos cargan más rápido, las firmas reales aparecen en el perfil y el estudio permite elegir estilos, logos y qué se muestra en cada página.
+
+## NOTED 3.5
+
+### 3.5.47 · Interfaz y navegación
+*Botones ordenados y accesos más limpios*
+
+Los botones de Escuchar y Abrir ficha dentro de los álbumes de Artistas se distribuyen sin superponerse. Se retiran las flechas diagonales de acceso y el botón Escuchar duplicado de la cronología de Estadísticas: tocar la portada continúa reproduciendo una canción.
+
+### 3.5.46 · Gráfica y favoritos
+*Restauración visual y botones Escuchar*
+
+Se recupera la gráfica original de evolución del artista, con su escala, portadas y distribución anteriores. Se corrige el contraste del botón Escuchar en favoritos durante hover y carga, sin deshabilitarlo visualmente.
+
+### 3.5.45 · Estadísticas y navegación contextual
+*Gráficas amplias y escucha directa*
+
+Se alinean Atrás y Cerrar, se escucha una canción del disco desde Artistas, favoritos y curvas sin abrir otra ficha, se restaura la escala a la izquierda en la gráfica, se añade regreso contextual y se refina Estadísticas en móvil.
+
+### 3.5.43 · Inicio y favoritos del artista
+*Inicio compacto, favoritos y controles limpios*
+
+La portada cambia sin iconos decorativos, los títulos largos pueden leerse completos y la precarga de pistas reduce esperas. El Inicio reserva un bloque para efemérides incluso cuando no hay fechas. Los perfiles permiten elegir álbum y canción favoritos entre su discografía, con guardado local.
+
+### 3.5.42 · Audio y controles
+*Recuperación universal de fragmentos y navegación estable*
+
+Los álbumes guardados vuelven a buscar los fragmentos por artista, lanzamiento y pista, sin conservar enlaces de audio caducados como referencias permanentes. Se intenta otra fuente verificada cuando falla la reproducción. Se alinea el selector de portadas sin íconos y se estabilizan los botones Anterior y Siguiente del modo Una por una.
+
+### 3.5.41 · Previsualizaciones
+*Reproducción de álbumes más estable*
+
+Se eliminan los carteles de audio comprobado y los mensajes técnicos de previsualización. Los fragmentos se resuelven por artista, álbum y pista, se renuevan al necesitarlos y se reintenta con una alternativa del mismo lanzamiento cuando un enlace falla. Se evitan resultados tardíos de clics anteriores.
+
+### 3.5.40 · Previsualizaciones de álbumes
+*Rediseño editorial y renovación de fragmentos*
+
+La ficha de álbum no calificado ahora presenta una portada protagonista, lista de pistas en tarjetas adaptables y estados claros. Los enlaces de vista previa se renuevan por artista y álbum verificados para evitar fallas tras permanecer abierta la ventana.
+
+### 3.5.39 · Previsualizaciones y Clasificar
+*Fragmentos verificados, TOP y ajustes visuales*
+
+Se mejora la recuperación de vistas previas por edición verificada para cualquier álbum, TOP numérico desde la cuarta posición con animación de cambios, letra fija, SKIT discreto y Configuración en una sola fila.
+
+### 3.5.38 · Ajustes
+*TOP, cronología y Biblioteca*
+
+TOP compacto, vista previa verificada, flechas fijas, cronología completa y filtro Por artista.
+
+### 3.5.37 · Clasificar y Estadísticas
+*TOP por medallas y Cover Flow musical*
+
+Portadas más grandes en tu recorrido, reproducción de canción favorita o fragmento aleatorio con audio vinculado, conteo de canciones coherente entre Inicio y Estadísticas, TOP ordenado en oro, plata, bronce y medallas numeradas, animación de letra y cierre estable de distinción.
+
+### 3.5.36 · Clasificar y Estadísticas
+*Cover Flow interactivo y microinteracciones estables*
+
+Distinción abre y cierra sin saltos, SKIT automático y manual comparten presentación, los íconos de Favorita y TOP permanecen centrados y el Play se ve correctamente en modo oscuro. La cronología de Estadísticas se convierte en una estantería Cover Flow navegable con arrastre, teclas y botones, sin barra de desplazamiento.
+
+### 3.5.35 · Clasificar
+*Interacciones inmediatas y animaciones completas*
+
+Distinción se abre y se cierra suavemente sin superposiciones; Favorita y TOP animan sus botones y sus marcas junto al título en Lista y Una por una, sin retrasos ni redibujos. SKIT ahora anima sus estados de entrada y salida.
+
+### 3.5.34 · Clasificar
+*Correcciones de interfaz y audio*
+
+Se eliminan las miniaturas falsas de las canciones sin portada, se evitan previsualizaciones equivocadas cuando falta un enlace de audio, se rediseña el modo Lista y el selector de distinciones sin superposiciones, se actualiza en vivo la clasificación de cada canción y se reordenan géneros y etiquetas. Se simplifican los números decorativos y los filtros vacíos de Buscar.
+
+### 3.5.33 · Clasificar
+*Un estudio de calificación completamente renovado*
+
+Se rediseña Clasificar en tres etapas: identidad del lanzamiento, canciones y reseña. Se renuevan el modo de enfoque, el resumen de nota y la vista para canciones individuales, conservando funciones, galerías de portadas, previews, distinciones y guardado. Mixtape incorpora una explicación clara.
+
+### 3.5.32 · Portadas y fragmentos
+*Portadas desde el disco y previews sin calificar*
+
+Se alinean los botones Subir imagen y Volver a la portada anterior y se anima la subida. El botón Cambiar portada pasa de las tarjetas del artista a la ficha del disco. Los álbumes sin nota consultan otros catálogos para recuperar fragmentos de canciones cuando el catálogo principal no los entrega.
+
+### 3.5.31 · Selector de portadas
+*Galería unificada en Clasificar y Editar*
+
+Cambiar portada ahora abre la galería de variantes y subida manual desde el editor de álbumes o canciones. La elección se confirma al guardar y se refleja en Biblioteca, perfil del artista, miniaturas y canciones vinculadas, conservando imágenes independientes cuando corresponda.
+
+### 3.5.30 · Portadas
+*Selector de portadas corregido*
+
+El botón Cambiar portada queda siempre accesible, abre el selector independientemente de la tarjeta, conserva la imagen elegida para el artista y ofrece una salida clara cuando las fuentes de variantes no responden.
+
+### 3.5.29 · Portadas, historial y estadísticas
+*Discografía personalizable y evolución de notas*
+
+El selector de álbumes del artista permite elegir portadas de distintas ediciones o subir una imagen sin alterar el catálogo; Estadísticas incorpora comparaciones de reescuchas y se limpian los títulos principales. Los logros quedan sin novedades.
+
+### 3.5.28 · Estadísticas y logros
+*Rankings corregidos, nuevos indicadores y platinos verificables*
+
+Se corrige el exceso de altura del primer puesto, se moderniza su podio, se incluyen géneros frecuentes y la nueva pestaña Logros. Las insignias se calculan con notas reales y los platinos de artista solo se otorgan al completar un catálogo de estudio verificado en el catálogo de música; se preservan animaciones y compatibilidad móvil.
+
+### 3.5.27 · Estadísticas
+*Nuevo panel de estadísticas editorial*
+
+Rediseño total de Panorama, Rankings y Distribución con indicadores, gráfica real de actividad, portada protagonista, artistas frecuentes, línea temporal y filtros de álbumes y canciones. Se ajusta el bloque completo de navegación del reproductor para centrar los controles Anterior y Siguiente.
+
+### 3.5.26 · Artistas y previsualización
+*Encabezado limpio y controles centrados*
+
+Se elimina el contador de álbumes verificados del perfil del artista y se corrige el centrado de los botones Anterior y Siguiente del reproductor de previsualización para que no se desplacen visualmente.
+
+### 3.5.25 · Inicio, artistas y reproductor
+*Tarjetas alineadas y perfiles más visuales*
+
+Se renombra Canción suelta a Canción, se alinean mejor las tarjetas recientes del Inicio, se centran los botones Anterior y Siguiente de la previsualización y se mejora la presentación de las imágenes de artistas en Inicio, en la pestaña Artistas y dentro del perfil individual.
+
+### 3.5.24 · Artistas
+*Discografías verificadas por categoría*
+
+La sección Álbumes consulta grupos de lanzamientos del catálogo de música y conserva únicamente los clasificados como Album sin categorías secundarias. Elimina ediciones y duplicados, mantiene tus calificaciones y distingue los catálogos sin verificar. Incluye actualización manual; se prepara para futuros logros, sin implementarlos.
+
+### 3.5.23 · Previsualizaciones
+*Controles para cambiar de canción*
+
+Nuevos botones Anterior y Siguiente en el reproductor flotante: navegan por los fragmentos disponibles de la lista activa, conservan el fundido entre canciones y se desactivan cuando no hay más pistas.
+
+### 3.5.22 · Previsualizaciones
+*Texto Reproduciendo con color neutro*
+
+El estado Reproduciendo mantiene el color habitual del reproductor, independientemente del color de acento seleccionado en Configuración. Se conservan las animaciones y el fundido del audio.
+
+### 3.5.21 · Previsualizaciones
+*Textos de reproducción simplificados*
+
+Se retiran los avisos Entrando suave y Bajando volumen. La entrada y salida gradual del audio y las animaciones del reproductor continúan funcionando.
+
+### 3.5.20 · Transiciones de previsualización
+*Fundidos de audio y textos animados*
+
+El reproductor aplica entrada y salida gradual del volumen al reproducir, pausar, detener y cambiar de canción. El estado de reproducción y el texto se animan con transiciones discretas; el final del fragmento también se atenúa cuando su duración está disponible.
+
+### 3.5.19 · Previsualizaciones e identidad
+*Iconos de reproducción estables y favicon NOTED*
+
+El triángulo Play queda centrado y fijo; reproducción y pausa cambian mediante íconos persistentes. El reproductor incorpora movimiento sutil en la portada, los estados y el progreso. La pestaña del navegador usa el isotipo N de NOTED.
+
+### 3.5.18 · Reproductor e Inicio
+*Previsualizaciones con un reproductor más limpio*
+
+Se corrige el botón Play de canciones individuales con íconos siempre visibles, se limita a dos la presencia de la marca en Inicio y se rediseña el reproductor flotante con animaciones, progreso accesible y estados claros al reproducir o pausar.
+
+### 3.5.17 · Buscar, Inicio y PNG
+*Canciones en miniportadas y animaciones completas*
+
+Buscar muestra canciones en tarjetas compactas similares a los álbumes, con mejor separación entre secciones. Inicio elimina el distintivo NOTED — 01. En PNG Studio, Space Grotesk sustituye a Helvetica. Favorita y TOP incorporan animación de salida sin duplicar los efectos.
+
+### 3.5.16 · PNG Studio
+*Arial sustituye a Sans*
+
+La opción Sans del editor PNG cambia a Arial en el selector, la vista previa y la exportación. Los diseños automáticos y las preferencias guardadas migran al nuevo nombre sin alterar Montserrat ni Helvetica.
+
+### 3.5.15 · PNG Studio
+*Helvetica sustituye a Mono*
+
+La tipografía Mono se reemplaza por Helvetica en el editor PNG, con el mismo resultado en vista previa y exportación. Las preferencias antiguas se migran automáticamente y Montserrat se conserva.
+
+### 3.5.14 · Biblioteca y PNG
+*Canciones y tipografía Montserrat*
+
+La categoría Canciones sustituye a Canciones sueltas en Biblioteca; el editor PNG reemplaza Serif por Montserrat en la vista previa y al exportar, conservando las preferencias guardadas.
+
+### 3.5.13 · Interfaz
+*Efemérides sin recortes y ventanas estables*
+
+Se elimina la barra y el recorte del aviso de cumpleaños, se reemplaza el destello invasivo por una entrada delicada y se retira el recuadro oscuro al pasar el cursor. La reserva estable de la barra de desplazamiento evita que el Inicio se mueva al abrir o cerrar artistas, álbumes y canciones.
+
+### 3.5.12 · Interfaz
+*Canciones sueltas con identidad propia*
+
+Se renueva la ficha individual de las canciones, el formato de tarjetas en Biblioteca y la presentación de metadatos y calificación, conservando la reproducción y el guardado.
+
+### 3.5.12 · Animaciones
+*Una reacción por Favorita o TOP*
+
+Se elimina el efecto duplicado: al marcar una canción aparece una sola animación discreta junto a la nota, sin explosión adicional.
+
+### 3.5.12 · Inicio
+*Cumpleaños con movimiento sutil*
+
+Los avisos de cumpleaños y homenajes incorporan una entrada breve y un destello ligero; respetan la preferencia de movimiento reducido.
+
+### 3.5.11 · Canciones
+*Ficha interactiva y notas compartidas*
+
+El botón Play es circular, Favorita y TOP muestran sus marcas y animaciones junto a la nota, las tarjetas de búsqueda abren su ficha al tocarlas y los álbumes nuevos recuperan calificaciones previas de canciones sueltas coincidentes sin pisar notas existentes.
+
+### 3.5.10 · Canciones
+*Metadatos heredados del álbum*
+
+Las fichas de canciones sueltas consultan su álbum de origen para completar año, fecha de lanzamiento y género; esos datos también se conservan al guardar la calificación.
+
+### 3.5.9 · Inicio
+*Efemérides visibles a elección*
+
+Los anuncios de cumpleaños y homenajes tienen más presencia y pueden activarse o desactivarse en Configuración.
+
+### 3.5.9 · Inicio
+*Portada sin aviso superpuesto*
+
+Se elimina el cartel ABRIR FICHA y su flecha; la portada sigue abriendo el álbum o canción con un clic.
+
+### 3.5.9 · Búsqueda
+*Ficha de canciones para puntuar*
+
+Ver ficha abre cada canción del catálogo o biblioteca, muestra su información y permite calificar, marcar Favorita o TOP y guardar desde esa misma ventana.
+
+### 3.5.8 · Inicio
+*Portada del último disco interactiva*
+
+La portada principal del Inicio abre directamente la ficha del álbum o canción, con animación y acceso por teclado.
+
+### 3.5.8 · Inicio
+*Cumpleaños y homenajes de artistas*
+
+Avisos del día para artistas guardados: cumpleaños y edades, cumpleaños póstumos y aniversarios de fallecimiento con fechas verificables.
+
+### 3.5.8 · Artistas
+*Fechas biográficas editables*
+
+Se añade la fecha de fallecimiento al editor y se consultan fechas disponibles del catálogo de música para alimentar los avisos sin inventar datos.
+
+### 3.5.7 · Búsqueda
+*Artistas sin duplicados*
+
+Se unifican nombres alternativos de un mismo artista entre distintos catálogos y resultados inferidos; se evita repetir perfiles que ya están en tu biblioteca.
+
+### 3.5.7 · Configuración
+*Configuración más limpia*
+
+Se retira la opción antigua de migración de REPLAY, mientras que los backups de NOTED permanecen disponibles.
+
+### 3.5.7 · Historial
+*Registro ampliado*
+
+Se reúne el desarrollo de NOTED desde su base original hasta las mejoras recientes en un único historial consultable.
+
+### 3.5.6 · Búsqueda
+*Retratos corregidos*
+
+Las iniciales quedan detrás de la imagen y se priorizan retratos identificados de artistas, evitando portadas incorrectas.
+
+### 3.5.6 · Búsqueda
+*Limpiar búsqueda y corregir doble X*
+
+Al borrar una consulta, desaparecen los resultados anteriores; se elimina el botón X duplicado del campo.
+
+### 3.5.6 · Búsqueda
+*Populares primero*
+
+Se incorpora un criterio de popularidad que se puede activar desde Buscar o Configuración, respetando las coincidencias con el término.
+
+### 3.5.5 · Descubrir
+*Área de búsqueda rediseñada*
+
+Resultados organizados por artistas, álbumes, canciones y biblioteca, con distribución adaptada a móviles.
+
+### 3.5.5 · Descubrir
+*Discografía de cada artista*
+
+Al abrir un artista aparecen sus lanzamientos clasificados en álbumes, EP y singles; las consultas distinguen los identificadores de cada catálogo.
+
+### 3.5.4 · Interfaces
+*Animación al cerrar*
+
+Cierre suave de detalles, Configuración y menú móvil, sin que una transición anterior cierre una interfaz nueva.
+
+### 3.5.3 · Interfaces
+*Animación al abrir*
+
+Entrada discreta de ventanas sin repetir el efecto cuando se actualiza una lista, canción o gráfica.
+
+### 3.5.3 · Ajustes
+*Inicio sin frase configurable*
+
+Se elimina la opción Frase de inicio para simplificar Configuración.
+
+### 3.5.2 · Inicio
+*Tarjetas como en Biblioteca*
+
+Las portadas y tarjetas de álbumes del Inicio adoptan el estilo y el movimiento de la Biblioteca.
+
+### 3.5.1 · Inicio
+*Composición y tipografía refinadas*
+
+Se corrigen textos superpuestos, espacios excesivos y bloques secundarios del nuevo Inicio.
+
+### 3.5.0 · Inicio
+*Portada editorial renovada*
+
+Se rediseña la página inicial con jerarquía visual, descubrimiento de álbumes, artistas y estadísticas.
+
+## NOTED 3.4
+
+### 3.4 · Gráficas
+*Interacción estable*
+
+La gráfica distingue hover, clic en una canción y arrastre; se evita que la nota persista o que el listado salte tras seleccionar una pista.
+
+## NOTED 3.3
+
+### 3.3.5–3.3.6 · Gráficas
+*Preescucha y prioridad del clic*
+
+Se integra la vista previa musical desde la curva y el arrastre solo se activa cuando existe desplazamiento real.
+
+### 3.3.0–3.3.4 · Gráficas
+*Sistema visual de curvas*
+
+Nuevas curvas, puntuaciones, portadas, espaciado y enlaces directos entre la gráfica y el tracklist.
+
+## NOTED 3.2
+
+### 3.2 · Gráficas
+*Evolución de la visualización*
+
+Curvas de álbumes y artistas, conectores, movimiento más limpio y columnas configurables en canciones.
+
+## NOTED 3.1
+
+### 3.1.8 · Detalles
+*Tracklist compacto y legible*
+
+Detalle de álbumes con portadas, puntuaciones, controles de reproducción y barras de color por canción.
+
+### 3.1.6 · Biblioteca
+*Identidad de álbumes y canciones*
+
+Diseño editorial unificado para tarjetas y listas, con diferenciación entre álbum completo y canción individual.
+
+### 3.1 · PNG Studio
+*Editor de imágenes renovado*
+
+Previsualización, diseños exportables, ajustes de color y controles para generar imágenes de las calificaciones.
+
+### 3.1 · PNG Studio
+*Correcciones del editor*
+
+Se estabilizan los cambios de color, se simplifican controles y se evitan duplicados al guardar en la galería.
+
+## NOTED 3.0
+
+### 3.0.5 · Artistas
+*Edición de perfiles*
+
+Mejoras en fotos, integrantes, edición y eliminación desde el perfil, con correcciones de portadas en discografías.
+
+### 3.0.3–3.0.4 · Artistas
+*Perfiles y discografía*
+
+Tarjetas nuevas, retratos, álbumes esenciales, lanzamientos ordenados e información de los artistas.
+
+### 3.0.2 · Identidad
+*De BSIDE a NOTED*
+
+Nuevo nombre e identidad para el archivo musical sin perder los datos del proyecto.
+
+### 3.0.2 · Clasificación
+*Canción individual*
+
+Se permite calificar y guardar canciones sueltas como singles sin crear un álbum completo.
+
+### 3.0.2 · Letras
+*Letra opcional*
+
+La calificación Una a una puede mostrar u ocultar la letra como texto simple.
+
+## NOTED 2.1
+
+### 2.1.1 · Estabilidad
+*Ranking y controles sin duplicación*
+
+Se consolida el calificador Una a una y se ajustan botones, animaciones, portadas y reproducción.
+
+## NOTED 1.6
+
+### 1.6 · Estadísticas
+*Estadísticas de escucha*
+
+Rankings, promedios, distribuciones, línea temporal y vistas compactas de álbumes, artistas y canciones.
+
+## NOTED 1.5
+
+### 1.5–1.6 · Clasificación
+*Favoritos y TOP*
+
+Marcadores, distinciones y reacciones visuales al clasificar canciones, con colores por rango de nota.
+
+## NOTED 1.2
+
+### 1.2 · Búsqueda y reproducción
+*Catálogos y preescuchas*
+
+Consulta de música, selección de álbumes, canciones y artistas, más un minirreproductor de vista previa.
+
+## NOTED 1.1
+
+### 1.1 · Navegación
+*Barra superior y adaptación móvil*
+
+Organización de las secciones, menús, modales y navegación para computadora y celular.
+
+## Los comienzos
+
+### Base de NOTED
+*Tu archivo musical personal*
+
+Biblioteca de álbumes y canciones, artistas, notas, listas, pendientes y almacenamiento local con importación y respaldo completo.
+

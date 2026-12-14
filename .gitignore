@@ -1,0 +1,8 @@
+# archivos que arma el script de Android
+android/build/
+*.apk
+*.idsig
+# claves de firma: nunca al repositorio
+*.keystore
+*.jks
+signing-key-info.txt

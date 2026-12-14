@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="NOTED · tu archivo musical">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0c0e"/>
+      <stop offset="1" stop-color="#18141a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#ee6a55" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#ee6a55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ee6a55" stop-opacity=".15"/>
+      <stop offset=".35" stop-color="#ee6a55"/>
+      <stop offset="1" stop-color="#ffb199"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1280" height="420" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect width="1280" height="420" fill="url(#glow)"/>
+
+    <!-- disco -->
+    <g transform="translate(1010 210)" fill="none">
+      <circle r="250" fill="#111114"/>
+      <circle r="250" stroke="#2a2a30" stroke-width="2"/>
+      <circle r="215" stroke="#1f1f24" stroke-width="2"/>
+      <circle r="180" stroke="#1f1f24" stroke-width="2"/>
+      <circle r="145" stroke="#1f1f24" stroke-width="2"/>
+      <circle r="110" stroke="#1f1f24" stroke-width="2"/>
+      <circle r="62" fill="#ee6a55"/>
+      <circle r="9" fill="#0c0c0e"/>
+      <path d="M-250 0 A250 250 0 0 1 -60 -243" stroke="#ffffff" stroke-opacity=".06" stroke-width="40"/>
+    </g>
+
+    <!-- curva de un disco: una nota por canción -->
+    <polyline points="560,300 620,262 680,276 740,214 800,236 860,170 920,196 980,138 1040,160 1100,112"
+              fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#0c0c0e" stroke="#ee6a55" stroke-width="4">
+      <circle cx="740" cy="214" r="8"/>
+      <circle cx="860" cy="170" r="8"/>
+      <circle cx="980" cy="138" r="8"/>
+      <circle cx="1100" cy="112" r="10" fill="#ee6a55" stroke="#ffd2c4"/>
+    </g>
+
+    <!-- marca -->
+    <rect x="96" y="112" width="132" height="132" rx="34" fill="#ee6a55"/>
+    <path d="M140 210 V170 A22 22 0 0 1 184 170 V210" fill="none" stroke="#151214" stroke-width="17" stroke-linecap="round"/>
+
+    <text x="258" y="206" fill="#ffffff" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-3">noted</text>
+    <text x="262" y="244" fill="#a9a6ad" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="1">Tu archivo musical</text>
+
+    <text x="100" y="330" fill="#d9d6dc" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500">Calificá discos canción por canción y armá tu historia con la música.</text>
+  </g>
+</svg>
