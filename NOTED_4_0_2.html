@@ -5599,6 +5599,8 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.44 · Los artistas, con su foto", "Perfil del artista", "El perfil de cada artista ahora muestra su foto en grande. En el celular la foto va arriba y su firma, el nombre y la cantidad de discos entran sobre la parte de abajo; los botones son de vidrio sobre la foto. En la compu la foto ocupa todo el encabezado y el texto queda a la izquierda, sobre un degradado oscuro para que se lea siempre, también en modo claro. Si el artista no tiene foto, se ve como antes."],
+  ["4.0.43 · La curva se desliza bien", "Celular", "En el celular, la curva de canciones de la ficha del disco ahora se desliza con el dedo como cualquier lista: sin saltos, con inercia y sin cortarse si el dedo se mueve un poco en diagonal. En la compu se sigue pudiendo arrastrar con el mouse."],
   ["4.0.42 · Más clara y más liviana", "Revisión de diseño", "En el perfil de cada artista hay un solo mensaje de platino, con su barra de progreso, y la etiqueta de arriba dice lo mismo. Los botones de color ahora se leen bien en todas las identidades. En la ficha del disco el botón principal es «Editar»; «Guardar imagen» y «Buscar foto» pasan a ser secundarios. Los nombres de la barra de abajo son más grandes y el logo es más fácil de tocar. Ya no se muestran números en cero, el buscador de Biblioteca dice «Buscar en tu biblioteca» y un 7 ahora es «Bueno» (si nunca cambiaste la escala). En la compu, «Calificar un disco» tiene el ancho del buscador. Ajustes muestra lo básico y guarda lo avanzado bajo «Más opciones». La app arranca más rápido y la pantalla Calificar entra sin demora."],
   ["4.0.41 · Platinos más justos", "Oro, Platino, Diamante", "En el perfil de cada artista ves en una línea cómo vas: «Vas 3 de 5», «Platino · 5 de 5» o qué falta. Con la mitad de sus álbumes de estudio calificados ganás Oro, con todos Platino, y si además completás sus EP y sencillos guardados, Diamante. Si NOTED no encuentra la discografía de un artista poco conocido, la confirmás vos: marcás qué discos son de estudio y sumás los que falten. Los artistas con un solo álbum quedan como «Completo». Si sale un disco nuevo, tu platino se mantiene. Cuando guardás un disco de otro artista con el mismo nombre, NOTED te pregunta si es el mismo, y con «Separar discos» movés a un perfil aparte los que se mezclaron. El aviso de copia de seguridad ahora tiene «No volver a mostrar»."],
   ["4.0.40 · Todo en su lugar", "Centrado", "En el celular, la portada destacada de Inicio queda centrada, y en la ficha del disco el año y la nota también. En Buscar, el título tiene aire respecto al buscador y el campo ya no muestra un borde doble al tocarlo. «Lugar del menú» aparece solo en la compu, porque en el celular el menú va siempre abajo. El ícono de la app ahora es negro con la «n» blanca."],
@@ -7581,6 +7583,8 @@ function enableCurveDrag323(root){
 
   scroller.addEventListener('pointerdown',e=>{
     if(e.pointerType==='mouse'&&e.button!==0)return;
+    /* 4.0.43 · con el dedo desliza el navegador (con inercia); el arrastre a mano queda solo para el mouse */
+    if(e.pointerType!=='mouse')return;
     pressed=true;
     dragging=false;
     suppressNextClick=false;
@@ -24207,7 +24211,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.42';
+const VERSION='4.0.44';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -25176,5 +25180,75 @@ window.NOTED_443={sweep};
 }catch(e){console.warn('noted-443',e)}})();
 </script>
 <!--443-end-->
+<!--444-start-->
+<style id="noted-444-css">
+/* 4.0.43 · la gráfica del álbum se desliza con el dedo de forma nativa (antes «pan-y» bloqueaba el gesto horizontal) */
+html body .curve320-scroll{touch-action:pan-x pan-y!important;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+</style>
+<!--444-end-->
+<!--445-start-->
+<style id="noted-445-css">
+/* 4.0.44 · perfil del artista con su foto grande: arriba en el celular, de fondo en la compu (#modalRoot repetido: le gana a los estilos de cada identidad) */
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445{position:relative!important;display:grid!important;grid-template-columns:minmax(0,1fr)!important;padding:0!important;overflow:hidden!important;isolation:isolate;background:#0c0c10!important;color:#fff!important;border:0!important;box-shadow:0 24px 60px rgba(0,0,0,.28)!important;min-height:0!important}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445::before{opacity:.45!important;z-index:0!important}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445::after{content:none!important}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303{position:relative!important;inset:auto!important;display:block!important;grid-area:1/1!important;width:100%!important;height:auto!important;aspect-ratio:1/1!important;max-height:none!important;max-width:none!important;min-height:0!important;mask:none!important;-webkit-mask:none!important;margin:0!important;border-radius:0!important;opacity:1!important;visibility:visible!important;z-index:1;overflow:hidden;transform:none!important;filter:none!important;background:none!important;box-shadow:none!important;border:0!important}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303 img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 22%!important;border-radius:0!important;opacity:1!important;filter:none!important;transform:none!important;mask:none!important;-webkit-mask:none!important}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,16,0) 38%,rgba(12,12,16,.55) 68%,rgba(12,12,16,.96) 100%);pointer-events:none}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303{grid-area:1/1!important;align-self:end!important;position:relative!important;z-index:2!important;margin:0!important;padding:0 20px 20px!important;color:#fff!important;background:none!important;max-width:none!important;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303 :is(h2,.type,.origin,small,p,span:not(.nd368-vinyl-mini)){color:#fff!important}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303 .type{opacity:.85;letter-spacing:.14em}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303 .type .n445{opacity:.8}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303 .nd368-artist-state{color:#fff!important;opacity:.9}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303 img{filter:drop-shadow(0 2px 10px rgba(0,0,0,.5))}
+/* chips y botones de vidrio sobre la foto */
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-genres303 > *{background:rgba(255,255,255,.14)!important;color:#fff!important;border:1px solid rgba(255,255,255,.18)!important;text-shadow:none}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 :is(.artist-actions303,.identity-row402) :is(.btn,button){background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.26)!important;box-shadow:none!important;text-shadow:none!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 :is(.artist-actions303,.identity-row402) :is(.btn,button) svg{color:#fff!important;stroke:currentColor}
+html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 :is(.artist-actions303,.identity-row402) :is(.btn,button):hover{background:rgba(255,255,255,.2)!important}
+/* celular: la foto arriba y el texto entra sobre su parte de abajo */
+@media (max-width:760px){
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445{grid-template-rows:auto auto!important;border-radius:24px!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303{aspect-ratio:4/5!important;-webkit-mask:linear-gradient(180deg,#000 58%,transparent 100%)!important;mask:linear-gradient(180deg,#000 58%,transparent 100%)!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303::after{background:linear-gradient(180deg,rgba(8,8,12,.25) 0%,rgba(8,8,12,0) 30%,rgba(8,8,12,.45) 70%,rgba(8,8,12,.6) 100%)}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303{grid-area:2/1!important;align-self:start!important;margin-top:-150px!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303 h2{font-size:clamp(2rem,9vw,2.6rem)!important;line-height:1.02!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-actions303{gap:8px!important}
+}
+/* compu: la foto de fondo a lo ancho, oscurecida a la izquierda para leer */
+@media (min-width:761px){
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445{min-height:440px!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303{position:absolute!important;inset:0!important;aspect-ratio:auto!important;height:100%!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303 img{object-position:70% 25%!important}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 #artistPortrait303::after{background:linear-gradient(90deg,rgba(12,12,16,.94) 0%,rgba(12,12,16,.72) 38%,rgba(12,12,16,.15) 70%,rgba(12,12,16,0) 100%),linear-gradient(0deg,rgba(12,12,16,.6) 0%,rgba(12,12,16,0) 45%)}
+ html body #modalRoot#modalRoot#modalRoot .artist-hero303.ph445 .artist-main303{padding:40px 36px 32px!important;max-width:620px!important}
+}
+</style>
+<script>
+/* 4.0.44 · activa la portada con foto cuando el artista tiene una, y suma «· N discos» */
+(()=>{try{
+let t=0;
+function paint(){
+  const hero=document.querySelector('#modalRoot .artist-hero303');if(!hero)return;
+  const img=hero.querySelector('#artistPortrait303 img');
+  const ok=!!(img&&img.getAttribute('src')&&(img.complete?img.naturalWidth>0:true));
+  if(hero.classList.contains('ph445')!==ok)hero.classList.toggle('ph445',ok);
+  if(img&&!img.dataset.l445){img.dataset.l445='1';img.addEventListener('load',later);img.addEventListener('error',()=>{hero.classList.remove('ph445')})}
+  const root=hero.closest('[data-artist303]'),type=hero.querySelector('.artist-main303 .type');
+  if(root&&type&&typeof state!=='undefined'){
+    const a=state.artists.find(x=>String(x.id)===String(root.dataset.artist303));
+    const n=a?state.albums.filter(x=>typeof albumOfArtist402==='function'?albumOfArtist402(x,a):x.artistId===a.id).length:0;
+    const txt=n?` · ${n} ${n===1?'disco':'discos'}`:'';
+    let s=type.querySelector('.n445');
+    if(!txt){s?.remove()}else{if(!s){s=document.createElement('span');s.className='n445';type.append(s)}if(s.textContent!==txt)s.textContent=txt}
+  }
+}
+function later(){if(t)return;t=setTimeout(()=>{t=0;try{paint()}catch(e){console.warn('noted-445',e)}},120)}
+new MutationObserver(later).observe(document.body,{childList:true,subtree:true});
+later();
+window.NOTED_445={paint};
+}catch(e){console.warn('noted-445',e)}})();
+</script>
+<!--445-end-->
 </body>
 </html>
