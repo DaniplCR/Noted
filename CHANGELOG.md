@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.49 · Pósters y enlaces para escuchar
+*Pósters*
+
+«Guardar imagen» abre un editor nuevo de pósters con seis estilos: Clásico, Blanco, Cuadros, Ficha, Mínimo y Mis notas. Cada póster arma solo la portada, la lista de canciones, la paleta de colores de la portada, la fecha, la duración, el sello y el código de Spotify para escanear el disco. Elegís el tamaño (póster, retrato o historia), el fondo, la letra y qué mostrar: tus notas, la duración de cada canción, tu firma o tu reseña; después lo descargás en alta calidad o lo compartís. En la ficha del disco y en el perfil del artista hay botones chiquitos con el logo de Spotify, Apple Music y YouTube Music para abrirlos ahí. El perfil del artista suma tus mejores canciones, lo más escuchado (con 30 segundos para escuchar y tu nota si ya la calificaste) y artistas parecidos. En inglés, tus títulos y canciones ya no se traducen.
+
 ### 4.0.48 · En español o en inglés
 *Idioma*
 
