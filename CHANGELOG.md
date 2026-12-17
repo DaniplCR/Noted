@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.51 · Cinco pósters nuevos, copiar imagen y una Lista renovada
+*Pósters*
+
+El estudio de pósters suma cinco estilos: Recibo, Instantánea, Suizo, Duotono y Resumen. Ahora podés copiar el póster para pegarlo directo donde quieras, sin descargarlo, y elegir un acabado de papel con grano. Al calificar ya no parpadea nada: elegir el puesto del TOP cambia solo lo necesario. El trofeo no lleva número: el color dice el puesto (oro, plata, bronce y gris del 4 en adelante). El menú para elegir el puesto muestra a quién desplazás y en el celular sube desde abajo. El modo Lista se renovó: número de canción, el corazón y el trofeo pegados al nombre, tu TOP arriba y un botón para ordenar por nota.
+
 ### 4.0.50 · Estudio de pósters y TOP en un toque
 *Pósters*
 
