@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.50 · Estudio de pósters y TOP en un toque
+*Pósters*
+
+El editor de pósters se rehízo: la vista previa ocupa el centro, abajo hay una tira con los 10 estilos y al costado (o abajo en el celular) cuatro pestañas: Diseño, Color, Textos y Mostrar. Tocá cualquier parte del póster y se abre justo lo que hay que editar. Hay cuatro estilos nuevos (Aura, Vinilo, Entrada y Revista), tamaños cuadrado y fondo de pantalla, colores de fondo y de texto sacados de la portada o el que quieras, deshacer y rehacer, «Sorprendeme» y descarga en PNG o JPG. Al calificar, el botón TOP tiene una flechita para elegir directo el puesto (TOP 1, 2, 3…) y el número aparece junto al trofeo. El corazón y el trofeo entran con una animación chiquita. La letra se lee mejor, se puede resaltar un verso y «Leer» la abre en pantalla completa. La barra de nota ya no muestra un rectángulo al tocarla.
+
 ### 4.0.49 · Pósters y enlaces para escuchar
 *Pósters*
 
