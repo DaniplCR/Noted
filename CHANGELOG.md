@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.57 · Plantillas que se editan y un Editor PRO más fácil
+*Editor PRO*
+
+Las plantillas Clásico 1.0 y Estudio 2.0 del Editor PRO ya no quedan como un fondo fijo: cada texto queda suelto para cambiarle las palabras, la letra, el tamaño, el color o moverlo, y se ve igual que la plantilla original. Al tocar algo aparece una barra rápida con lo que más se usa: editar el texto, agrandar o achicar la letra, letra y color, recortar, centrar, duplicar, traer adelante, bloquear y borrar. «En portada» vuelve a mostrar siempre tu disco más reciente. Vuelven animaciones de antes: en el celular las ventanas suben desde abajo, las canciones de la ficha entran de a una y el menú se despliega. Se quitó la letra «Del disco» del editor 2.0 y se arregló el porcentaje del zoom del Editor PRO.
+
 ### 4.0.56 · Vitrina de insignias y un Editor PRO más rápido
 *Perfil*
 
