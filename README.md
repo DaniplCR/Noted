@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.0.51-ee6a55?style=flat-square">
+  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.0.52-ee6a55?style=flat-square">
   <img alt="Funciona sin internet" src="https://img.shields.io/badge/funciona-sin_internet-2a2a30?style=flat-square">
   <img alt="Tus datos en tu dispositivo" src="https://img.shields.io/badge/tus_datos-en_tu_dispositivo-2a2a30?style=flat-square">
 </p>
@@ -30,7 +30,7 @@ No hace falta cuenta. Todo lo que guardás queda **en tu dispositivo**.
 | 📋 **Listas y pendientes** | Armá listas y guardá lo que querés escuchar después. |
 | 🏆 **Logros y perfil musical** | Estadísticas, rachas y un resumen de tu gusto. |
 | 🎨 **Identidades** | 18 estilos visuales para que NOTED se vea como vos querés. |
-| 🖼️ **Pósters e imágenes** | Un estudio con 15 estilos: tocá el póster para editarlo, elegí colores de la portada, sumá el código de Spotify y copiá la imagen o descargala. También podés compartir un artista o tu perfil. |
+| 🖼️ **Pósters e imágenes** | Tres editores a elección: el original, un estudio con 16 estilos (también fondos de pantalla para celular y compu) y PRO, un lienzo libre para mover, girar y cambiar cada cosa. Sumá el código de Spotify y copiá la imagen o descargala. También podés compartir un artista o tu perfil. |
 | 🎧 **Para escuchar** | Abrí cada disco o artista en Spotify, Apple Music o YouTube Music. |
 | 🌎 **Español o inglés** | Elegí el idioma en Configuración. |
 | 💾 **Respaldos** | Guardá una copia de todo y llevala a otro dispositivo. |

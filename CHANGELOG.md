@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.52 · Tres editores de pósters, editor PRO y fondos de pantalla
+*Pósters*
+
+Ahora hay tres editores de pósters y elegís cuál se abre en Configuración: 1.0 (el original, rediseñado), 2.0 (el estudio con estilos) y PRO, un lienzo libre donde movés, agrandás y girás cada cosa, escribís directo sobre el póster y sumás textos, formas, stickers, capas y tus propias imágenes. Desde cada editor podés pasar a otro. El estudio 2.0 suma Fondo de pantalla (solo la portada, para celular o compu), textos editables en Revista, Recibo, Resumen y Ticket, doce letras nuevas y «Del disco», que elige la letra más parecida al estilo del disco. La etiqueta «Nuevo» se va cuando usás el estilo. Se acabaron los parpadeos: el póster aparece una sola vez ya completo y la pantalla de calificar no repite su animación de entrada.
+
 ### 4.0.51 · Cinco pósters nuevos, copiar imagen y una Lista renovada
 *Pósters*
 
