@@ -3,7 +3,7 @@
    Tipografías: primero la copia guardada. Portadas y fotos de internet: se guardan las que ya viste, hasta 200.
    Cuando hay versión nueva, la app lo avisa con un botón «Actualizar». 
    Tus datos no pasan por acá: viven en el navegador (IndexedDB). */
-const V = 'noted-v4059';
+const V = 'noted-v4060';
 const SHELL = ['./', './NOTED_4_0_2.html', './manifest.webmanifest', './icons/icon-192-v4.png', './icons/icon-512-v4.png'];
 
 self.addEventListener('install', e => {

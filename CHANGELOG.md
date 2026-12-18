@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.60 · Selección con recuadro en las plantillas
+*Editor PRO*
+
+En las plantillas 1.0 y 2.0 del PRO, arrastrar sobre el póster ahora dibuja el recuadro y selecciona todo lo que toca (textos, portada y bloques), aunque empieces sobre el fondo de la plantilla. Un clic simple sobre el fondo lo sigue seleccionando.
+
 ### 4.0.59 · Camino al diamante y plantillas pieza por pieza
 *Perfil del artista · Editor de pósters*
 

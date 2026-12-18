@@ -5982,6 +5982,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.60 · Selección con recuadro en las plantillas", "Editor PRO", "En las plantillas 1.0 y 2.0 del PRO, arrastrar sobre el póster ahora dibuja el recuadro y selecciona todo lo que toca (textos, portada y bloques), aunque empieces sobre el fondo de la plantilla. Un clic simple sobre el fondo lo sigue seleccionando."],
   ["4.0.59 · Camino al diamante y plantillas que se arman pieza por pieza", "Perfil del artista", "En el editor PRO, las plantillas 1.0 y 2.0 ahora se arman pieza por pieza: además de los textos, la portada y los bloques de color (paleta, etiquetas, franjas) se pueden mover, agrandar, girar y cambiar de color o de forma, y lo de abajo queda limpio. Se ven igual que la plantilla original. Cuando ganás el platino de un artista, su ficha muestra el Camino al diamante: todos sus EP y sencillos con portada, año y estado (calificado, a medias o por calificar), y una barra de avance. Tocá uno para abrirlo o empezar a calificarlo; al completarlos todos ganás el Diamante. «Ver en Platinos» ahora abre Platinos en ese artista. La ficha del artista, tu perfil y tu resumen ahora se arman con los editores nuevos (PRO, 2.0 y 1.0, el que elegiste), con foto, promedio y discos. Los tres puntos giran a vertical de forma suave, sin pasarse y volver."],
   ["4.0.58 · Un solo platino en la ficha del artista", "Perfil del artista", "La ficha de cada artista muestra el platino una sola vez: se borraron las tarjetas viejas que aparecían un instante antes de la actual. Cuando ganás el platino de un artista la ficha ya no se desarma ni se estira para el costado. La Edición Platino quedó en dos columnas iguales, con tus tres mejores discos y tu recorrido a la misma altura, y cada nota lleva el color de su calificación, bien legible en modo claro y oscuro. Las etiquetas Oro, Platino, Diamante y Completo se leen mejor en modo claro. El botón de los tres puntos ya no salta de costado cuando gira y queda vertical."],
   ["4.0.57 · Plantillas que se editan y un Editor PRO más fácil", "Editor PRO", "Las plantillas Clásico 1.0 y Estudio 2.0 del Editor PRO ya no quedan como un fondo fijo: al elegir una, cada texto (título, artista, nota, canciones, reseña) queda suelto para tocarlo y cambiarle las palabras, la letra, el tamaño, el color o moverlo, y se ve igual que la plantilla original. Al tocar algo aparece una barra rápida al lado con lo que más se usa: editar el texto, agrandar o achicar la letra, elegir letra y color, recortar, centrar, duplicar, traer adelante, bloquear y borrar. «En portada» del inicio vuelve a mostrar siempre tu disco más reciente sin tener que usar las flechas. Vuelven animaciones de antes: en el celular las ventanas suben desde abajo y bajan al cerrar, las canciones de la ficha entran de a una y el menú se despliega. Se quitó la letra «Del disco» del editor 2.0 y se arregló el porcentaje del zoom del Editor PRO, que no se actualizaba."],
@@ -24545,7 +24546,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.59';
+const VERSION='4.0.60';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -28510,8 +28511,9 @@ pp.querySelectorAll('[data-start]').forEach(function(b){var c=b.querySelector('c
     var h=e.target.closest('[data-h]');
     if(h){var l=selL();if(!l||l.lock)return;e.preventDefault();cap(e);drag={k:h.dataset.h,id:l.id,p0:p,l0:JSON.parse(JSON.stringify(l,cln))};return}
     var l2=hitL(p);if(E.editing&&(!l2||l2.id!==E.editing))endEdit();
+    var lk=l2&&l2.lock&&!e.shiftKey&&e.pointerType==='mouse'?l2:null;if(lk)l2=null;
     if(!l2){cap(e);
-      if(e.pointerType==='mouse'){var base=e.shiftKey?curIds():[];if(!e.shiftKey&&(E.sel||E.multi.length))select(null);drag={k:'marq',p0:p,base:base};return}
+      if(e.pointerType==='mouse'){var base=e.shiftKey?curIds():[];if(!e.shiftKey&&(E.sel||E.multi.length))select(null);drag={k:'marq',p0:p,base:base,tap:lk&&lk.id};return}
       drag={k:'tap0',c0:{x:e.clientX,y:e.clientY},pan0:{x:E.pan.x,y:E.pan.y}};longPress(e,null);return}
     e.preventDefault();
     if(e.shiftKey){var cur=curIds(),gi=groupIds(l2),allIn=gi.every(function(id){return cur.indexOf(id)>-1});selectMany(allIn?cur.filter(function(id){return gi.indexOf(id)<0}):cur.concat(gi));return}
@@ -28540,7 +28542,7 @@ pp.querySelectorAll('[data-start]').forEach(function(b){var c=b.querySelector('c
     if(!drag)return;var d=drag;drag=null;hideGaps();gv.classList.remove('on');gh.classList.remove('on');selEl.classList.remove('mv');
     if(d.k==='tap0'){if(E.sel||E.multi.length)select(null);return}
     if(d.k==='pan'||d.k==='none')return;
-    if(d.k==='marq'){mqEl.hidden=true;if(!d.r||((d.r.x1-d.r.x0)*E.sc<4&&(d.r.y1-d.r.y0)*E.sc<4))return;var ids=E.doc.layers.filter(function(l){if(l.hide||l.lock)return false;var b=bbox(l);return l.x+b.w/2>d.r.x0&&l.x-b.w/2<d.r.x1&&l.y+b.h/2>d.r.y0&&l.y-b.h/2<d.r.y1}).map(function(l){return l.id}),all=[];
+    if(d.k==='marq'){mqEl.hidden=true;if(!d.r||((d.r.x1-d.r.x0)*E.sc<4&&(d.r.y1-d.r.y0)*E.sc<4)){if(d.tap)select(d.tap);return}var ids=E.doc.layers.filter(function(l){if(l.hide||l.lock)return false;var b=bbox(l);return l.x+b.w/2>d.r.x0&&l.x-b.w/2<d.r.x1&&l.y+b.h/2>d.r.y0&&l.y-b.h/2<d.r.y1}).map(function(l){return l.id}),all=[];
       d.base.concat(ids).forEach(function(id){var x=L(id);if(x)groupIds(x).forEach(function(g){all.push(g)})});if(all.length)selectMany(all);return}
     if(d.k==='crop'){commit(true);refreshProps();return}
     if(d.k==='mmove'){if(d.moved){commit(true);placeSel()}else if(mobile()&&!E.sheet){E.sheet=true;side()}return}
