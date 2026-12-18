@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.59 · Camino al diamante y plantillas pieza por pieza
+*Perfil del artista · Editor de pósters*
+
+En el editor PRO, las plantillas 1.0 y 2.0 se arman pieza por pieza: además de los textos, la portada y los bloques de color se pueden mover, agrandar, girar y cambiar de color o de forma, y se ven igual que la plantilla original. Cuando ganás el platino de un artista aparece el Camino al diamante, con todos sus EP y sencillos, su estado y una barra de avance; al calificarlos todos ganás el Diamante. «Ver en Platinos» abre Platinos en ese artista. La ficha del artista, tu perfil y tu resumen se arman con los editores nuevos (PRO, 2.0 o 1.0). Los tres puntos giran a vertical de forma suave.
+
 ### 4.0.58 · Un solo platino en la ficha del artista
 *Perfil del artista*
 
