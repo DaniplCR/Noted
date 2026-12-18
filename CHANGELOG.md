@@ -4,6 +4,21 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.55 · Vuelven las mejores animaciones y el Editor PRO suma más
+*Diseño*
+
+Volvieron, tal cual eran, las animaciones que más vida le daban a NOTED: las marcas al calificar, los logros y su celebración, el confeti, el reproductor, los gráficos que se dibujan, los brillos de placas y medallas y el ambiente de cada identidad. Las tarjetas se levantan al pasar el mouse, los botones se hunden al tocarlos, la pestaña activa da un saltito, las tarjetas de cada pantalla entran de a una y los números del inicio cuentan la primera vez. En el Editor PRO podés ordenar las capas arrastrándolas, cambiarles el nombre, ver distancias mientras movés algo, hacer que un texto llene el ancho y mezclar los colores con los de la portada.
+
+### 4.0.54 · Editor PRO: muchas herramientas nuevas y tus notas en el póster
+*Editor PRO*
+
+Elegís varias cosas a la vez (Shift o un recuadro), las agrupás, alineás y repartís. Zoom con rueda, pellizco o botones, moverse con dos dedos o Espacio, cuadrícula, márgenes seguros y vista completa. Las imágenes se recortan con doble toque y suman formas, marcos de polaroid y vinilo, ajustes de color y dos tonos. Textos curvos, listas y 8 efectos. Gráficos con tus notas (tabla, barras, columnas, curva, anillo y estrellas) y las notas como texto, 20 íconos de música, formas y texturas nuevas. Páginas para carruseles, plantillas propias, tus letras, cuentagotas, colores recientes, copiar y pegar estilo, menú con clic derecho o toque largo y atajos. Se descarga en PNG, JPG o PDF, con tamaño a elección, fondo transparente, todas las páginas, para compartir o como póster animado de 5 segundos.
+
+### 4.0.53 · Animaciones nuevas y una carga sin saltos
+*Diseño*
+
+Cambiamos todas las animaciones viejas por un solo juego ordenado: cada pantalla entra una vez y sus bloques aparecen en orden, las ventanas se abren y cierran suave, y al cambiar de editor de pósters aparece una cortina. La página ya no salta al abrir, no se recarga sola si ya tenías la versión nueva y la portada queda centrada en la ficha del disco.
+
 ### 4.0.52 · Tres editores de pósters, editor PRO y fondos de pantalla
 *Pósters*
 
