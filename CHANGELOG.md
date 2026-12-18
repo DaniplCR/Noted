@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.58 · Un solo platino en la ficha del artista
+*Perfil del artista*
+
+La ficha de cada artista muestra el platino una sola vez: se borraron las tarjetas viejas que aparecían un instante antes de la actual. Cuando ganás el platino de un artista la ficha ya no se desarma ni se estira para el costado. La Edición Platino quedó en dos columnas iguales y cada nota lleva el color de su calificación, legible en modo claro y oscuro. El botón de los tres puntos ya no salta de costado cuando gira y queda vertical.
+
 ### 4.0.57 · Plantillas que se editan y un Editor PRO más fácil
 *Editor PRO*
 
