@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.56 · Vitrina de insignias y un Editor PRO más rápido
+*Perfil*
+
+Tu perfil tiene una vitrina con 3 lugares para insignias: tocás un lugar, elegís entre las que ganaste y queda puesta. Cada insignia tiene su propio logo, sin repetidos. En la ficha de cada disco los botones para escuchar quedan centrados en el celular y las notas de las canciones se leen bien en modo claro. El Editor PRO va mucho más fluido al mover cosas, deja más espacio al póster en el celular y sus manijas ya no tapan las letras. Diseños tiene carpetas (diseños PRO, Clásico 1.0, Estudio 2.0 y tus plantillas) y podés elegir el tamaño de la página entre medidas para redes, para imprimir y para pantallas, o poner el ancho y alto que quieras. La letra «Del disco» del editor 2.0 ahora mira la portada y propone tres opciones.
+
 ### 4.0.55 · Vuelven las mejores animaciones y el Editor PRO suma más
 *Diseño*
 
