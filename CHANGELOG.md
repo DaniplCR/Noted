@@ -4,6 +4,16 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.65 · Bibliotecas grandes
+*Biblioteca · Estadísticas · Artistas*
+
+Con cientos de discos, NOTED ya no se traba: la Biblioteca muestra primero lo que entra en pantalla y suma el resto a medida que bajás, las portadas cargan solo cuando aparecen, el carrusel de Estadísticas mueve solo las portadas cercanas y las firmas de Artistas se preparan una sola vez y quedan guardadas.
+
+### 4.0.64 · Limpieza de Configuración
+*Configuración · Por dentro*
+
+Configuración se ordenó por dentro: lo que retoca el panel ahora trabaja todo junto y una sola vez, en vez de que cada parte se despierte por su cuenta. Hace un tercio menos de trabajo al abrirla y al moverte por ella, y se fueron restos que ya no se usaban.
+
 ### 4.0.63 · Configuración más liviana
 *Configuración · Animaciones*
 
