@@ -5968,6 +5968,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.63 · Configuración más liviana", "Configuración · Animaciones", "Abrir Configuración y cambiar de identidad ahora traban mucho menos: la página ya no recalcula todos sus colores varias veces seguidas. Y al cambiar de identidad aparece el mismo círculo que al pasar de claro a oscuro, desde donde tocaste."],
   ["4.0.62 · Tres puntos quietos", "Barra superior", "El botón de los tres puntos ya no gira a vertical al abrir el menú ni hace saltar los puntos al pasar el mouse: queda siempre horizontal."],
   ["4.0.61 · Sin carga doble y plantillas más editables", "Animaciones · Editor PRO", "Las fichas de los discos y artistas, Configuración y las pantallas del menú entran una sola vez: ya no aparecen, se van y vuelven a aparecer. En el PRO, las plantillas 1.0 y 2.0 ahora también sueltan como piezas el código de Spotify, las líneas, los marcos, las franjas finas, la portada recortada y los números grandes con degradado. Al editar un texto, la letra queda del mismo tamaño que en el póster y no salta al hacer zoom, y las miniaturas de plantillas aparecen todas juntas."],
   ["4.0.60 · Selección con recuadro en las plantillas", "Editor PRO", "En las plantillas 1.0 y 2.0 del PRO, arrastrar sobre el póster ahora dibuja el recuadro y selecciona todo lo que toca (textos, portada y bloques), aunque empieces sobre el fondo de la plantilla. Un clic simple sobre el fondo lo sigue seleccionando."],
@@ -16985,7 +16986,7 @@ saveArtist=async function(a){
     return o;
   }
   window.ui402=ui;
-  async function setUI(patch){const cur=state.settings?.[UI_KEY]||{};await saveSetting(UI_KEY,{...cur,...patch});apply()}
+  async function setUI(patch){const cur=state.settings?.[UI_KEY]||{};await saveSetting(UI_KEY,{...cur,...patch});if(patch&&patch.theme&&patch.theme!==(cur.theme||'simple')&&window.NOTED_reveal)NOTED_reveal(apply);else apply()}
   window.setUI402=setUI;window.applyUI402=apply;window.HOME_BLOCKS402=HOME_BLOCKS;window.HIDE402=HIDE;
   const lum=hex=>{const c=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]};
   const inkOn=hex=>HEX.test(hex||'')&&lum(hex)>.28?'#14100c':'#ffffff';
@@ -23441,18 +23442,23 @@ let pt=null,ptT=0,vt=null;
 addEventListener('pointerdown',e=>{pt=[e.clientX,e.clientY];ptT=performance.now()},{capture:true,passive:true});
 const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body?.dataset.uiMotion==='reduced';
 const orig=typeof applyPrefs==='function'?applyPrefs:null;
-if(orig&&document.startViewTransition){
+/* lo usan el modo claro/oscuro y el cambio de identidad (4.0.63) */
+function reveal(fn){
+  if(!document.startViewTransition||calm()||document.hidden)return fn();
+  try{vt?.skipTransition()}catch{}
+  const p=(performance.now()-ptT<1500&&pt)?pt:[innerWidth/2,innerHeight/2];
+  vt=document.startViewTransition(fn);
+  vt.ready.then(()=>{const[x,y]=p,r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+    h.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},{duration:520,easing:'cubic-bezier(.22,.8,.24,1)',pseudoElement:'::view-transition-new(root)'})}).catch(()=>{});
+  vt.finished.finally(()=>{vt=null});
+}
+window.NOTED_reveal=reveal;
+if(orig){
   applyPrefs=function(){
     const args=arguments,self=this;
     let want='dark';try{want=(state.settings.prefs||{}).theme||'dark'}catch{}
-    const cur=h.dataset.theme||'dark';
-    if(want===cur||calm()||document.hidden)return orig.apply(self,args);
-    try{vt?.skipTransition()}catch{}
-    const p=(performance.now()-ptT<1500&&pt)?pt:[innerWidth/2,innerHeight/2];
-    vt=document.startViewTransition(()=>{orig.apply(self,args)});
-    vt.ready.then(()=>{const[x,y]=p,r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
-      h.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},{duration:520,easing:'cubic-bezier(.22,.8,.24,1)',pseudoElement:'::view-transition-new(root)'})}).catch(()=>{});
-    vt.finished.finally(()=>{vt=null});
+    if(want===(h.dataset.theme||'dark'))return orig.apply(self,args);
+    reveal(()=>{orig.apply(self,args)});
   };
 }
 
@@ -24023,11 +24029,13 @@ const NAMES={home:'Inicio',library:'Biblioteca',artists:'Artistas',search:'Busca
 function titleEl(){const inner=document.querySelector('header.topbar .topbar-inner');if(!inner)return null;let t=inner.querySelector('.t432');if(!t){t=document.createElement('div');t.className='t432';t.setAttribute('aria-hidden','true');inner.appendChild(t)}return t}
 function currentView(){const v=document.querySelector('.main>.view:not(.hidden)');return v?v.id.replace(/^view-/,''):'home'}
 function setTitle(){const t=titleEl();if(!t)return;const id=currentView();const h=document.getElementById('view-'+id)?.querySelector('h1');const txt=(h&&h.textContent.trim().length<=18&&id!=='home')?h.textContent.trim():(NAMES[id]||'NOTED');if(t.textContent!==txt)t.textContent=txt}
-let ticking=false;
-function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{ticking=false;document.body.classList.toggle('sc432',mq.matches&&scrollY>56)})}
+let ticking=false,small=mq.matches;
+/* mq.matches y scrollY obligan a recalcular estilos: se leen solo al desplazar o al cambiar el ancho (4.0.63) */
+function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{ticking=false;const on=small&&scrollY>56;if(document.body.classList.contains('sc432')!==on)document.body.classList.toggle('sc432',on)})}
 addEventListener('scroll',onScroll,{passive:true});
+mq.addEventListener('change',e=>{small=e.matches;onScroll()});
 const main=document.querySelector('main.main');
-if(main)new MutationObserver(()=>{setTitle();onScroll()}).observe(main,{subtree:true,attributes:true,attributeFilter:['class'],childList:true});
+if(main)new MutationObserver(setTitle).observe(main,{subtree:true,attributes:true,attributeFilter:['class'],childList:true});
 setTitle();onScroll();
 
 /* íconos de la barra de abajo: se copian del menú de arriba; si en un celular lento todavía no estaban, se completan apenas aparecen */
@@ -24517,7 +24525,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.62';
+const VERSION='4.0.63';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
@@ -24653,7 +24661,7 @@ function homeHTML(d){
 }
 function paneTitle(d){const k=d.querySelector('.settings-pane.active')?.dataset.settingsPane||'';return LABEL[k]||d.querySelector('.settings-pane.active > h3')?.textContent.trim()||'Ajustes'}
 function paint(){
-  const d=drawer(),vis=d&&d.offsetParent!==null;if(!d||!vis){open=false;return}
+  const d=drawer(),vis=d&&d.isConnected&&!d.closest('.noted-dialog-exit');if(!d||!vis){open=false;return}
   if(!d.classList.contains('s436')){d.classList.add('s436');if(want&&Date.now()-wantAt<1500)mode=want;else if(!open){mode='home';q=''}want=null}
   else if(!open){mode=want&&Date.now()-wantAt<1500?want:'home';want=null;q=''}
   open=true;
@@ -25046,14 +25054,15 @@ const lum=c=>{const v=c.map(x=>{x/=255;return x<=.03928?x/12.92:((x+.055)/1.055)
 const ratio=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
 function contrast(){
   const b=document.body;if(!b)return;
-  b.style.removeProperty('--muted');
+  /* sacar --muted del body obliga a recalcular toda la página: solo si había una corrección puesta (4.0.63) */
+  const had=b.style.getPropertyValue('--muted');if(had)b.style.removeProperty('--muted');
   const probe=document.createElement('span');probe.style.cssText='position:absolute;visibility:hidden;color:var(--muted);background:var(--bg)';b.append(probe);
   const cs=getComputedStyle(probe);const fg=toRGB(cs.color);probe.style.color='var(--text)';const tx=toRGB(getComputedStyle(probe).color);probe.remove();
   const bg=toRGB(getComputedStyle(b).backgroundColor)||toRGB(getComputedStyle(document.documentElement).backgroundColor);
   if(!fg||!bg||!tx)return;
   const a=String(getComputedStyle(b).backgroundColor).match(/rgba\([^)]*,\s*0\)$/);if(a)return;
   if(ratio(fg,bg)>=4.5)return;
-  for(let t=.08;t<=1;t+=.04){const m=fg.map((v,i)=>Math.round(v+(tx[i]-v)*t));if(ratio(m,bg)>=4.5){b.style.setProperty('--muted',`rgb(${m.join(',')})`);return}}
+  for(let t=.08;t<=1;t+=.04){const m=fg.map((v,i)=>Math.round(v+(tx[i]-v)*t));if(ratio(m,bg)>=4.5){const v=`rgb(${m.join(',')})`;if(b.style.getPropertyValue('--muted')!==v)b.style.setProperty('--muted',v);return}}
 }
 function skip(){
   if(document.querySelector('.skip439'))return;const main=document.querySelector('main.main,main');if(!main)return;
@@ -25070,7 +25079,8 @@ const mo=new MutationObserver(muts=>{
 mo.observe(document.body,{childList:true,subtree:true});
 let t2=0;
 new MutationObserver(()=>{clearTimeout(t2);t2=setTimeout(contrast,120)}).observe(document.body,{attributes:true,attributeFilter:['data-theme402','data-theme','data-c-lay']});
-new MutationObserver(()=>{clearTimeout(t2);t2=setTimeout(contrast,120)}).observe(document.head,{childList:true,subtree:true,characterData:true});
+/* el título de la pestaña cambia al abrir pantallas: no afecta los colores (4.0.63) */
+new MutationObserver(m=>{if(m.every(x=>(x.target.nodeName==='TITLE'||x.target.parentNode?.nodeName==='TITLE')))return;clearTimeout(t2);t2=setTimeout(contrast,120)}).observe(document.head,{childList:true,subtree:true,characterData:true});
 new MutationObserver(()=>{clearTimeout(t2);t2=setTimeout(contrast,120)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','class']});
 setTimeout(()=>{skip();contrast();names();card();persist()},1500);
 window.NOTED_439={card,tidy,contrast,names,needsCard};

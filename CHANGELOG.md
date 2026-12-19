@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.63 · Configuración más liviana
+*Configuración · Animaciones*
+
+Abrir Configuración y cambiar de identidad traban mucho menos: la página ya no recalcula todos sus colores varias veces seguidas. Al cambiar de identidad aparece el mismo círculo que al pasar de claro a oscuro, desde donde tocaste.
+
 ### 4.0.62 · Tres puntos quietos
 *Barra superior*
 
