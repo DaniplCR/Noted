@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.61 · Sin carga doble y plantillas más editables
+*Animaciones · Editor PRO*
+
+Las fichas de discos y artistas, Configuración y las pantallas del menú entran una sola vez: ya no aparecen, se van y vuelven a aparecer. En el PRO, las plantillas 1.0 y 2.0 también sueltan como piezas el código de Spotify, las líneas, los marcos, las franjas finas, la portada recortada y los números grandes con degradado. Al editar un texto, la letra queda del mismo tamaño que en el póster y no salta con el zoom, y las miniaturas de plantillas aparecen todas juntas.
+
 ### 4.0.60 · Selección con recuadro en las plantillas
 *Editor PRO*
 
