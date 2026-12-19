@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.62 · Tres puntos quietos
+*Barra superior*
+
+El botón de los tres puntos ya no gira a vertical al abrir el menú ni hace saltar los puntos al pasar el mouse: queda siempre horizontal.
+
 ### 4.0.61 · Sin carga doble y plantillas más editables
 *Animaciones · Editor PRO*
 

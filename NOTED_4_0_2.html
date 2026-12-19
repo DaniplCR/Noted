@@ -5968,6 +5968,7 @@ renderMinimal20=async function(album,opt){
 
 /* ---------- NOTED 3.0.2 STABLE OVERRIDES ---------- */
 const NOTED_HISTORY_302=[
+  ["4.0.62 · Tres puntos quietos", "Barra superior", "El botón de los tres puntos ya no gira a vertical al abrir el menú ni hace saltar los puntos al pasar el mouse: queda siempre horizontal."],
   ["4.0.61 · Sin carga doble y plantillas más editables", "Animaciones · Editor PRO", "Las fichas de los discos y artistas, Configuración y las pantallas del menú entran una sola vez: ya no aparecen, se van y vuelven a aparecer. En el PRO, las plantillas 1.0 y 2.0 ahora también sueltan como piezas el código de Spotify, las líneas, los marcos, las franjas finas, la portada recortada y los números grandes con degradado. Al editar un texto, la letra queda del mismo tamaño que en el póster y no salta al hacer zoom, y las miniaturas de plantillas aparecen todas juntas."],
   ["4.0.60 · Selección con recuadro en las plantillas", "Editor PRO", "En las plantillas 1.0 y 2.0 del PRO, arrastrar sobre el póster ahora dibuja el recuadro y selecciona todo lo que toca (textos, portada y bloques), aunque empieces sobre el fondo de la plantilla. Un clic simple sobre el fondo lo sigue seleccionando."],
   ["4.0.59 · Camino al diamante y plantillas que se arman pieza por pieza", "Perfil del artista", "En el editor PRO, las plantillas 1.0 y 2.0 ahora se arman pieza por pieza: además de los textos, la portada y los bloques de color (paleta, etiquetas, franjas) se pueden mover, agrandar, girar y cambiar de color o de forma, y lo de abajo queda limpio. Se ven igual que la plantilla original. Cuando ganás el platino de un artista, su ficha muestra el Camino al diamante: todos sus EP y sencillos con portada, año y estado (calificado, a medias o por calificar), y una barra de avance. Tocá uno para abrirlo o empezar a calificarlo; al completarlos todos ganás el Diamante. «Ver en Platinos» ahora abre Platinos en ese artista. La ficha del artista, tu perfil y tu resumen ahora se arman con los editores nuevos (PRO, 2.0 y 1.0, el que elegiste), con foto, promedio y discos. Los tres puntos giran a vertical de forma suave, sin pasarse y volver."],
@@ -19583,20 +19584,13 @@ body.rq407 #view-rate.rq-empty407>:not(.page-head):not(.rq-cta407){display:none!
 .topbar .header-icon{transition:transform .25s cubic-bezier(.3,1.5,.5,1),background .2s,color .2s}.topbar .more-menu>summary{transition:transform .2s cubic-bezier(.4,0,.2,1),background .2s,color .2s}
 @media (hover:hover){.topbar .header-icon:hover,.topbar .more-menu>summary:hover{transform:translateY(-2px)}}
 .topbar .header-icon:active,.topbar .more-menu>summary:active{transform:scale(.9)}
-.topbar .more-menu>summary svg circle{transform-box:fill-box;transform-origin:center}
-@media (hover:hover){.topbar .more-menu:not([open])>summary:hover svg circle{animation:dots407 .6s ease}
-.topbar .more-menu:not([open])>summary:hover svg circle:nth-child(2){animation-delay:.08s}
-.topbar .more-menu:not([open])>summary:hover svg circle:nth-child(3){animation-delay:.16s}}
-@keyframes dots407{0%,100%{transform:translateY(0)}40%{transform:translateY(-4px) scale(1.15)}}
-.topbar .more-menu>summary svg{transition:transform .28s cubic-bezier(.4,0,.2,1)}
-.topbar .more-menu[open]>summary svg{transform:rotate(90deg)}
 .topbar .np37-profile-access svg{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
 .topbar .np37-profile-access:hover svg{transform:translateY(-2px) scale(1.14)}
 .topbar .pop407 svg{animation:pop407 .45s cubic-bezier(.3,1.5,.5,1)}
 @keyframes pop407{35%{transform:scale(.78)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
 .more-popover button{transition:transform .2s,background .2s}
 .more-popover button:hover{transform:translateX(3px)}
-@media(prefers-reduced-motion:reduce){.topbar .more-menu>summary svg circle,.topbar .pop407 svg{animation:none}.topbar .more-menu>summary svg{transition:none}}
+@media(prefers-reduced-motion:reduce){.topbar .pop407 svg{animation:none}}
 
 /* ===== insignias ===== */
 .bdg-home407{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;padding:16px 18px;margin:6px 0 4px;border-radius:22px;border:1px solid var(--line,#2a2a31);background:linear-gradient(110deg,color-mix(in srgb,var(--r407,#c98b5a) 16%,transparent),transparent 55%),var(--surface,#141418);cursor:pointer;transition:transform .25s,border-color .25s;animation:pane406 .5s both}
@@ -24523,7 +24517,7 @@ body:has(#settingsRoot .settings-drawer.s436) #devfab414{display:none!important}
 /* 4.0.34 · arranque sin capas, versión siempre al día, formatos de Mi estilo y Ajustes en lista */
 (()=>{try{
 const $=s=>document.querySelector(s);
-const VERSION='4.0.61';
+const VERSION='4.0.62';
 const T=m=>{try{toast(m)}catch{}};
 
 /* ---------- 1. arranque: la pantalla de inicio se va cuando la app ya está armada ---------- */
