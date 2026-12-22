@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.74 · Perfiles con movimiento
+*Artistas, diamante y perfil*
+
+La ficha del artista y tu perfil ahora entran con animación. El camino al diamante usa la misma lista que «Todos sus lanzamientos», y los sencillos que ya calificaste dentro de un disco cuentan solos. En esa página ya no se cuelan discos de otros artistas. Y hay tres insignias secretas nuevas, con bastante humor.
+
 ### 4.0.73 · Todos sus lanzamientos
 *Artistas y Buscar*
 
