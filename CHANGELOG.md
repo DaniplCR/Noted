@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.73 · Todos sus lanzamientos
+*Artistas y Buscar*
+
+Cada artista tiene una página con todo lo que publicó: álbumes, sencillos, EP, recopilaciones y discos donde aparece. Podés filtrar, buscar, ordenar, escuchar un fragmento y ver tus notas sobre cada portada.
+
 ### 4.0.72 · Sin artistas repetidos
 *Artistas y desarrollador*
 
