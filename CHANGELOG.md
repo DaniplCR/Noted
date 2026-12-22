@@ -4,6 +4,26 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.69 · Tus diseños, a salvo
+*Editor PRO · Mis diseños y portadas de tu biblioteca*
+
+Tus diseños ya no tienen tope: antes el número 17 borraba el más viejo. Ahora entran en tu backup con sus fotos y plantillas, podés tener varios por disco y los encontrás en «Mis diseños», para abrirlos, nombrarlos, duplicarlos o borrarlos. En Imágenes están las portadas de tu biblioteca para armar collages, y hay dos plantillas nuevas: Mis mejores discos y Mi ranking.
+
+### 4.0.68 · Nada a medias se pierde
+*Calificar · Borradores y años originales*
+
+Si dejás un disco a medio calificar, sigue ahí aunque cierres o recargues: lo encontrás en Calificar, en «A medio calificar». Los discos nuevos se guardan con su año original y no con el de la reedición, y en Configuración › Datos hay un botón para corregir los que ya tenías. Guardar tarda menos con mala conexión y los avisos de insignias ya no tapan el botón de guardar.
+
+### 4.0.67 · El disco que buscás, primero
+*Calificar · Búsqueda nueva*
+
+Calificar tiene su propio buscador: escribís, tocás el disco y empezás a ponerle nota sin cambiar de pantalla. Entiende errores al escribir, siglas, el disco junto con el artista y hasta una canción, que te lleva a su disco. Los discos más conocidos salen primero, las ediciones quedan juntas en una sola ficha y se marca lo que ya calificaste. Buscar usa el mismo motor.
+
+### 4.0.66 · Una Biblioteca que encuentra
+*Biblioteca · Búsqueda y filtros*
+
+La búsqueda de la Biblioteca ya no distingue acentos, encuentra canciones y perdona errores al escribir. Hay filtros nuevos por nota, género, década, tipo, estado y etiquetas, que se combinan y se guardan como vistas. En el celular los controles ocupan mucho menos, y las letras más chicas de las fichas, Estadísticas y Logros ahora se leen bien. Los discos con títulos en otros alfabetos o hechos de signos ya no se confunden entre sí.
+
 ### 4.0.65 · Bibliotecas grandes
 *Biblioteca · Estadísticas · Artistas*
 
