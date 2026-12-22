@@ -4,6 +4,21 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.72 · Sin artistas repetidos
+*Artistas y desarrollador*
+
+Buscar fotos ya no duplica artistas, y guardar un disco con mala conexión tampoco. Las herramientas de desarrollador tienen secciones, muestran qué foto falta y cómo va la búsqueda, y permiten unir perfiles repetidos y deshacerlo.
+
+### 4.0.71 · El PRO, más cómodo
+*Editor PRO*
+
+Deshacer ya no vuelve a cargar todo: solo cambia lo que deshiciste, y también funciona justo después de mover una barra. En los ajustes podés escribir el número exacto. Tocar el área negra desmarca todo para ver el póster limpio.
+
+### 4.0.70 · Sugerencias en su lugar
+*Buscar*
+
+Al escribir en Buscar, la lista de sugerencias ya no se mezcla con los resultados: queda siempre por delante y con fondo sólido en todas las identidades. Cuando hay uno solo, dice «1 coincidencia» y «1 resultado».
+
 ### 4.0.69 · Tus diseños, a salvo
 *Editor PRO · Mis diseños y portadas de tu biblioteca*
 
