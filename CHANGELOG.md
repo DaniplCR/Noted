@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.75 · Premios y modo claro
+*Logros, perfil y editores*
+
+Dieciocho insignias ahora traen un premio: marcos para tu foto, fondos para tu perfil, y sellos y texturas para el editor PRO. Están en Logros → Premios. Tocá una insignia para ver cuándo la ganaste, con qué disco y qué te dio. Los editores de imágenes y el lector de letras ya tienen modo claro.
+
 ### 4.0.74 · Perfiles con movimiento
 *Artistas, diamante y perfil*
 
