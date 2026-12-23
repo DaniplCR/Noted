@@ -2,6 +2,13 @@
 
 Todas las versiones, de la más nueva a la primera. Es el mismo historial que ves en la app, en **Configuración → Historial**.
 
+## NOTED 4.5
+
+### 4.5.0 · Insignias en vinilo
+*Insignias, premios, perfil, editores e identidades*
+
+Las insignias ahora son discos: hay 26 series nuevas sobre tu archivo, filtros, lo que te falta poco para ganar y 16 premios más, con acabados para tu nombre. Editorial y Brutal tienen un diseño nuevo, el perfil y los editores de imagen siguen la forma de cada identidad, la nota se ve más grande y en Vinilo y Brutal solo sale el disco.
+
 ## NOTED 4.0
 
 ### 4.0.79 · Todo a la vista
