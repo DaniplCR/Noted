@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.1 · Artistas comprobados
+*Importación, fotos, biografías, platinos y búsqueda*
+
+Al importar alcanza con una lista como «Without Me - Eminem»: NOTED busca portadas, canciones, fotos, biografías y platinos. Los respaldos ya no duplican nada y hay una copia liviana. Hay muchas más fotos para elegir y una sección nueva en Ajustes que las revisa, las arregla y las devuelve a la original. Las biografías salen de más fuentes, cada dato se compara y, si no se puede confirmar, te lo dice. Los platinos cuentan los álbumes que estaban guardados como EP. La búsqueda reintenta sola y puede buscar más a fondo.
+
 ### 4.5.0 · Insignias en vinilo
 *Insignias, premios, perfil, editores e identidades*
 
