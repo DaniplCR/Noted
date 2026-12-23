@@ -4,6 +4,16 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.77 · Artistas y discos de nuevo
+*Artista, disco y editor PRO*
+
+El perfil del artista y la página de cada disco se rehicieron de cero: abren al instante, van por pestañas y cada identidad les da su propia forma. El editor PRO también toma los colores, la letra y las formas de tu identidad. En tablet ya no aparecen dos menús, y una portada caída muestra la inicial del disco.
+
+### 4.0.76 · Identidades rehechas
+*Inicio, Biblioteca y Artistas*
+
+Cada identidad ahora tiene su propia forma, no solo otros colores: un tocadiscos con estantería, un diario con índice de reseñas, un explorador de archivos, una lista de comandos, un mosaico, entradas de recital y más. Salieron siete identidades que no iban con NOTED. La Clásica sigue igual.
+
 ### 4.0.75 · Premios y modo claro
 *Logros, perfil y editores*
 
