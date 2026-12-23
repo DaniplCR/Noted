@@ -4,6 +4,16 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.0
 
+### 4.0.79 · Todo a la vista
+*Fichas, Bento, modo claro y PRO*
+
+En las fichas ya no hay un menú de tres puntos: «Reescuchar» y «A una lista» están a la vista, y cambiar la portada, cambiar el artista o eliminar quedan al pie. En Bento, la portada del Inicio se ve entera y centrada. La × ya no aparece cortada, el paso de oscuro a claro se ve completo y el tamaño a medida del PRO tiene lugar para los números.
+
+### 4.0.78 · Una gráfica nueva
+*Disco, artista e identidad Simple*
+
+La gráfica de cada disco es nueva: ocupa todo el ancho, la línea toma el color de cada nota y las canciones entran sin tener que deslizar. Al lado aparecen el reparto de tus notas y más discos del artista. Al bajar en un perfil ya no queda un hueco arriba, y la foto nace con su forma final. En la identidad Simple, los artistas van sin caja redondeada.
+
 ### 4.0.77 · Artistas y discos de nuevo
 *Artista, disco y editor PRO*
 
