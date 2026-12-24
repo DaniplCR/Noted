@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.3 · Invitados y distinciones
+*Feat. automático, distinciones y discografía a la vista*
+
+Las distinciones vuelven a estar en el modo rápido. Los artistas invitados (feat.) se completan solos en los discos nuevos y en los que ya tenías guardados. La discografía aparece directo en el resumen del artista, y si la fuente principal no responde ya no queda solo con lo de tu biblioteca. El inicio cuenta también las canciones sueltas como último registro y se quitaron las barras negras de los costados.
+
 ### 4.5.2 · Discografías al instante
 *Discografías, biografías y editor de artista*
 
