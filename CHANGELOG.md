@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.8 · Con más vida
+*Estadísticas animadas*
+
+Las estadísticas se arman mientras las recorrés: las barras crecen, los números cuentan y el podio se completa del tercero al primero. Los platinos salieron del perfil y se abren desde los tres puntos. Al eliminar un artista volvés directo a la pantalla anterior, y su ficha ya no muestra rayas cuando todavía no calificaste nada.
+
 ### 4.5.7 · Tu perfil, de nuevo
 *Secciones rediseñadas*
 
