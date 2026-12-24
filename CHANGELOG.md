@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.7 · Tu perfil, de nuevo
+*Secciones rediseñadas*
+
+Estadísticas, Mi resumen, Ranking libre y Mi colección tienen diseño nuevo: tu nota promedio y tu mejor disco al frente, tus discos ordenados por mes, podios para tus favoritos y todos tus artistas a la vista, con filtro por género.
+
 ### 4.5.6 · Un reproductor con vida
 *Entrada y salida animadas*
 

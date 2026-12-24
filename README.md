@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.5.6-ee6a55?style=flat-square">
+  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.5.7-ee6a55?style=flat-square">
   <img alt="Funciona sin internet" src="https://img.shields.io/badge/funciona-sin_internet-2a2a30?style=flat-square">
   <img alt="Tus datos en tu dispositivo" src="https://img.shields.io/badge/tus_datos-en_tu_dispositivo-2a2a30?style=flat-square">
 </p>
