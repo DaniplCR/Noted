@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.6 · Un reproductor con vida
+*Entrada y salida animadas*
+
+El reproductor de fragmentos ahora entra y sale con animación, y su × quedó centrada en la tarjeta. En la ficha del artista, la × ya no se encima con la foto.
+
 ### 4.5.5 · Todo en su lugar
 *Ficha sin espacio muerto y discografías completas*
 
