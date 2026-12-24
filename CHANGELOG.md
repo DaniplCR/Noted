@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.2 · Discografías al instante
+*Discografías, biografías y editor de artista*
+
+Las discografías vuelven a cargar: aparecen en uno o dos segundos y, si la fuente que las confirma no responde, NOTED muestra los álbumes de las tiendas y sigue probando solo. Las biografías se leen completas, con capítulos sobre la historia y el estilo del artista. «Editar artista» es una pantalla nueva y lo que cambiás a mano ya no se pisa. Se quitó «Datos comprobados», las fotos de un solo color se reemplazan y la ficha de canción quedó más limpia.
+
 ### 4.5.1 · Artistas comprobados
 *Importación, fotos, biografías, platinos y búsqueda*
 
