@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.5 · Todo en su lugar
+*Ficha sin espacio muerto y discografías completas*
+
+La ficha de cada disco y canción se reacomodó: portada más grande y centrada, sin espacio vacío. El ícono de «Escuchar 30 s» y la × del reproductor quedaron bien alineados, y las tarjetas claras ya no muestran un borde oscuro en las esquinas. Vuelve la discografía completa de los artistas a los que les faltaban discos, y Buscar ya no se queda en los primeros 100 lanzamientos.
+
 ### 4.5.4 · Tu perfil, rediseñado
 *Editor de perfil nuevo y datos del disco al instante*
 
