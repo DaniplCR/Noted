@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.4 · Tu perfil, rediseñado
+*Editor de perfil nuevo y datos del disco al instante*
+
+El botón para escuchar una canción volvió a verse completo, y cambia a «Pausar» mientras suena. La duración, la fecha y la disquera de un disco aparecen casi al instante. «Editar mi perfil» es nuevo: ves cómo queda mientras lo cambiás, elegís tus favoritos por portada, ordenás la vitrina y guardás todo con un solo botón.
+
 ### 4.5.3 · Invitados y distinciones
 *Feat. automático, distinciones y discografía a la vista*
 
