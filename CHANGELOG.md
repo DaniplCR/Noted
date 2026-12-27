@@ -2,6 +2,13 @@
 
 Todas las versiones, de la más nueva a la primera. Es el mismo historial que ves en la app, en **Configuración → Historial**.
 
+## NOTED 4.6
+
+### 4.6.0 · Más fácil de calificar
+*Lista rediseñada, más letras, invitados completos y reseñas por canción*
+
+En la lista, la barra ocupa toda la fila y podés escribir la nota tocando el número. Las letras aparecen más seguido, también en canciones sueltas y sencillos, y si falta una podés agregarla vos. Los invitados se completan mejor y los productores van aparte. Podés activar reseñas para cada canción. La barra a un lado es más grande y suma tus accesos y tus últimos discos.
+
 ## NOTED 4.5
 
 ### 4.5.11 · Se ve mejor
