@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.10 · La historia de PURA
+*Un detalle del comienzo*
+
+La historia de PURA ahora cuenta que todo empezó en las notas del celular.
+
 ### 4.5.9 · De 0 a 100
 *Nueva escala para tus notas*
 
