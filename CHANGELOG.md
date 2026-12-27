@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.11 · Se ve mejor
+*Singles con su nota, búsqueda ordenada y mejor modo oscuro*
+
+Si buscás un single que ya calificaste dentro de un álbum, aparece con esa nota y podés guardarlo igual o ponerle otra. La búsqueda separa álbumes, sencillos y versiones, y ya no se tapa nada. Las portadas que no cargaban se recuperan solas, los grises del modo oscuro se leen mejor y los skits tienen un símbolo nuevo.
+
 ### 4.5.10 · La historia de PURA
 *Un detalle del comienzo*
 
