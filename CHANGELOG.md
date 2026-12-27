@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.2 · Botones con recuadro
+*Los de la lista, iguales a los de «Una a una»*
+
+Reproducir, favorita, TOP y más opciones vuelven a tener recuadro en la lista, con la misma forma que en «Una a una». La curva de canciones se ve bien también con notas de 0 a 100, y al cambiar la escala o el idioma volvés directo a los ajustes.
+
 ### 4.6.1 · Más simple
 *Lista más limpia y letras mejor ordenadas*
 
