@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.5
 
+### 4.5.9 · De 0 a 100
+*Nueva escala para tus notas*
+
+En Ajustes → Notas podés elegir si calificás de 0 a 10 o de 0 a 100. Cambia en toda la aplicación y podés volver cuando quieras sin perder ninguna nota. Los rangos de nota ahora entran completos en el celular, con el nombre y el color a la vista.
+
 ### 4.5.8 · Con más vida
 *Estadísticas animadas*
 
