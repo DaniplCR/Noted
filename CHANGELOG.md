@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.1 · Más simple
+*Lista más limpia y letras mejor ordenadas*
+
+Al calificar en lista, cada canción tiene menos recuadros y todo queda alineado. Tu TOP aparece al final, cuando elegís alguna canción. Los botones de la letra entran en una sola fila y la traducción sale verso por verso.
+
 ### 4.6.0 · Más fácil de calificar
 *Lista rediseñada, más letras, invitados completos y reseñas por canción*
 
