@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.3 · Tus discos en la barra
+*Elegí cuáles salen, y la palabra debajo de la nota*
+
+En la barra a un lado podés mostrar tus últimos calificados, los de mejor nota, tres elegidos por vos, los más escuchados o al azar. Se cambia en **Configuración → Identidad**. Al calificar en lista, «Bueno», «Malo» y las demás palabras van debajo de la nota.
+
 ### 4.6.2 · Botones con recuadro
 *Los de la lista, iguales a los de «Una a una»*
 
