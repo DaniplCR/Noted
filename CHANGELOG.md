@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.5 · Artistas, sin repetir
+*La ficha y la lista de artistas, reacomodadas*
+
+En la ficha de cada artista, cada dato sale una sola vez: Resumen muestra lo tuyo, Discos su discografía con tu nota en cada tapa, y las correcciones quedaron en Sobre el artista. La lista tiene una sola fila para buscar, filtrar, ordenar y cambiar la vista. Además, filtrar y buscar artistas ahora funciona en todas las identidades.
+
 ### 4.6.4 · Aperturas más suaves
 *Paneles animados y el color de la nota después de SKIT*
 
