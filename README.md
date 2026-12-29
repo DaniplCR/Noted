@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://daniplcr.github.io/Noted/"><img alt="Abrir NOTED" src="https://img.shields.io/badge/Abrir_NOTED-en_el_navegador-ee6a55?style=for-the-badge"></a>
+  <a href="https://daniplcr.github.io/Noted/"><img alt="Abrir NOTED" src="https://img.shields.io/badge/Abrir_NOTED-en_el_navegador-f6f6f8?style=for-the-badge"></a>
 </p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.6.5-ee6a55?style=flat-square">
+  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-4.6.7-f6f6f8?style=flat-square">
   <img alt="Funciona sin internet" src="https://img.shields.io/badge/funciona-sin_internet-2a2a30?style=flat-square">
   <img alt="Tus datos en tu dispositivo" src="https://img.shields.io/badge/tus_datos-en_tu_dispositivo-2a2a30?style=flat-square">
 </p>

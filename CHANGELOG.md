@@ -4,6 +4,16 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.7 · Blanco y negro
+*Opcional en Ajustes, con entrada animada y todo más suave*
+
+En Simple y Pulso ahora elegís entre Color y Blanco y negro: con el segundo, los botones y el logo son blancos sobre oscuro y negros sobre claro. Las demás identidades conservan sus colores. Los ajustes de todos los días quedan juntos en «Lo básico», y en Pulso la portada y tus números ya no tienen un resplandor en el medio. Al abrir, el logo aparece animado y la pantalla entra detrás. Las ventanas, pantallas y botones se mueven más suave.
+
+### 4.6.6 · Más app en el celular
+*Atrás, teclado y barra de estado*
+
+El botón Atrás del celular ahora cierra lo último que abriste en vez de sacarte de NOTED. Al escribir, el menú de abajo deja lugar al teclado. La barra de estado toma el color de tu identidad, los ajustes usan todo el ancho y los avisos de insignias ocupan menos.
+
 ### 4.6.5 · Artistas, sin repetir
 *La ficha y la lista de artistas, reacomodadas*
 
