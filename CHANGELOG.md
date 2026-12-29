@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.4 · Aperturas más suaves
+*Paneles animados y el color de la nota después de SKIT*
+
+Las opciones de «⋯» en cada canción y los ajustes de «Discos de la barra» se abren y se cierran con una animación. Si ponés y quitás SKIT y después calificás la canción, la nota vuelve a tener su color.
+
 ### 4.6.3 · Tus discos en la barra
 *Elegí cuáles salen, y la palabra debajo de la nota*
 
