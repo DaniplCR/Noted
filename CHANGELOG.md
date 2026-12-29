@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.8 · Lo que viene
+*Avisos antes, y una ola de color*
+
+Noticias ahora consulta a todos tus artistas juntos y varias veces al día: avisa cuando anuncian un disco, el día antes de que salga y el día que sale. Ya no hace falta que el artista esté verificado, y las reediciones de discos viejos no cuentan como nuevas. En Simple, la campana aparece cuando hay algo para ver. Además, pasar de Blanco y negro a Color tiene su propia animación. En inglés, la campana vuelve a aparecer y las tarjetas de Noticias están traducidas.
+
 ### 4.6.7 · Blanco y negro
 *Opcional en Ajustes, con entrada animada y todo más suave*
 
