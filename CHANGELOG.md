@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.9 · Todo a la vez
+*Letras, icono y animación al cambiar de color*
+
+Las letras de los botones ya no aparecen tarde: cambian junto con el fondo al abrir NOTED, al pasar entre Blanco y negro y Color, y entre claro y oscuro. El icono de la pestaña acompaña, y la animación usa el color que entra: naranja, blanco o negro.
+
 ### 4.6.8 · Lo que viene
 *Avisos antes, y una ola de color*
 
