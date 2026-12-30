@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.6
 
+### 4.6.10 · Tu identidad, bien hecha
+*«Mi estilo» ordenado y sin errores*
+
+El editor de tu propia identidad se rehízo: vista previa del tono oscuro y del claro lado a lado, pestañas para colores, letras y formas, un acento para cada tono, códigos de color escritos a mano, aviso cuando un texto no se lee y un botón que arma el otro tono solo. Las esquinas, los botones, las portadas, las sombras y la barra de arriba que elegís ahora llegan a toda la app, en el celular y en la computadora. Además, los botones de Inicio recuperan su letra en todas las identidades y Biblioteca queda alineada en el celular. En modo claro, las notas al calificar se leen mejor, y cerrar una ventana ya no puede sacarte de NOTED. Pendientes carga solo las canciones de cada disco y lo saca de la lista cuando lo calificás; tus listas tienen un botón para quitar discos. Al restaurar una copia vuelve también tu estilo, y las escuchas de la noche quedan en el día correcto.
+
 ### 4.6.9 · Todo a la vez
 *Letras, icono y animación al cambiar de color*
 
