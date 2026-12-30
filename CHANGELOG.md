@@ -2,6 +2,13 @@
 
 Todas las versiones, de la más nueva a la primera. Es el mismo historial que ves en la app, en **Configuración → Historial**.
 
+## NOTED 4.7
+
+### 4.7.0 · Tu estilo, más tuyo
+*Animación propia y muchas más opciones en «Mi estilo»*
+
+Cambiar a un estilo propio o crear uno nuevo ahora tiene su animación, con los colores del estilo: franjas, persianas, un disco que gira o un fundido. Se elige para cada estilo y, si es nuevo, muestra su nombre. En «Mi estilo» también podés elegir un segundo color, el color de los botones principales, seis letras más para los títulos, su tamaño y separación, los bordes y tres fondos nuevos con su fuerza. El botón «Nuevo estilo» se ve bien otra vez, y «Animaciones: Reducidas» ahora frena todos los cambios de color.
+
 ## NOTED 4.6
 
 ### 4.6.10 · Tu identidad, bien hecha
