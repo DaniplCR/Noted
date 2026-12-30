@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.7
 
+### 4.7.2 · Colores que coinciden
+*Simple y Pulso muestran su naranja*
+
+En Ajustes, Identidad, las tarjetas de Simple y Pulso mostraban solo negro y blanco repetido. Ahora incluyen su naranja, igual que su logo, y la línea de abajo también.
+
 ### 4.7.1 · Barra en su lugar
 *Los botones de arriba ya no se corren*
 
