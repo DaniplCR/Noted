@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.7
 
+### 4.7.1 · Barra en su lugar
+*Los botones de arriba ya no se corren*
+
+Si elegías el menú «A un lado» y usabas un estilo propio con Panel lateral, Vidrio o Carruseles, los dos menús se mezclaban: el perfil quedaba corrido y faltaba un botón. Ahora manda el formato de tu estilo. En Panel lateral, los discos sin portada muestran bien su nombre y artista.
+
 ### 4.7.0 · Tu estilo, más tuyo
 *Animación propia y muchas más opciones en «Mi estilo»*
 
