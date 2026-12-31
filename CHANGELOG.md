@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.8
 
+### 4.8.1 · Un ranking mejor y videos con vista previa
+*Niveles, duelos y Wrapped en ventana*
+
+El ranking personal se rehízo: arrastrás los discos con el mouse o con el dedo, lo ves como lista, tapas o niveles de la S a la D, y podés tener varios rankings. Si no sabés cuál va primero, los duelos te preguntan de a dos y lo ordenan. También podés buscar, escribir por qué está cada disco, deshacer, volver a una versión guardada y ver cuánto subió o bajó cada uno. En computadora, el Wrapped ahora es una ventana apaisada con flechas, y no tapa toda la pantalla. Los videos del ranking, del Wrapped y del Editor PRO tienen vista previa: elegís formato, ritmo y qué aparece antes de guardarlos. Hay dos pósters nuevos: Niveles y Tapa gigante. Además, la escala 0–100 ahora se respeta en todo el perfil.
+
 ### 4.8.0 · Tu año y tu ranking
 *Wrapped, pósters y letra a pantalla completa*
 
