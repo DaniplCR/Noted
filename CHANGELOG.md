@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.8
 
+### 4.8.2 · Siete plantillas nuevas para tu ranking
+*Más diseños, Ctrl+Z y letra bien alineada*
+
+El póster del ranking suma siete plantillas: Vinilos, Instantáneas, Casetes, Pirámide, Rueda, Recibo y Galería. Ahora cada una de las quince tiene sus propias opciones, y podés agregar borde, textura de papel, blanco y negro o una sola tinta. «Sorprendeme» arma un diseño al azar y «Mis diseños» guarda los que más te gusten. Ctrl+Z y Ctrl+Y funcionan siempre, tanto en el póster como en la lista del ranking. En la letra a pantalla completa, «Avanzar sola» ya no sale cortado y la X quedó a la altura de los demás botones. Con el celular acostado, los editores de pósters y la letra se acomodan en dos columnas.
+
 ### 4.8.1 · Un ranking mejor y videos con vista previa
 *Niveles, duelos y Wrapped en ventana*
 
