@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.8
 
+### 4.8.3 · Wrapped en blanco y negro
+*Sigue tu opción o lo cambiás ahí mismo*
+
+Si usás Blanco y negro en Configuración, el cartel del Wrapped en el inicio y sus once pantallas también van en blanco, negro y gris. Las tapas conservan su color. Además, dentro del Wrapped hay un botón nuevo para pasar de color a blanco y negro con cualquier identidad, y las fotos y los videos se guardan como los estás viendo.
+
 ### 4.8.2 · Siete plantillas nuevas para tu ranking
 *Más diseños, Ctrl+Z y letra bien alineada*
 
