@@ -2,6 +2,13 @@
 
 Todas las versiones, de la más nueva a la primera. Es el mismo historial que ves en la app, en **Configuración → Historial**.
 
+## NOTED 4.8
+
+### 4.8.0 · Tu año y tu ranking
+*Wrapped, pósters y letra a pantalla completa*
+
+Llegó tu Wrapped: tu año en música en once pantallas, con foto y video para compartir, del 15 de noviembre al 15 de enero de cada año. El ranking ahora tiene su propio editor de pósters: elegís qué discos salen, sumás menciones de honor o pegás una lista, y lo guardás en foto o en video. «Una a una» se puede ver en pantalla completa, con la tapa y la nota de un lado y la letra grande del otro. La identidad secreta se rehízo entera, con el diseño calcado del original. Además: la barra de arriba ya no tapa los íconos de la Biblioteca, el menú de Carruseles es más grande y está más separado, el número de las notificaciones quedó centrado y los mixtapes dicen «Mixtape» en el panel del costado.
+
 ## NOTED 4.7
 
 ### 4.7.2 · Colores que coinciden
