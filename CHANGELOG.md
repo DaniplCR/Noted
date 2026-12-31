@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.8
 
+### 4.8.5 · Platinos rediseñados
+*La foto del artista en cada disco y una página mucho más clara*
+
+Cada disco lleva en el centro la foto de su artista. Los que todavía no tienen platino giran como en un tocadiscos, y el borde plateado crece a medida que calificás; los conseguidos quedan plateados y con un brillo. La página empieza por el platino que tenés más cerca y el disco que falta calificar. Al tocar un artista ves todos sus discos, cuáles están completos y qué canciones faltan. Se quitaron los paneles repetidos.
+
 ### 4.8.4 · Insignias y platinos rediseñados
 *Menos pestañas, medallas nuevas y 30 premios más*
 
