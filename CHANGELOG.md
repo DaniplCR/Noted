@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.8
 
+### 4.8.6 · Ranking con todo
+*EPs, mixtapes, sencillos y canciones en tu top*
+
+En el ranking y en su póster ahora podés poner cualquier cosa de tu biblioteca: álbumes, EPs, mixtapes, discos en vivo, sencillos y canciones sueltas. Al elegir podés filtrar por tipo, y al lado del artista dice qué es. Al pegar una lista también se reconocen los EPs y los sencillos.
+
 ### 4.8.5 · Platinos rediseñados
 *La foto del artista en cada disco y una página mucho más clara*
 
