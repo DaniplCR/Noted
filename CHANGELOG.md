@@ -4,6 +4,11 @@ Todas las versiones, de la más nueva a la primera. Es el mismo historial que ve
 
 ## NOTED 4.8
 
+### 4.8.4 · Insignias y platinos rediseñados
+*Menos pestañas, medallas nuevas y 30 premios más*
+
+Logros ahora tiene tres pestañas: Insignias, Desafíos y Premios. Las insignias están ordenadas en colecciones que abrís de a una, y los platinos quedan solo en su página del menú. Todas las medallas son nuevas: la forma y el metal dicen qué tan difícil es cada una. También cambiaron el disco de platino y las imágenes para compartir. Hay 30 premios más: marcos, fondos, nombres, sellos, texturas, títulos y colores. Y los emojis quedan centrados en toda la app.
+
 ### 4.8.3 · Wrapped en blanco y negro
 *Sigue tu opción o lo cambiás ahí mismo*
 
